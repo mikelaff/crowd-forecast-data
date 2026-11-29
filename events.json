@@ -20,12 +20,12 @@
       "nearbyRoads": "Trinity Rd, Blue Ridge Rd and Wade Ave",
       "timeZone": "America/New_York",
       "trafficLeadHours": {
-        "sports": 5,
+        "football": 5,
         "concert": 6,
         "default": 4
       },
       "trafficEndHours": {
-        "sports": 4.5,
+        "football": 4.5,
         "concert": 5,
         "default": 4
       }
@@ -48,14 +48,6 @@
   ],
   "events": [
     {
-      "id": "nhl-2026020421",
-      "name": "Ottawa Senators at Carolina Hurricanes",
-      "venueId": "lenovo-center",
-      "kind": "sports",
-      "start": "2026-11-28T19:00:00-05:00",
-      "isMajor": false
-    },
-    {
       "id": "manual-christmas-together",
       "name": "Christmas Together",
       "venueId": "lenovo-center",
@@ -67,7 +59,7 @@
       "id": "manual-ncstate-v-gamecocks",
       "name": "NC State Wolfpack vs Carolina Gamecocks",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2026-12-01T19:00:00-05:00",
       "isMajor": false
     },
@@ -75,7 +67,7 @@
       "id": "nhl-2026020453",
       "name": "Columbus Blue Jackets at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-03T19:00:00-05:00",
       "isMajor": false
     },
@@ -83,7 +75,7 @@
       "id": "nhl-2026020471",
       "name": "Toronto Maple Leafs at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-05T19:00:00-05:00",
       "isMajor": false
     },
@@ -91,7 +83,7 @@
       "id": "manual-leanne-morgan",
       "name": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "comedy",
       "start": "2026-12-06T19:00:00-05:00",
       "isMajor": false
     },
@@ -107,7 +99,7 @@
       "id": "nhl-2026020490",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-08T19:00:00-05:00",
       "isMajor": false
     },
@@ -123,7 +115,7 @@
       "id": "nhl-2026020512",
       "name": "New York Islanders at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-11T19:00:00-05:00",
       "isMajor": false
     },
@@ -131,7 +123,7 @@
       "id": "nhl-2026020527",
       "name": "Boston Bruins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-13T13:00:00-05:00",
       "isMajor": false
     },
@@ -139,7 +131,7 @@
       "id": "manual-disney-on-ice-1",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-16T18:30:00-05:00",
       "isMajor": false
     },
@@ -147,7 +139,7 @@
       "id": "manual-disney-on-ice-2",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-17T18:30:00-05:00",
       "isMajor": false
     },
@@ -155,7 +147,7 @@
       "id": "manual-disney-on-ice-3",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-18T10:30:00-05:00",
       "isMajor": false
     },
@@ -163,7 +155,7 @@
       "id": "manual-disney-on-ice-4",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-18T19:00:00-05:00",
       "isMajor": false
     },
@@ -171,7 +163,7 @@
       "id": "manual-disney-on-ice-5",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-19T10:30:00-05:00",
       "isMajor": false
     },
@@ -179,7 +171,7 @@
       "id": "manual-disney-on-ice-6",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-19T14:30:00-05:00",
       "isMajor": false
     },
@@ -187,7 +179,7 @@
       "id": "manual-disney-on-ice-7",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-19T18:30:00-05:00",
       "isMajor": false
     },
@@ -195,7 +187,7 @@
       "id": "manual-disney-on-ice-8",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-20T10:30:00-05:00",
       "isMajor": false
     },
@@ -203,7 +195,7 @@
       "id": "manual-disney-on-ice-9",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-20T14:30:00-05:00",
       "isMajor": false
     },
@@ -211,7 +203,7 @@
       "id": "manual-disney-on-ice-10",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
-      "kind": "concert",
+      "kind": "ice-show",
       "start": "2026-12-20T18:30:00-05:00",
       "isMajor": false
     },
@@ -219,7 +211,7 @@
       "id": "manual-ncstate-v-alabama",
       "name": "NC State Wolfpack vs Alabama A&M Bulldogs",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2026-12-22T13:00:00-05:00",
       "isMajor": false
     },
@@ -227,7 +219,7 @@
       "id": "nhl-2026020606",
       "name": "Pittsburgh Penguins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-26T19:00:00-05:00",
       "isMajor": false
     },
@@ -235,7 +227,7 @@
       "id": "nhl-2026020623",
       "name": "Tampa Bay Lightning at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2026-12-28T19:00:00-05:00",
       "isMajor": false
     },
@@ -243,7 +235,7 @@
       "id": "manual-ncstate-v-clemson",
       "name": "NC State Wolfpack vs Clemson Tigers",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2027-01-02T13:00:00-05:00",
       "isMajor": false
     },
@@ -251,7 +243,7 @@
       "id": "nhl-2026020659",
       "name": "Nashville Predators at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-02T19:00:00-05:00",
       "isMajor": false
     },
@@ -259,7 +251,7 @@
       "id": "nhl-2026020681",
       "name": "St. Louis Blues at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-05T19:00:00-05:00",
       "isMajor": false
     },
@@ -267,7 +259,7 @@
       "id": "manual-ncstate-v-pittsburgh",
       "name": "NC State Wolfpack vs Pittsburgh Panthers",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2027-01-06T19:00:00-05:00",
       "isMajor": false
     },
@@ -275,7 +267,7 @@
       "id": "nhl-2026020698",
       "name": "Pittsburgh Penguins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-07T19:00:00-05:00",
       "isMajor": false
     },
@@ -283,7 +275,7 @@
       "id": "manual-ncstate-v-smu",
       "name": "NC State Wolfpack vs SMU Mustangs",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2027-01-12T21:00:00-05:00",
       "isMajor": false
     },
@@ -291,7 +283,7 @@
       "id": "nhl-2026020755",
       "name": "Philadelphia Flyers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-15T19:00:00-05:00",
       "isMajor": false
     },
@@ -299,7 +291,7 @@
       "id": "nhl-2026020774",
       "name": "Vegas Golden Knights at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-17T18:00:00-05:00",
       "isMajor": false
     },
@@ -315,7 +307,7 @@
       "id": "manual-ncstate-v-wake-forest",
       "name": "NC State Wolfpack vs Wake Forest Demon Deacons",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "basketball",
       "start": "2027-01-23T12:00:00-05:00",
       "isMajor": false
     },
@@ -323,7 +315,7 @@
       "id": "nhl-2026020817",
       "name": "Anaheim Ducks at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-23T19:00:00-05:00",
       "isMajor": false
     },
@@ -331,7 +323,7 @@
       "id": "nhl-2026020851",
       "name": "New York Islanders at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-28T18:30:00-05:00",
       "isMajor": false
     },
@@ -339,7 +331,7 @@
       "id": "nhl-2026020872",
       "name": "Los Angeles Kings at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-01-30T19:00:00-05:00",
       "isMajor": false
     },
@@ -347,7 +339,7 @@
       "id": "nhl-2026020898",
       "name": "Colorado Avalanche at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-09T19:30:00-05:00",
       "isMajor": false
     },
@@ -355,7 +347,7 @@
       "id": "nhl-2026020904",
       "name": "Minnesota Wild at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-11T19:30:00-05:00",
       "isMajor": false
     },
@@ -363,7 +355,7 @@
       "id": "nhl-2026020921",
       "name": "Buffalo Sabres at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-13T19:00:00-05:00",
       "isMajor": false
     },
@@ -371,7 +363,7 @@
       "id": "nhl-2026020962",
       "name": "Detroit Red Wings at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-19T19:00:00-05:00",
       "isMajor": false
     },
@@ -379,7 +371,7 @@
       "id": "nhl-2026020977",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-21T13:00:00-05:00",
       "isMajor": false
     },
@@ -387,7 +379,7 @@
       "id": "nhl-2026021006",
       "name": "San Jose Sharks at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-25T19:00:00-05:00",
       "isMajor": false
     },
@@ -395,7 +387,7 @@
       "id": "nhl-2026021024",
       "name": "Tampa Bay Lightning at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-02-27T19:00:00-05:00",
       "isMajor": false
     },
@@ -403,7 +395,7 @@
       "id": "nhl-2026021065",
       "name": "Toronto Maple Leafs at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-03-05T19:00:00-05:00",
       "isMajor": false
     },
@@ -411,7 +403,7 @@
       "id": "nhl-2026021082",
       "name": "Utah Mammoth at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-03-07T13:00:00-05:00",
       "isMajor": false
     },
@@ -419,7 +411,7 @@
       "id": "nhl-2026021119",
       "name": "Calgary Flames at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-03-12T19:00:00-05:00",
       "isMajor": false
     },
@@ -427,7 +419,7 @@
       "id": "nhl-2026021128",
       "name": "New Jersey Devils at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-03-13T19:00:00-05:00",
       "isMajor": false
     },
@@ -435,7 +427,7 @@
       "id": "nhl-2026021216",
       "name": "Dallas Stars at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-03-25T19:00:00-04:00",
       "isMajor": false
     },
@@ -443,7 +435,7 @@
       "id": "nhl-2026021281",
       "name": "New Jersey Devils at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-04-03T17:00:00-04:00",
       "isMajor": false
     },
@@ -451,7 +443,7 @@
       "id": "nhl-2026021296",
       "name": "Philadelphia Flyers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-04-05T14:00:00-04:00",
       "isMajor": false
     },
@@ -459,7 +451,7 @@
       "id": "nhl-2026021313",
       "name": "Ottawa Senators at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "kind": "sports",
+      "kind": "hockey",
       "start": "2027-04-07T19:00:00-04:00",
       "isMajor": false
     },
