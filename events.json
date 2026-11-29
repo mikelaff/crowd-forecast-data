@@ -4,6 +4,8 @@
       "id": "lenovo-center",
       "name": "Lenovo Center",
       "type": "arena",
+      "latitude": 35.8033,
+      "longitude": -78.7219,
       "nearbyRoads": "Edwards Mill Rd, Trinity Rd and Wade Ave",
       "timeZone": "America/New_York",
       "trafficLeadHours": {
@@ -17,6 +19,8 @@
       "id": "carter-finley",
       "name": "Carter-Finley Stadium",
       "type": "stadium",
+      "latitude": 35.8007,
+      "longitude": -78.7194,
       "nearbyRoads": "Trinity Rd, Blue Ridge Rd and Wade Ave",
       "timeZone": "America/New_York",
       "trafficLeadHours": {
@@ -34,6 +38,8 @@
       "id": "nc-state-fair",
       "name": "NC State Fair",
       "type": "fairground",
+      "latitude": 35.7936,
+      "longitude": -78.7107,
       "initials": "SF",
       "nearbyRoads": "Blue Ridge Rd, Hillsborough St and Trinity Rd",
       "timeZone": "America/New_York",
