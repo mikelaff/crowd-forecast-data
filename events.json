@@ -1,24 +1,13 @@
 {
   "venues": [
     {
-      "id": "lenovo-center",
-      "name": "Lenovo Center",
-      "type": "arena",
-      "latitude": 35.8033,
-      "longitude": -78.7219,
-      "nearbyRoads": "Edwards Mill Rd, Trinity Rd and Wade Ave",
-      "timeZone": "America/New_York",
-      "trafficLeadHours": {
-        "default": 2
-      },
-      "trafficEndHours": {
-        "default": 3.5
-      }
-    },
-    {
       "id": "carter-finley",
       "name": "Carter-Finley Stadium",
       "type": "stadium",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 57000,
       "latitude": 35.8007,
       "longitude": -78.7194,
       "nearbyRoads": "Trinity Rd, Blue Ridge Rd and Wade Ave",
@@ -32,14 +21,519 @@
         "football": 4.5,
         "concert": 5,
         "default": 4
-      }
+      },
+      "tags": [
+        "NC State",
+        "Wolfpack",
+        "football"
+      ]
+    },
+    {
+      "id": "kenan-stadium",
+      "name": "Kenan Memorial Stadium",
+      "type": "stadium",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 50500,
+      "latitude": 35.9069,
+      "longitude": -79.0478,
+      "nearbyRoads": "Manning Dr, Raleigh Rd (NC 54) and US 15-501",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficEndHours": {
+        "football": 4.5,
+        "default": 4
+      },
+      "tags": [
+        "UNC",
+        "Tar Heels",
+        "football"
+      ]
+    },
+    {
+      "id": "dix-park",
+      "name": "Dix Park",
+      "type": "park",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 40000,
+      "latitude": 35.77009,
+      "longitude": -78.65324,
+      "nearbyRoads": "Western Blvd, Lake Wheeler Rd and Boylan Ave",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 3
+      },
+      "trafficEndHours": {
+        "default": 4
+      },
+      "tags": [
+        "festival",
+        "Dreamville",
+        "fireworks"
+      ],
+      "initials": "DX"
+    },
+    {
+      "id": "wallace-wade",
+      "name": "Wallace Wade Stadium",
+      "type": "stadium",
+      "city": "Durham",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 35000,
+      "latitude": 35.9953,
+      "longitude": -78.9415,
+      "nearbyRoads": "Duke University Rd, Erwin Rd and NC 147",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 4,
+        "default": 3
+      },
+      "trafficEndHours": {
+        "football": 4,
+        "default": 3
+      },
+      "tags": [
+        "Duke",
+        "Blue Devils",
+        "football"
+      ]
+    },
+    {
+      "id": "dean-smith-center",
+      "name": "Dean E. Smith Center",
+      "type": "arena",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 21750,
+      "latitude": 35.8997,
+      "longitude": -79.0437,
+      "nearbyRoads": "Manning Dr, Skipper Bowles Dr and NC 54",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "UNC",
+        "Tar Heels",
+        "basketball",
+        "Dean Dome"
+      ]
+    },
+    {
+      "id": "walnut-creek",
+      "name": "Coastal Credit Union Music Park at Walnut Creek",
+      "type": "amphitheater",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 20000,
+      "latitude": 35.75117,
+      "longitude": -78.57726,
+      "nearbyRoads": "Rock Quarry Rd, Sunnybrook Rd and I-40",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 3
+      },
+      "trafficEndHours": {
+        "default": 4
+      },
+      "tags": [
+        "concerts",
+        "Live Nation"
+      ],
+      "initials": "WC"
+    },
+    {
+      "id": "lenovo-center",
+      "name": "Lenovo Center",
+      "type": "arena",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 18700,
+      "latitude": 35.8033,
+      "longitude": -78.7219,
+      "nearbyRoads": "Edwards Mill Rd, Trinity Rd and Wade Ave",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3.5
+      },
+      "tags": [
+        "Hurricanes",
+        "Canes",
+        "NC State",
+        "Wolfpack",
+        "PNC Arena"
+      ]
+    },
+    {
+      "id": "okelly-riddick",
+      "name": "O'Kelly-Riddick Stadium",
+      "type": "stadium",
+      "city": "Durham",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 10000,
+      "latitude": 35.974,
+      "longitude": -78.89637,
+      "nearbyRoads": "Fayetteville St, Lawson St and NC 147",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 3
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "NC Central",
+        "Eagles",
+        "NCCU",
+        "football"
+      ]
+    },
+    {
+      "id": "wakemed-soccer-park",
+      "name": "WakeMed Soccer Park",
+      "type": "stadium",
+      "city": "Cary",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 10000,
+      "latitude": 35.78635,
+      "longitude": -78.75453,
+      "nearbyRoads": "Harrison Ave, Chapel Hill Rd (NC 54) and I-40",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "NC Courage",
+        "North Carolina FC",
+        "soccer",
+        "Sahlen's Stadium"
+      ]
+    },
+    {
+      "id": "durham-bulls-athletic-park",
+      "name": "Durham Bulls Athletic Park",
+      "type": "ballpark",
+      "city": "Durham",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 10000,
+      "latitude": 35.9917,
+      "longitude": -78.9047,
+      "nearbyRoads": "Blackwell St, Mangum St and NC 147",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "Durham Bulls",
+        "DBAP",
+        "baseball"
+      ],
+      "initials": "DB"
+    },
+    {
+      "id": "cameron-indoor",
+      "name": "Cameron Indoor Stadium",
+      "type": "arena",
+      "city": "Durham",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 9300,
+      "latitude": 35.9977,
+      "longitude": -78.942,
+      "nearbyRoads": "Duke University Rd, Erwin Rd and NC 147",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "Duke",
+        "Blue Devils",
+        "basketball"
+      ]
+    },
+    {
+      "id": "dorton-arena",
+      "name": "Dorton Arena",
+      "type": "arena",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 7600,
+      "latitude": 35.79411,
+      "longitude": -78.70991,
+      "nearbyRoads": "Blue Ridge Rd, Hillsborough St and Trinity Rd",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "State Fairgrounds",
+        "shows",
+        "expos"
+      ]
+    },
+    {
+      "id": "koka-booth",
+      "name": "Koka Booth Amphitheatre",
+      "type": "amphitheater",
+      "city": "Cary",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 7000,
+      "latitude": 35.72857,
+      "longitude": -78.79538,
+      "nearbyRoads": "Regency Pkwy, Cary Pkwy and US 1/64",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "concerts",
+        "NC Symphony"
+      ],
+      "initials": "KB"
+    },
+    {
+      "id": "carmichael-arena",
+      "name": "Carmichael Arena",
+      "type": "arena",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 6800,
+      "latitude": 35.9098,
+      "longitude": -79.04404,
+      "nearbyRoads": "South Rd, Raleigh St and NC 54",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "UNC",
+        "Tar Heels",
+        "basketball",
+        "volleyball"
+      ]
+    },
+    {
+      "id": "nomaco-park",
+      "name": "Nomaco Park",
+      "type": "ballpark",
+      "city": "Zebulon",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 6500,
+      "latitude": 35.81678,
+      "longitude": -78.27035,
+      "nearbyRoads": "US 64/264, NC 39 and NC 96",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "Carolina Mudcats",
+        "baseball",
+        "Five County Stadium"
+      ]
+    },
+    {
+      "id": "red-hat-amphitheater",
+      "name": "Red Hat Amphitheater",
+      "type": "amphitheater",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 6000,
+      "latitude": 35.77334,
+      "longitude": -78.64282,
+      "nearbyRoads": "S McDowell St, Lenoir St and S Saunders St",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "concerts",
+        "downtown"
+      ],
+      "initials": "RH"
+    },
+    {
+      "id": "reynolds-coliseum",
+      "name": "Reynolds Coliseum",
+      "type": "arena",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 5500,
+      "latitude": 35.78416,
+      "longitude": -78.66937,
+      "nearbyRoads": "Hillsborough St, Dan Allen Dr and Western Blvd",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "NC State",
+        "Wolfpack",
+        "basketball",
+        "wrestling"
+      ]
+    },
+    {
+      "id": "boshamer-stadium",
+      "name": "Boshamer Stadium",
+      "type": "ballpark",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 4100,
+      "latitude": 35.90657,
+      "longitude": -79.04271,
+      "nearbyRoads": "Ridge Rd, Manning Dr and NC 54",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "UNC",
+        "Tar Heels",
+        "baseball"
+      ]
+    },
+    {
+      "id": "dail-park",
+      "name": "Dail Park",
+      "type": "ballpark",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 3000,
+      "latitude": 35.78773,
+      "longitude": -78.67928,
+      "nearbyRoads": "Sullivan Dr, Dan Allen Dr and Hillsborough St",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 3
+      },
+      "tags": [
+        "NC State",
+        "Wolfpack",
+        "baseball",
+        "Doak Field"
+      ]
+    },
+    {
+      "id": "dpac",
+      "name": "DPAC",
+      "type": "theater",
+      "city": "Durham",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 2700,
+      "latitude": 35.99343,
+      "longitude": -78.90155,
+      "nearbyRoads": "Mangum St, Blackwell St and NC 147",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 2.5
+      },
+      "tags": [
+        "Durham Performing Arts Center",
+        "Broadway",
+        "concerts"
+      ],
+      "initials": "DP"
+    },
+    {
+      "id": "martin-marietta-center",
+      "name": "Martin Marietta Center for the Performing Arts",
+      "type": "theater",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 2300,
+      "latitude": 35.77143,
+      "longitude": -78.63895,
+      "nearbyRoads": "South St, McDowell St and Wilmington St",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 1.5
+      },
+      "trafficEndHours": {
+        "default": 2.5
+      },
+      "tags": [
+        "Broadway",
+        "NC Symphony",
+        "Memorial Auditorium"
+      ],
+      "initials": "MM"
     },
     {
       "id": "nc-state-fair",
       "name": "NC State Fair",
       "type": "fairground",
-      "latitude": 35.7936,
-      "longitude": -78.7107,
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": null,
+      "latitude": 35.79681,
+      "longitude": -78.71283,
       "initials": "SF",
       "nearbyRoads": "Blue Ridge Rd, Hillsborough St and Trinity Rd",
       "timeZone": "America/New_York",
@@ -49,12 +543,16 @@
       },
       "trafficEndHours": {
         "default": 12
-      }
+      },
+      "tags": [
+        "State Fair",
+        "fairgrounds"
+      ]
     }
   ],
   "events": [
     {
-      "id": "manual-christmas-together",
+      "id": "manual-2026-11-30-1900-christmas-together",
       "name": "Christmas Together",
       "venueId": "lenovo-center",
       "kind": "concert",
@@ -62,7 +560,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-gamecocks",
+      "id": "manual-2026-12-01-1900-nc-state-wolfpack-vs-carolina-gamecocks",
       "name": "NC State Wolfpack vs Carolina Gamecocks",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -86,7 +584,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-leanne-morgan",
+      "id": "manual-2026-12-06-1900-leanne-morgan-the-time-of-our-lives-tour",
       "name": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
       "venueId": "lenovo-center",
       "kind": "comedy",
@@ -94,7 +592,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-pentatonix",
+      "id": "manual-2026-12-07-1900-pentatonix-christmas-in-the-city-tour",
       "name": "Pentatonix: Christmas in the City Tour",
       "venueId": "lenovo-center",
       "kind": "concert",
@@ -110,7 +608,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-trans-siberian-orch",
+      "id": "manual-2026-12-10-1930-trans-siberian-orchestra-the-ghosts-of-c",
       "name": "Trans-Siberian Orchestra - The Ghosts of Christmas Eve",
       "venueId": "lenovo-center",
       "kind": "concert",
@@ -134,7 +632,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-1",
+      "id": "manual-2026-12-16-1830-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -142,7 +640,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-2",
+      "id": "manual-2026-12-17-1830-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -150,7 +648,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-3",
+      "id": "manual-2026-12-18-1030-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -158,7 +656,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-4",
+      "id": "manual-2026-12-18-1900-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -166,7 +664,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-5",
+      "id": "manual-2026-12-19-1030-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -174,7 +672,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-6",
+      "id": "manual-2026-12-19-1430-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -182,7 +680,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-7",
+      "id": "manual-2026-12-19-1830-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -190,7 +688,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-8",
+      "id": "manual-2026-12-20-1030-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -198,7 +696,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-9",
+      "id": "manual-2026-12-20-1430-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -206,7 +704,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-disney-on-ice-10",
+      "id": "manual-2026-12-20-1830-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",
       "kind": "ice-show",
@@ -214,7 +712,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-alabama",
+      "id": "manual-2026-12-22-1300-nc-state-wolfpack-vs-alabama-a-m-bulldog",
       "name": "NC State Wolfpack vs Alabama A&M Bulldogs",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -238,7 +736,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-clemson",
+      "id": "manual-2027-01-02-1300-nc-state-wolfpack-vs-clemson-tigers",
       "name": "NC State Wolfpack vs Clemson Tigers",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -262,7 +760,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-pittsburgh",
+      "id": "manual-2027-01-06-1900-nc-state-wolfpack-vs-pittsburgh-panthers",
       "name": "NC State Wolfpack vs Pittsburgh Panthers",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -278,7 +776,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-smu",
+      "id": "manual-2027-01-12-2100-nc-state-wolfpack-vs-smu-mustangs",
       "name": "NC State Wolfpack vs SMU Mustangs",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -302,7 +800,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-red-clay-strays",
+      "id": "manual-2027-01-22-1900-the-red-clay-strays",
       "name": "The Red Clay Strays",
       "venueId": "lenovo-center",
       "kind": "concert",
@@ -310,7 +808,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-ncstate-v-wake-forest",
+      "id": "manual-2027-01-23-1200-nc-state-wolfpack-vs-wake-forest-demon-d",
       "name": "NC State Wolfpack vs Wake Forest Demon Deacons",
       "venueId": "lenovo-center",
       "kind": "basketball",
@@ -342,6 +840,14 @@
       "isMajor": false
     },
     {
+      "id": "ncstate-mbb-vcal-24869-gopack-com",
+      "name": "NC State Men's Basketball vs Florida State",
+      "venueId": "lenovo-center",
+      "kind": "basketball",
+      "start": "2027-02-03T18:00:00-05:00",
+      "isMajor": false
+    },
+    {
       "id": "nhl-2026020898",
       "name": "Colorado Avalanche at Carolina Hurricanes",
       "venueId": "lenovo-center",
@@ -355,6 +861,14 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-11T19:30:00-05:00",
+      "isMajor": false
+    },
+    {
+      "id": "ncstate-mbb-vcal-24871-gopack-com",
+      "name": "NC State Men's Basketball vs Boston College",
+      "venueId": "lenovo-center",
+      "kind": "basketball",
+      "start": "2027-02-13T13:00:00-05:00",
       "isMajor": false
     },
     {
@@ -374,11 +888,27 @@
       "isMajor": false
     },
     {
+      "id": "ncstate-mbb-vcal-24873-gopack-com",
+      "name": "NC State Men's Basketball vs Cal",
+      "venueId": "lenovo-center",
+      "kind": "basketball",
+      "start": "2027-02-20T12:00:00-05:00",
+      "isMajor": false
+    },
+    {
       "id": "nhl-2026020977",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-21T13:00:00-05:00",
+      "isMajor": false
+    },
+    {
+      "id": "ncstate-mbb-vcal-24874-gopack-com",
+      "name": "NC State Men's Basketball vs Notre Dame",
+      "venueId": "lenovo-center",
+      "kind": "basketball",
+      "start": "2027-02-24T07:00:00-05:00",
       "isMajor": false
     },
     {
@@ -395,6 +925,14 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-27T19:00:00-05:00",
+      "isMajor": false
+    },
+    {
+      "id": "ncstate-mbb-vcal-24876-gopack-com",
+      "name": "NC State Men's Basketball vs Louisville",
+      "venueId": "lenovo-center",
+      "kind": "basketball",
+      "start": "2027-03-02T19:00:00-05:00",
       "isMajor": false
     },
     {
@@ -462,7 +1000,7 @@
       "isMajor": false
     },
     {
-      "id": "manual-2027-06-02-metallica",
+      "id": "manual-2027-06-02-1800-metallica",
       "name": "Metallica",
       "venueId": "carter-finley",
       "kind": "concert",
@@ -470,7 +1008,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-1",
+      "id": "manual-2027-10-14-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -478,7 +1016,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-2",
+      "id": "manual-2027-10-15-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -486,7 +1024,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-3",
+      "id": "manual-2027-10-16-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -494,7 +1032,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-4",
+      "id": "manual-2027-10-17-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -502,7 +1040,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-5",
+      "id": "manual-2027-10-18-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -510,7 +1048,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-6",
+      "id": "manual-2027-10-19-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -518,7 +1056,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-7",
+      "id": "manual-2027-10-20-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -526,7 +1064,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-8",
+      "id": "manual-2027-10-21-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -534,7 +1072,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-9",
+      "id": "manual-2027-10-22-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -542,7 +1080,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-10",
+      "id": "manual-2027-10-23-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
@@ -550,7 +1088,7 @@
       "isMajor": true
     },
     {
-      "id": "manual-2027-state-fair-11",
+      "id": "manual-2027-10-24-1000-north-carolina-state-fair",
       "name": "North Carolina State Fair",
       "venueId": "nc-state-fair",
       "kind": "fair",
