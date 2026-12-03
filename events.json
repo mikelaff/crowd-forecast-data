@@ -550,21 +550,21 @@
   "feeds": [
     {
       "id": "venue-carter-finley",
-      "name": "Carter-Finley Stadium",
+      "name": "Carter-Finley Stadium Feed",
       "venueIds": [
         "carter-finley"
       ]
     },
     {
       "id": "venue-lenovo-center",
-      "name": "Lenovo Center",
+      "name": "Lenovo Center Feed",
       "venueIds": [
         "lenovo-center"
       ]
     },
     {
       "id": "venue-nc-state-fair",
-      "name": "NC State Fair",
+      "name": "NC State Fair Feed",
       "venueIds": [
         "nc-state-fair"
       ]
