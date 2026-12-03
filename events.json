@@ -534,7 +534,6 @@
       "initials": "SF",
       "nearbyRoads": "Blue Ridge Rd, Hillsborough St and Trinity Rd",
       "timeZone": "America/New_York",
-      "allDay": true,
       "trafficLeadHours": {
         "default": 2
       },
