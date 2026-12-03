@@ -17,10 +17,9 @@
         "concert": 6,
         "default": 4
       },
-      "trafficEndHours": {
-        "football": 4.5,
-        "concert": 5,
-        "default": 4
+      "trafficClearHours": {
+        "concert": 2,
+        "default": 1
       },
       "tags": [
         "NC State",
@@ -44,9 +43,8 @@
         "football": 5,
         "default": 4
       },
-      "trafficEndHours": {
-        "football": 4.5,
-        "default": 4
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "UNC",
@@ -69,8 +67,8 @@
       "trafficLeadHours": {
         "default": 3
       },
-      "trafficEndHours": {
-        "default": 4
+      "trafficClearHours": {
+        "default": 1.5
       },
       "tags": [
         "festival",
@@ -95,9 +93,8 @@
         "football": 4,
         "default": 3
       },
-      "trafficEndHours": {
-        "football": 4,
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Duke",
@@ -120,8 +117,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "UNC",
@@ -145,8 +142,8 @@
       "trafficLeadHours": {
         "default": 3
       },
-      "trafficEndHours": {
-        "default": 4
+      "trafficClearHours": {
+        "default": 1.5
       },
       "tags": [
         "concerts",
@@ -169,8 +166,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3.5
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Hurricanes",
@@ -195,8 +192,8 @@
       "trafficLeadHours": {
         "default": 3
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "NC Central",
@@ -220,8 +217,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "NC Courage",
@@ -245,8 +242,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Durham Bulls",
@@ -270,8 +267,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Duke",
@@ -294,8 +291,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "State Fairgrounds",
@@ -318,8 +315,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "concerts",
@@ -342,8 +339,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "UNC",
@@ -367,8 +364,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Carolina Mudcats",
@@ -391,8 +388,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "concerts",
@@ -415,8 +412,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "NC State",
@@ -440,8 +437,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "UNC",
@@ -464,8 +461,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 3
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "NC State",
@@ -489,8 +486,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 2.5
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Durham Performing Arts Center",
@@ -514,8 +511,8 @@
       "trafficLeadHours": {
         "default": 1.5
       },
-      "trafficEndHours": {
-        "default": 2.5
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "Broadway",
@@ -541,8 +538,8 @@
       "trafficLeadHours": {
         "default": 2
       },
-      "trafficEndHours": {
-        "default": 12
+      "trafficClearHours": {
+        "default": 1
       },
       "tags": [
         "State Fair",
@@ -557,7 +554,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-03T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020471",
@@ -565,7 +563,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-05T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2026-12-06-1900-leanne-morgan-the-time-of-our-lives-tour",
@@ -573,7 +572,8 @@
       "venueId": "lenovo-center",
       "kind": "comedy",
       "start": "2026-12-06T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 1.5
     },
     {
       "id": "manual-2026-12-07-1900-pentatonix-christmas-in-the-city-tour",
@@ -581,7 +581,8 @@
       "venueId": "lenovo-center",
       "kind": "concert",
       "start": "2026-12-07T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 3.0
     },
     {
       "id": "nhl-2026020490",
@@ -589,7 +590,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-08T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2026-12-10-1930-trans-siberian-orchestra-the-ghosts-of-c",
@@ -597,7 +599,8 @@
       "venueId": "lenovo-center",
       "kind": "concert",
       "start": "2026-12-10T19:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 3.0
     },
     {
       "id": "nhl-2026020512",
@@ -605,7 +608,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-11T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020527",
@@ -613,7 +617,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-13T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2026-12-16-1830-disney-on-ice-presents-spotlight-magic",
@@ -621,7 +626,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-16T18:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-17-1830-disney-on-ice-presents-spotlight-magic",
@@ -629,7 +635,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-17T18:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-18-1030-disney-on-ice-presents-spotlight-magic",
@@ -637,7 +644,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-18T10:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-18-1900-disney-on-ice-presents-spotlight-magic",
@@ -645,7 +653,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-18T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-19-1030-disney-on-ice-presents-spotlight-magic",
@@ -653,7 +662,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-19T10:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-19-1430-disney-on-ice-presents-spotlight-magic",
@@ -661,7 +671,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-19T14:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-19-1830-disney-on-ice-presents-spotlight-magic",
@@ -669,7 +680,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-19T18:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-20-1030-disney-on-ice-presents-spotlight-magic",
@@ -677,7 +689,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-20T10:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-20-1430-disney-on-ice-presents-spotlight-magic",
@@ -685,7 +698,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-20T14:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-20-1830-disney-on-ice-presents-spotlight-magic",
@@ -693,7 +707,8 @@
       "venueId": "lenovo-center",
       "kind": "ice-show",
       "start": "2026-12-20T18:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "manual-2026-12-22-1300-nc-state-wolfpack-vs-alabama-a-m-bulldog",
@@ -701,7 +716,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2026-12-22T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020606",
@@ -709,7 +725,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-26T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020623",
@@ -717,7 +734,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2026-12-28T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2027-01-02-1300-nc-state-wolfpack-vs-clemson-tigers",
@@ -725,7 +743,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-01-02T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020659",
@@ -733,7 +752,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-02T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020681",
@@ -741,7 +761,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-05T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2027-01-06-1900-nc-state-wolfpack-vs-pittsburgh-panthers",
@@ -749,7 +770,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-01-06T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020698",
@@ -757,7 +779,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-07T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2027-01-12-2100-nc-state-wolfpack-vs-smu-mustangs",
@@ -765,7 +788,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-01-12T21:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020755",
@@ -773,7 +797,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-15T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020774",
@@ -781,7 +806,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-17T18:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2027-01-22-1900-the-red-clay-strays",
@@ -789,7 +815,8 @@
       "venueId": "lenovo-center",
       "kind": "concert",
       "start": "2027-01-22T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 3.0
     },
     {
       "id": "manual-2027-01-23-1200-nc-state-wolfpack-vs-wake-forest-demon-d",
@@ -797,7 +824,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-01-23T12:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020817",
@@ -805,7 +833,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-23T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020851",
@@ -813,7 +842,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-28T18:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020872",
@@ -821,7 +851,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-01-30T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "ncstate-mbb-vcal-24869-gopack-com",
@@ -829,7 +860,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-02-03T18:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020898",
@@ -837,7 +869,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-09T19:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020904",
@@ -845,7 +878,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-11T19:30:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "ncstate-mbb-vcal-24871-gopack-com",
@@ -853,7 +887,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-02-13T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020921",
@@ -861,7 +896,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-13T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026020962",
@@ -869,7 +905,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-19T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "ncstate-mbb-vcal-24873-gopack-com",
@@ -877,7 +914,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-02-20T12:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026020977",
@@ -885,7 +923,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-21T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "ncstate-mbb-vcal-24874-gopack-com",
@@ -893,7 +932,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-02-24T07:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026021006",
@@ -901,7 +941,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-25T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021024",
@@ -909,7 +950,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-02-27T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "ncstate-mbb-vcal-24876-gopack-com",
@@ -917,7 +959,8 @@
       "venueId": "lenovo-center",
       "kind": "basketball",
       "start": "2027-03-02T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.0
     },
     {
       "id": "nhl-2026021065",
@@ -925,7 +968,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-03-05T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021082",
@@ -933,7 +977,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-03-07T13:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021119",
@@ -941,7 +986,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-03-12T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021128",
@@ -949,7 +995,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-03-13T19:00:00-05:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021216",
@@ -957,7 +1004,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-03-25T19:00:00-04:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021281",
@@ -965,7 +1013,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-04-03T17:00:00-04:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021296",
@@ -973,7 +1022,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-04-05T14:00:00-04:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "nhl-2026021313",
@@ -981,7 +1031,8 @@
       "venueId": "lenovo-center",
       "kind": "hockey",
       "start": "2027-04-07T19:00:00-04:00",
-      "isMajor": false
+      "isMajor": false,
+      "durationHours": 2.5
     },
     {
       "id": "manual-2027-06-02-1800-metallica",
@@ -989,7 +1040,8 @@
       "venueId": "carter-finley",
       "kind": "concert",
       "start": "2027-06-02T18:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 3.0
     },
     {
       "id": "manual-2027-10-14-1000-north-carolina-state-fair",
@@ -997,7 +1049,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-14T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-15-1000-north-carolina-state-fair",
@@ -1005,7 +1058,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-15T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-16-1000-north-carolina-state-fair",
@@ -1013,7 +1067,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-16T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-17-1000-north-carolina-state-fair",
@@ -1021,7 +1076,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-17T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-18-1000-north-carolina-state-fair",
@@ -1029,7 +1085,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-18T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-19-1000-north-carolina-state-fair",
@@ -1037,7 +1094,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-19T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-20-1000-north-carolina-state-fair",
@@ -1045,7 +1103,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-20T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-21-1000-north-carolina-state-fair",
@@ -1053,7 +1112,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-21T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-22-1000-north-carolina-state-fair",
@@ -1061,7 +1121,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-22T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-23-1000-north-carolina-state-fair",
@@ -1069,7 +1130,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-23T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     },
     {
       "id": "manual-2027-10-24-1000-north-carolina-state-fair",
@@ -1077,7 +1139,8 @@
       "venueId": "nc-state-fair",
       "kind": "fair",
       "start": "2027-10-24T10:00:00-04:00",
-      "isMajor": true
+      "isMajor": true,
+      "durationHours": 12.0
     }
   ]
 }
