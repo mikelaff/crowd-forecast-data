@@ -549,28 +549,25 @@
   ],
   "feeds": [
     {
-      "id": "hurricanes",
-      "name": "Carolina Hurricanes",
-      "kind": "hockey"
+      "id": "venue-carter-finley",
+      "name": "Carter-Finley Stadium",
+      "venueIds": [
+        "carter-finley"
+      ]
     },
     {
-      "id": "ncstate-football",
-      "name": "NC State football",
-      "kind": "football"
+      "id": "venue-lenovo-center",
+      "name": "Lenovo Center",
+      "venueIds": [
+        "lenovo-center"
+      ]
     },
     {
-      "id": "ncstate-mbb",
-      "name": "NC State men's basketball",
-      "kind": "basketball"
-    },
-    {
-      "id": "ncstate-wbb",
-      "name": "NC State women's basketball",
-      "kind": "basketball"
-    },
-    {
-      "id": "curated-picks",
-      "name": "Hand-picked events"
+      "id": "venue-nc-state-fair",
+      "name": "NC State Fair",
+      "venueIds": [
+        "nc-state-fair"
+      ]
     }
   ],
   "events": [
@@ -578,21 +575,21 @@
       "id": "nhl-2026020453",
       "name": "Columbus Blue Jackets at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-03T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020471",
       "name": "Toronto Maple Leafs at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-05T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-06-1900-leanne-morgan-the-time-of-our-lives-tour",
@@ -602,7 +599,7 @@
       "start": "2026-12-06T19:00:00-05:00",
       "isMajor": false,
       "durationHours": 1.5,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-07-1900-pentatonix-christmas-in-the-city-tour",
@@ -612,17 +609,17 @@
       "start": "2026-12-07T19:00:00-05:00",
       "isMajor": false,
       "durationHours": 3.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020490",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-08T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-10-1930-trans-siberian-orchestra-the-ghosts-of-c",
@@ -632,27 +629,27 @@
       "start": "2026-12-10T19:30:00-05:00",
       "isMajor": false,
       "durationHours": 3.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020512",
       "name": "New York Islanders at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-11T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020527",
       "name": "Boston Bruins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-13T13:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-16-1830-disney-on-ice-presents-spotlight-magic",
@@ -662,7 +659,7 @@
       "start": "2026-12-16T18:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-17-1830-disney-on-ice-presents-spotlight-magic",
@@ -672,7 +669,7 @@
       "start": "2026-12-17T18:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-18-1030-disney-on-ice-presents-spotlight-magic",
@@ -682,7 +679,7 @@
       "start": "2026-12-18T10:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-18-1900-disney-on-ice-presents-spotlight-magic",
@@ -692,7 +689,7 @@
       "start": "2026-12-18T19:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-19-1030-disney-on-ice-presents-spotlight-magic",
@@ -702,7 +699,7 @@
       "start": "2026-12-19T10:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-19-1430-disney-on-ice-presents-spotlight-magic",
@@ -712,7 +709,7 @@
       "start": "2026-12-19T14:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-19-1830-disney-on-ice-presents-spotlight-magic",
@@ -722,7 +719,7 @@
       "start": "2026-12-19T18:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-20-1030-disney-on-ice-presents-spotlight-magic",
@@ -732,7 +729,7 @@
       "start": "2026-12-20T10:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-20-1430-disney-on-ice-presents-spotlight-magic",
@@ -742,7 +739,7 @@
       "start": "2026-12-20T14:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-20-1830-disney-on-ice-presents-spotlight-magic",
@@ -752,7 +749,7 @@
       "start": "2026-12-20T18:30:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2026-12-22-1300-nc-state-wolfpack-vs-alabama-a-m-bulldog",
@@ -762,27 +759,27 @@
       "start": "2026-12-22T13:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "ncstate-mbb"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020606",
       "name": "Pittsburgh Penguins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-26T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020623",
       "name": "Tampa Bay Lightning at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2026-12-28T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-01-02-1300-nc-state-wolfpack-vs-clemson-tigers",
@@ -792,27 +789,27 @@
       "start": "2027-01-02T13:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "ncstate-mbb"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020659",
       "name": "Nashville Predators at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-02T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020681",
       "name": "St. Louis Blues at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-05T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-01-06-1900-nc-state-wolfpack-vs-pittsburgh-panthers",
@@ -822,17 +819,17 @@
       "start": "2027-01-06T19:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "ncstate-mbb"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020698",
       "name": "Pittsburgh Penguins at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-07T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-01-12-2100-nc-state-wolfpack-vs-smu-mustangs",
@@ -842,27 +839,27 @@
       "start": "2027-01-12T21:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "ncstate-mbb"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020755",
       "name": "Philadelphia Flyers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-15T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020774",
       "name": "Vegas Golden Knights at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-17T18:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-01-22-1900-the-red-clay-strays",
@@ -872,7 +869,7 @@
       "start": "2027-01-22T19:00:00-05:00",
       "isMajor": false,
       "durationHours": 3.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-01-23-1200-nc-state-wolfpack-vs-wake-forest-demon-d",
@@ -882,237 +879,237 @@
       "start": "2027-01-23T12:00:00-05:00",
       "isMajor": false,
       "durationHours": 2.0,
-      "feedId": "ncstate-mbb"
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020817",
       "name": "Anaheim Ducks at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-23T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020851",
       "name": "New York Islanders at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-28T18:30:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020872",
       "name": "Los Angeles Kings at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-01-30T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "ncstate-mbb-vcal-24869-gopack-com",
       "name": "NC State Men's Basketball vs Florida State",
       "venueId": "lenovo-center",
-      "feedId": "ncstate-mbb",
       "kind": "basketball",
       "start": "2027-02-03T18:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.0
+      "durationHours": 2.0,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020898",
       "name": "Colorado Avalanche at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-09T19:30:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020904",
       "name": "Minnesota Wild at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-11T19:30:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "ncstate-mbb-vcal-24871-gopack-com",
       "name": "NC State Men's Basketball vs Boston College",
       "venueId": "lenovo-center",
-      "feedId": "ncstate-mbb",
       "kind": "basketball",
       "start": "2027-02-13T13:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.0
+      "durationHours": 2.0,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020921",
       "name": "Buffalo Sabres at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-13T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020962",
       "name": "Detroit Red Wings at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-19T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "ncstate-mbb-vcal-24873-gopack-com",
       "name": "NC State Men's Basketball vs Cal",
       "venueId": "lenovo-center",
-      "feedId": "ncstate-mbb",
       "kind": "basketball",
       "start": "2027-02-20T12:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.0
+      "durationHours": 2.0,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026020977",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-21T13:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "ncstate-mbb-vcal-24874-gopack-com",
       "name": "NC State Men's Basketball vs Notre Dame",
       "venueId": "lenovo-center",
-      "feedId": "ncstate-mbb",
       "kind": "basketball",
       "start": "2027-02-24T07:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.0
+      "durationHours": 2.0,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021006",
       "name": "San Jose Sharks at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-25T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021024",
       "name": "Tampa Bay Lightning at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-02-27T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "ncstate-mbb-vcal-24876-gopack-com",
       "name": "NC State Men's Basketball vs Louisville",
       "venueId": "lenovo-center",
-      "feedId": "ncstate-mbb",
       "kind": "basketball",
       "start": "2027-03-02T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.0
+      "durationHours": 2.0,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021065",
       "name": "Toronto Maple Leafs at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-03-05T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021082",
       "name": "Utah Mammoth at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-03-07T13:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021119",
       "name": "Calgary Flames at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-03-12T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021128",
       "name": "New Jersey Devils at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-03-13T19:00:00-05:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021216",
       "name": "Dallas Stars at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-03-25T19:00:00-04:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021281",
       "name": "New Jersey Devils at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-04-03T17:00:00-04:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021296",
       "name": "Philadelphia Flyers at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-04-05T14:00:00-04:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "nhl-2026021313",
       "name": "Ottawa Senators at Carolina Hurricanes",
       "venueId": "lenovo-center",
-      "feedId": "hurricanes",
       "kind": "hockey",
       "start": "2027-04-07T19:00:00-04:00",
       "isMajor": false,
-      "durationHours": 2.5
+      "durationHours": 2.5,
+      "feedId": "venue-lenovo-center"
     },
     {
       "id": "manual-2027-06-02-1800-metallica",
@@ -1122,7 +1119,7 @@
       "start": "2027-06-02T18:00:00-04:00",
       "isMajor": true,
       "durationHours": 3.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-carter-finley"
     },
     {
       "id": "manual-2027-10-14-1000-north-carolina-state-fair",
@@ -1132,7 +1129,7 @@
       "start": "2027-10-14T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-15-1000-north-carolina-state-fair",
@@ -1142,7 +1139,7 @@
       "start": "2027-10-15T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-16-1000-north-carolina-state-fair",
@@ -1152,7 +1149,7 @@
       "start": "2027-10-16T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-17-1000-north-carolina-state-fair",
@@ -1162,7 +1159,7 @@
       "start": "2027-10-17T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-18-1000-north-carolina-state-fair",
@@ -1172,7 +1169,7 @@
       "start": "2027-10-18T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-19-1000-north-carolina-state-fair",
@@ -1182,7 +1179,7 @@
       "start": "2027-10-19T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-20-1000-north-carolina-state-fair",
@@ -1192,7 +1189,7 @@
       "start": "2027-10-20T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-21-1000-north-carolina-state-fair",
@@ -1202,7 +1199,7 @@
       "start": "2027-10-21T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-22-1000-north-carolina-state-fair",
@@ -1212,7 +1209,7 @@
       "start": "2027-10-22T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-23-1000-north-carolina-state-fair",
@@ -1222,7 +1219,7 @@
       "start": "2027-10-23T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     },
     {
       "id": "manual-2027-10-24-1000-north-carolina-state-fair",
@@ -1232,7 +1229,7 @@
       "start": "2027-10-24T10:00:00-04:00",
       "isMajor": true,
       "durationHours": 12.0,
-      "feedId": "curated-picks"
+      "feedId": "venue-nc-state-fair"
     }
   ]
 }
