@@ -103,16 +103,6 @@
   ],
   "events": [
     {
-      "id": "nhl-2026020453",
-      "name": "Columbus Blue Jackets at Carolina Hurricanes",
-      "venueId": "lenovo-center",
-      "kind": "hockey",
-      "start": "2026-12-03T19:00:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.5,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "nhl-2026020471",
       "name": "Toronto Maple Leafs at Carolina Hurricanes",
       "venueId": "lenovo-center",
