@@ -103,16 +103,6 @@
   ],
   "events": [
     {
-      "id": "nhl-2026020471",
-      "name": "Toronto Maple Leafs at Carolina Hurricanes",
-      "venueId": "lenovo-center",
-      "kind": "hockey",
-      "start": "2026-12-05T19:00:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.5,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "manual-2026-12-06-1900-leanne-morgan-the-time-of-our-lives-tour",
       "name": "Leanne Morgan: THE TIME OF OUR LIVES TOUR",
       "venueId": "lenovo-center",
