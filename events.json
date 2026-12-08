@@ -103,16 +103,6 @@
   ],
   "events": [
     {
-      "id": "manual-2026-12-07-1900-pentatonix-christmas-in-the-city-tour",
-      "name": "Pentatonix: Christmas in the City Tour",
-      "venueId": "lenovo-center",
-      "kind": "concert",
-      "start": "2026-12-07T19:00:00-05:00",
-      "isMajor": false,
-      "durationHours": 3.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "nhl-2026020490",
       "name": "New York Rangers at Carolina Hurricanes",
       "venueId": "lenovo-center",
