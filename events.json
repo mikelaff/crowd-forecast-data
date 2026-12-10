@@ -103,16 +103,6 @@
   ],
   "events": [
     {
-      "id": "nhl-2026020490",
-      "name": "New York Rangers at Carolina Hurricanes",
-      "venueId": "lenovo-center",
-      "kind": "hockey",
-      "start": "2026-12-08T19:00:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.5,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "manual-2026-12-10-1930-trans-siberian-orchestra-the-ghosts-of-c",
       "name": "Trans-Siberian Orchestra - The Ghosts of Christmas Eve",
       "venueId": "lenovo-center",
