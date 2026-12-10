@@ -1,0 +1,5270 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-10T23:37:54+00:00",
+  "venues": [
+    {
+      "id": "carter-finley",
+      "name": "Carter-Finley Stadium",
+      "type": "stadium",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 57000,
+      "latitude": 35.8007,
+      "longitude": -78.7194,
+      "nearbyRoads": "Trinity Rd, Blue Ridge Rd and Wade Ave",
+      "roads": [
+        "Trinity Rd",
+        "Blue Ridge Rd",
+        "Wade Ave"
+      ],
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "concert": 6,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "concert": 2,
+        "default": 1
+      },
+      "tags": [
+        "NC State",
+        "Wolfpack",
+        "football"
+      ]
+    },
+    {
+      "id": "lenovo-center",
+      "name": "Lenovo Center",
+      "type": "arena",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": 18700,
+      "latitude": 35.8033,
+      "longitude": -78.7219,
+      "nearbyRoads": "Edwards Mill Rd, Trinity Rd and Wade Ave",
+      "roads": [
+        "Edwards Mill Rd",
+        "Trinity Rd",
+        "Wade Ave"
+      ],
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Hurricanes",
+        "Canes",
+        "NC State",
+        "Wolfpack",
+        "PNC Arena"
+      ]
+    },
+    {
+      "id": "nc-state-fair",
+      "name": "NC State Fair",
+      "type": "fairground",
+      "city": "Raleigh",
+      "state": "NC",
+      "region": "Triangle",
+      "capacity": null,
+      "latitude": 35.79681,
+      "longitude": -78.71283,
+      "initials": "SF",
+      "nearbyRoads": "Blue Ridge Rd, Hillsborough St and Trinity Rd",
+      "roads": [
+        "Blue Ridge Rd",
+        "Hillsborough St",
+        "Trinity Rd"
+      ],
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "State Fair",
+        "fairgrounds"
+      ]
+    },
+    {
+      "id": "metlife-stadium",
+      "name": "MetLife Stadium",
+      "type": "stadium",
+      "city": "East Rutherford",
+      "state": "NJ",
+      "region": "New York City",
+      "capacity": 82500,
+      "latitude": 40.8135,
+      "longitude": -74.0745,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Giants",
+        "Jets",
+        "Meadowlands",
+        "NFL"
+      ]
+    },
+    {
+      "id": "lambeau-field",
+      "name": "Lambeau Field",
+      "type": "stadium",
+      "city": "Green Bay",
+      "state": "WI",
+      "region": "Green Bay",
+      "capacity": 81441,
+      "latitude": 44.5013,
+      "longitude": -88.0622,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Packers",
+        "NFL"
+      ]
+    },
+    {
+      "id": "att-stadium",
+      "name": "AT&T Stadium",
+      "type": "stadium",
+      "city": "Arlington",
+      "state": "TX",
+      "region": "Dallas-Fort Worth",
+      "capacity": 80000,
+      "latitude": 32.7473,
+      "longitude": -97.0945,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Cowboys",
+        "NFL"
+      ]
+    },
+    {
+      "id": "arrowhead-stadium",
+      "name": "GEHA Field at Arrowhead Stadium",
+      "type": "stadium",
+      "city": "Kansas City",
+      "state": "MO",
+      "region": "Kansas City",
+      "capacity": 76416,
+      "latitude": 39.0489,
+      "longitude": -94.4839,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Chiefs",
+        "Arrowhead",
+        "NFL"
+      ],
+      "shortName": "Arrowhead"
+    },
+    {
+      "id": "empower-field",
+      "name": "Empower Field at Mile High",
+      "type": "stadium",
+      "city": "Denver",
+      "state": "CO",
+      "region": "Denver",
+      "capacity": 76125,
+      "latitude": 39.7439,
+      "longitude": -105.0201,
+      "nearbyRoads": "",
+      "timeZone": "America/Denver",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Broncos",
+        "Mile High",
+        "NFL"
+      ]
+    },
+    {
+      "id": "bank-of-america-stadium",
+      "name": "Bank of America Stadium",
+      "type": "stadium",
+      "city": "Charlotte",
+      "state": "NC",
+      "region": "Charlotte",
+      "capacity": 74867,
+      "latitude": 35.2258,
+      "longitude": -80.8528,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Panthers",
+        "Charlotte FC",
+        "NFL"
+      ]
+    },
+    {
+      "id": "caesars-superdome",
+      "name": "Caesars Superdome",
+      "type": "stadium",
+      "city": "New Orleans",
+      "state": "LA",
+      "region": "New Orleans",
+      "capacity": 73208,
+      "latitude": 29.9511,
+      "longitude": -90.0812,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Saints",
+        "Superdome",
+        "NFL"
+      ]
+    },
+    {
+      "id": "nrg-stadium",
+      "name": "NRG Stadium",
+      "type": "stadium",
+      "city": "Houston",
+      "state": "TX",
+      "region": "Houston",
+      "capacity": 72220,
+      "latitude": 29.6847,
+      "longitude": -95.4107,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Texans",
+        "NFL"
+      ]
+    },
+    {
+      "id": "mercedes-benz-stadium",
+      "name": "Mercedes-Benz Stadium",
+      "type": "stadium",
+      "city": "Atlanta",
+      "state": "GA",
+      "region": "Atlanta",
+      "capacity": 71000,
+      "latitude": 33.7554,
+      "longitude": -84.4008,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Falcons",
+        "Atlanta United",
+        "NFL"
+      ]
+    },
+    {
+      "id": "mt-bank-stadium",
+      "name": "M&T Bank Stadium",
+      "type": "stadium",
+      "city": "Baltimore",
+      "state": "MD",
+      "region": "Baltimore",
+      "capacity": 70745,
+      "latitude": 39.278,
+      "longitude": -76.6227,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Ravens",
+        "NFL"
+      ]
+    },
+    {
+      "id": "sofi-stadium",
+      "name": "SoFi Stadium",
+      "type": "stadium",
+      "city": "Inglewood",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 70240,
+      "latitude": 33.9535,
+      "longitude": -118.3392,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rams",
+        "Chargers",
+        "NFL"
+      ]
+    },
+    {
+      "id": "lincoln-financial-field",
+      "name": "Lincoln Financial Field",
+      "type": "stadium",
+      "city": "Philadelphia",
+      "state": "PA",
+      "region": "Philadelphia",
+      "capacity": 69796,
+      "latitude": 39.9008,
+      "longitude": -75.1675,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Eagles",
+        "The Linc",
+        "Temple",
+        "NFL"
+      ]
+    },
+    {
+      "id": "raymond-james-stadium",
+      "name": "Raymond James Stadium",
+      "type": "stadium",
+      "city": "Tampa",
+      "state": "FL",
+      "region": "Tampa Bay",
+      "capacity": 69218,
+      "latitude": 27.9759,
+      "longitude": -82.5033,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Buccaneers",
+        "Bucs",
+        "NFL"
+      ]
+    },
+    {
+      "id": "nissan-stadium",
+      "name": "Nissan Stadium",
+      "type": "stadium",
+      "city": "Nashville",
+      "state": "TN",
+      "region": "Nashville",
+      "capacity": 69143,
+      "latitude": 36.1665,
+      "longitude": -86.7713,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Titans",
+        "NFL"
+      ]
+    },
+    {
+      "id": "lumen-field",
+      "name": "Lumen Field",
+      "type": "stadium",
+      "city": "Seattle",
+      "state": "WA",
+      "region": "Seattle",
+      "capacity": 68740,
+      "latitude": 47.5952,
+      "longitude": -122.3316,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Seahawks",
+        "Sounders",
+        "NFL"
+      ]
+    },
+    {
+      "id": "levis-stadium",
+      "name": "Levi's Stadium",
+      "type": "stadium",
+      "city": "Santa Clara",
+      "state": "CA",
+      "region": "Bay Area",
+      "capacity": 68500,
+      "latitude": 37.403,
+      "longitude": -121.97,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "49ers",
+        "Niners",
+        "NFL"
+      ]
+    },
+    {
+      "id": "acrisure-stadium",
+      "name": "Acrisure Stadium",
+      "type": "stadium",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "region": "Pittsburgh",
+      "capacity": 68400,
+      "latitude": 40.4468,
+      "longitude": -80.0158,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Steelers",
+        "Heinz Field",
+        "Pitt",
+        "NFL"
+      ]
+    },
+    {
+      "id": "everbank-stadium",
+      "name": "EverBank Stadium",
+      "type": "stadium",
+      "city": "Jacksonville",
+      "state": "FL",
+      "region": "Jacksonville",
+      "capacity": 67814,
+      "latitude": 30.3239,
+      "longitude": -81.6373,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Jaguars",
+        "Jags",
+        "NFL"
+      ]
+    },
+    {
+      "id": "huntington-bank-field",
+      "name": "Huntington Bank Field",
+      "type": "stadium",
+      "city": "Cleveland",
+      "state": "OH",
+      "region": "Cleveland",
+      "capacity": 67431,
+      "latitude": 41.5061,
+      "longitude": -81.6995,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Browns",
+        "Cleveland Browns Stadium",
+        "NFL"
+      ]
+    },
+    {
+      "id": "lucas-oil-stadium",
+      "name": "Lucas Oil Stadium",
+      "type": "stadium",
+      "city": "Indianapolis",
+      "state": "IN",
+      "region": "Indianapolis",
+      "capacity": 67000,
+      "latitude": 39.7601,
+      "longitude": -86.1639,
+      "nearbyRoads": "",
+      "timeZone": "America/Indiana/Indianapolis",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Colts",
+        "NFL"
+      ]
+    },
+    {
+      "id": "us-bank-stadium",
+      "name": "U.S. Bank Stadium",
+      "type": "stadium",
+      "city": "Minneapolis",
+      "state": "MN",
+      "region": "Twin Cities",
+      "capacity": 66860,
+      "latitude": 44.9736,
+      "longitude": -93.2575,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Vikings",
+        "NFL"
+      ]
+    },
+    {
+      "id": "gillette-stadium",
+      "name": "Gillette Stadium",
+      "type": "stadium",
+      "city": "Foxborough",
+      "state": "MA",
+      "region": "Boston",
+      "capacity": 65878,
+      "latitude": 42.0909,
+      "longitude": -71.2643,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Patriots",
+        "Revolution",
+        "NFL"
+      ]
+    },
+    {
+      "id": "paycor-stadium",
+      "name": "Paycor Stadium",
+      "type": "stadium",
+      "city": "Cincinnati",
+      "state": "OH",
+      "region": "Cincinnati",
+      "capacity": 65515,
+      "latitude": 39.0954,
+      "longitude": -84.516,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Bengals",
+        "NFL"
+      ]
+    },
+    {
+      "id": "hard-rock-stadium",
+      "name": "Hard Rock Stadium",
+      "type": "stadium",
+      "city": "Miami Gardens",
+      "state": "FL",
+      "region": "South Florida",
+      "capacity": 65326,
+      "latitude": 25.958,
+      "longitude": -80.2389,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Dolphins",
+        "Miami Hurricanes",
+        "NFL"
+      ]
+    },
+    {
+      "id": "ford-field",
+      "name": "Ford Field",
+      "type": "stadium",
+      "city": "Detroit",
+      "state": "MI",
+      "region": "Detroit",
+      "capacity": 65000,
+      "latitude": 42.34,
+      "longitude": -83.0456,
+      "nearbyRoads": "",
+      "timeZone": "America/Detroit",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Lions",
+        "NFL"
+      ]
+    },
+    {
+      "id": "allegiant-stadium",
+      "name": "Allegiant Stadium",
+      "type": "stadium",
+      "city": "Las Vegas",
+      "state": "NV",
+      "region": "Las Vegas",
+      "capacity": 65000,
+      "latitude": 36.0909,
+      "longitude": -115.1833,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Raiders",
+        "NFL"
+      ]
+    },
+    {
+      "id": "state-farm-stadium",
+      "name": "State Farm Stadium",
+      "type": "stadium",
+      "city": "Glendale",
+      "state": "AZ",
+      "region": "Phoenix",
+      "capacity": 63400,
+      "latitude": 33.5276,
+      "longitude": -112.2626,
+      "nearbyRoads": "",
+      "timeZone": "America/Phoenix",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Cardinals",
+        "NFL"
+      ]
+    },
+    {
+      "id": "highmark-stadium",
+      "name": "Highmark Stadium",
+      "type": "stadium",
+      "city": "Orchard Park",
+      "state": "NY",
+      "region": "Buffalo",
+      "capacity": 62000,
+      "latitude": 42.7734,
+      "longitude": -78.7925,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Bills",
+        "NFL"
+      ]
+    },
+    {
+      "id": "northwest-stadium",
+      "name": "Northwest Stadium",
+      "type": "stadium",
+      "city": "Landover",
+      "state": "MD",
+      "region": "Washington",
+      "capacity": 62000,
+      "latitude": 38.9078,
+      "longitude": -76.8645,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Commanders",
+        "FedExField",
+        "NFL"
+      ]
+    },
+    {
+      "id": "soldier-field",
+      "name": "Soldier Field",
+      "type": "stadium",
+      "city": "Chicago",
+      "state": "IL",
+      "region": "Chicago",
+      "capacity": 61500,
+      "latitude": 41.8623,
+      "longitude": -87.6167,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Bears",
+        "NFL"
+      ]
+    },
+    {
+      "id": "dodger-stadium",
+      "name": "UNIQLO Field at Dodger Stadium",
+      "type": "ballpark",
+      "city": "Los Angeles",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 56000,
+      "latitude": 34.0737,
+      "longitude": -118.2405,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Dodgers",
+        "Dodger Stadium",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "22"
+      },
+      "shortName": "Dodger Stadium"
+    },
+    {
+      "id": "rice-eccles-stadium",
+      "name": "Rice-Eccles Stadium",
+      "type": "stadium",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "region": "Salt Lake City",
+      "capacity": 51444,
+      "latitude": 40.76,
+      "longitude": -111.8489,
+      "nearbyRoads": "",
+      "timeZone": "America/Denver",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Winter Classic",
+        "Utah Utes",
+        "NHL"
+      ]
+    },
+    {
+      "id": "coors-field",
+      "name": "Coors Field",
+      "type": "ballpark",
+      "city": "Denver",
+      "state": "CO",
+      "region": "Denver",
+      "capacity": 50480,
+      "latitude": 39.756,
+      "longitude": -104.9941,
+      "nearbyRoads": "",
+      "timeZone": "America/Denver",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rockies",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "19"
+      }
+    },
+    {
+      "id": "chase-field",
+      "name": "Chase Field",
+      "type": "ballpark",
+      "city": "Phoenix",
+      "state": "AZ",
+      "region": "Phoenix",
+      "capacity": 48405,
+      "latitude": 33.4453,
+      "longitude": -112.0667,
+      "nearbyRoads": "",
+      "timeZone": "America/Phoenix",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "D-backs",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "15"
+      }
+    },
+    {
+      "id": "t-mobile-park",
+      "name": "T-Mobile Park",
+      "type": "ballpark",
+      "city": "Seattle",
+      "state": "WA",
+      "region": "Seattle",
+      "capacity": 47378,
+      "latitude": 47.5913,
+      "longitude": -122.3325,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Mariners",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "680"
+      }
+    },
+    {
+      "id": "yankee-stadium",
+      "name": "Yankee Stadium",
+      "type": "ballpark",
+      "city": "Bronx",
+      "state": "NY",
+      "region": "New York City",
+      "capacity": 46537,
+      "latitude": 40.8292,
+      "longitude": -73.9265,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Yankees",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "3313"
+      }
+    },
+    {
+      "id": "angel-stadium",
+      "name": "Angel Stadium",
+      "type": "ballpark",
+      "city": "Anaheim",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 45517,
+      "latitude": 33.8002,
+      "longitude": -117.8824,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Angels",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "1"
+      }
+    },
+    {
+      "id": "busch-stadium",
+      "name": "Busch Stadium",
+      "type": "ballpark",
+      "city": "St. Louis",
+      "state": "MO",
+      "region": "St. Louis",
+      "capacity": 43435,
+      "latitude": 38.6226,
+      "longitude": -90.1929,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Cardinals",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2889"
+      }
+    },
+    {
+      "id": "citizens-bank-park",
+      "name": "Citizens Bank Park",
+      "type": "ballpark",
+      "city": "Philadelphia",
+      "state": "PA",
+      "region": "Philadelphia",
+      "capacity": 42901,
+      "latitude": 39.9054,
+      "longitude": -75.1672,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Phillies",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2681"
+      }
+    },
+    {
+      "id": "camden-yards",
+      "name": "Oriole Park at Camden Yards",
+      "type": "ballpark",
+      "city": "Baltimore",
+      "state": "MD",
+      "region": "Baltimore",
+      "capacity": 42455,
+      "latitude": 39.2838,
+      "longitude": -76.6217,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Orioles",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2"
+      },
+      "shortName": "Camden Yards"
+    },
+    {
+      "id": "great-american-ball-park",
+      "name": "Great American Ball Park",
+      "type": "ballpark",
+      "city": "Cincinnati",
+      "state": "OH",
+      "region": "Cincinnati",
+      "capacity": 42319,
+      "latitude": 39.0974,
+      "longitude": -84.5066,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Reds",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2602"
+      }
+    },
+    {
+      "id": "citi-field",
+      "name": "Citi Field",
+      "type": "ballpark",
+      "city": "Flushing",
+      "state": "NY",
+      "region": "New York City",
+      "capacity": 41922,
+      "latitude": 40.7575,
+      "longitude": -73.8456,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Mets",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "3289"
+      }
+    },
+    {
+      "id": "nationals-park",
+      "name": "Nationals Park",
+      "type": "ballpark",
+      "city": "Washington",
+      "state": "DC",
+      "region": "Washington",
+      "capacity": 41376,
+      "latitude": 38.8729,
+      "longitude": -77.0075,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Nationals",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "3309"
+      }
+    },
+    {
+      "id": "oracle-park",
+      "name": "Oracle Park",
+      "type": "ballpark",
+      "city": "San Francisco",
+      "state": "CA",
+      "region": "Bay Area",
+      "capacity": 41311,
+      "latitude": 37.7784,
+      "longitude": -122.3894,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Giants",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2395"
+      }
+    },
+    {
+      "id": "wrigley-field",
+      "name": "Wrigley Field",
+      "type": "ballpark",
+      "city": "Chicago",
+      "state": "IL",
+      "region": "Chicago",
+      "capacity": 41298,
+      "latitude": 41.9482,
+      "longitude": -87.6555,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Cubs",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "17"
+      }
+    },
+    {
+      "id": "daikin-park",
+      "name": "Daikin Park",
+      "type": "ballpark",
+      "city": "Houston",
+      "state": "TX",
+      "region": "Houston",
+      "capacity": 41168,
+      "latitude": 29.757,
+      "longitude": -95.3555,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Astros",
+        "Minute Maid Park",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2392"
+      }
+    },
+    {
+      "id": "comerica-park",
+      "name": "Comerica Park",
+      "type": "ballpark",
+      "city": "Detroit",
+      "state": "MI",
+      "region": "Detroit",
+      "capacity": 41083,
+      "latitude": 42.3391,
+      "longitude": -83.0487,
+      "nearbyRoads": "",
+      "timeZone": "America/Detroit",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Tigers",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2394"
+      }
+    },
+    {
+      "id": "truist-park",
+      "name": "Truist Park",
+      "type": "ballpark",
+      "city": "Atlanta",
+      "state": "GA",
+      "region": "Atlanta",
+      "capacity": 40819,
+      "latitude": 33.8907,
+      "longitude": -84.4676,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Braves",
+        "SunTrust Park",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "4705"
+      }
+    },
+    {
+      "id": "globe-life-field",
+      "name": "Globe Life Field",
+      "type": "ballpark",
+      "city": "Arlington",
+      "state": "TX",
+      "region": "Dallas-Fort Worth",
+      "capacity": 40518,
+      "latitude": 32.7473,
+      "longitude": -97.0818,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rangers",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "5325"
+      }
+    },
+    {
+      "id": "rate-field",
+      "name": "Rate Field",
+      "type": "ballpark",
+      "city": "Chicago",
+      "state": "IL",
+      "region": "Chicago",
+      "capacity": 40126,
+      "latitude": 41.83,
+      "longitude": -87.6342,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "White Sox",
+        "Guaranteed Rate Field",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "4"
+      }
+    },
+    {
+      "id": "american-family-field",
+      "name": "American Family Field",
+      "type": "ballpark",
+      "city": "Milwaukee",
+      "state": "WI",
+      "region": "Milwaukee",
+      "capacity": 40100,
+      "latitude": 43.0284,
+      "longitude": -87.971,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Brewers",
+        "Miller Park",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "32"
+      }
+    },
+    {
+      "id": "petco-park",
+      "name": "Petco Park",
+      "type": "ballpark",
+      "city": "San Diego",
+      "state": "CA",
+      "region": "San Diego",
+      "capacity": 40000,
+      "latitude": 32.7079,
+      "longitude": -117.1573,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Padres",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2680"
+      }
+    },
+    {
+      "id": "rogers-centre",
+      "name": "Rogers Centre",
+      "type": "ballpark",
+      "city": "Toronto",
+      "state": "ON",
+      "region": "Toronto",
+      "capacity": 39150,
+      "latitude": 43.6416,
+      "longitude": -79.3892,
+      "nearbyRoads": "",
+      "timeZone": "America/Toronto",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Blue Jays",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "14"
+      }
+    },
+    {
+      "id": "pnc-park",
+      "name": "PNC Park",
+      "type": "ballpark",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "region": "Pittsburgh",
+      "capacity": 38705,
+      "latitude": 40.4469,
+      "longitude": -80.0058,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Pirates",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "31"
+      }
+    },
+    {
+      "id": "target-field",
+      "name": "Target Field",
+      "type": "ballpark",
+      "city": "Minneapolis",
+      "state": "MN",
+      "region": "Twin Cities",
+      "capacity": 38544,
+      "latitude": 44.9818,
+      "longitude": -93.2779,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Twins",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "3312"
+      }
+    },
+    {
+      "id": "kauffman-stadium",
+      "name": "Kauffman Stadium",
+      "type": "ballpark",
+      "city": "Kansas City",
+      "state": "MO",
+      "region": "Kansas City",
+      "capacity": 38179,
+      "latitude": 39.0516,
+      "longitude": -94.4805,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Royals",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "7"
+      }
+    },
+    {
+      "id": "fenway-park",
+      "name": "Fenway Park",
+      "type": "ballpark",
+      "city": "Boston",
+      "state": "MA",
+      "region": "Boston",
+      "capacity": 37755,
+      "latitude": 42.3465,
+      "longitude": -71.0974,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Red Sox",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "3"
+      }
+    },
+    {
+      "id": "loandepot-park",
+      "name": "loanDepot park",
+      "type": "ballpark",
+      "city": "Miami",
+      "state": "FL",
+      "region": "South Florida",
+      "capacity": 37446,
+      "latitude": 25.778,
+      "longitude": -80.2195,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Marlins",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "4169"
+      }
+    },
+    {
+      "id": "progressive-field",
+      "name": "Progressive Field",
+      "type": "ballpark",
+      "city": "Cleveland",
+      "state": "OH",
+      "region": "Cleveland",
+      "capacity": 34830,
+      "latitude": 41.4959,
+      "longitude": -81.6853,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Guardians",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "5"
+      }
+    },
+    {
+      "id": "princess-auto-stadium",
+      "name": "Princess Auto Stadium",
+      "type": "stadium",
+      "city": "Winnipeg",
+      "state": "MB",
+      "region": "Winnipeg",
+      "capacity": 32343,
+      "latitude": 49.8077,
+      "longitude": -97.1427,
+      "nearbyRoads": "",
+      "timeZone": "America/Winnipeg",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Heritage Classic",
+        "Blue Bombers",
+        "NHL"
+      ]
+    },
+    {
+      "id": "tropicana-field",
+      "name": "Tropicana Field",
+      "type": "ballpark",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "region": "Tampa Bay",
+      "capacity": 25025,
+      "latitude": 27.7678,
+      "longitude": -82.6525,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rays",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "12"
+      }
+    },
+    {
+      "id": "tom-benson-hall-of-fame-stadium",
+      "name": "Tom Benson Hall of Fame Stadium",
+      "type": "stadium",
+      "city": "Canton",
+      "state": "OH",
+      "region": "Canton",
+      "capacity": 23000,
+      "latitude": 40.8215,
+      "longitude": -81.3976,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "football": 5,
+        "default": 4
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Hall of Fame Game",
+        "NFL"
+      ]
+    },
+    {
+      "id": "bell-centre",
+      "name": "Bell Centre",
+      "type": "arena",
+      "city": "Montreal",
+      "state": "QC",
+      "region": "Montreal",
+      "capacity": 21105,
+      "latitude": 45.4961,
+      "longitude": -73.5693,
+      "nearbyRoads": "",
+      "timeZone": "America/Toronto",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Canadiens",
+        "Habs",
+        "Centre Bell",
+        "NHL"
+      ]
+    },
+    {
+      "id": "united-center",
+      "name": "United Center",
+      "type": "arena",
+      "city": "Chicago",
+      "state": "IL",
+      "region": "Chicago",
+      "capacity": 20917,
+      "latitude": 41.8807,
+      "longitude": -87.6742,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Blackhawks",
+        "Bulls",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "xfinity-mobile-arena",
+      "name": "Xfinity Mobile Arena",
+      "type": "arena",
+      "city": "Philadelphia",
+      "state": "PA",
+      "region": "Philadelphia",
+      "capacity": 20478,
+      "latitude": 39.9012,
+      "longitude": -75.172,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Flyers",
+        "76ers",
+        "Sixers",
+        "Wells Fargo Center",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "capital-one-arena",
+      "name": "Capital One Arena",
+      "type": "arena",
+      "city": "Washington",
+      "state": "DC",
+      "region": "Washington",
+      "capacity": 20356,
+      "latitude": 38.8981,
+      "longitude": -77.0209,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Capitals",
+        "Caps",
+        "Wizards",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "little-caesars-arena",
+      "name": "Little Caesars Arena",
+      "type": "arena",
+      "city": "Detroit",
+      "state": "MI",
+      "region": "Detroit",
+      "capacity": 20332,
+      "latitude": 42.3411,
+      "longitude": -83.0553,
+      "nearbyRoads": "",
+      "timeZone": "America/Detroit",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Red Wings",
+        "Pistons",
+        "LCA",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "madison-square-garden",
+      "name": "Madison Square Garden",
+      "type": "arena",
+      "city": "New York",
+      "state": "NY",
+      "region": "New York City",
+      "capacity": 19812,
+      "latitude": 40.7505,
+      "longitude": -73.9934,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rangers",
+        "Knicks",
+        "MSG",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "scotiabank-arena",
+      "name": "Scotiabank Arena",
+      "type": "arena",
+      "city": "Toronto",
+      "state": "ON",
+      "region": "Toronto",
+      "capacity": 19800,
+      "latitude": 43.6435,
+      "longitude": -79.3791,
+      "nearbyRoads": "",
+      "timeZone": "America/Toronto",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Maple Leafs",
+        "Raptors",
+        "Air Canada Centre",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "kaseya-center",
+      "name": "Kaseya Center",
+      "type": "arena",
+      "city": "Miami",
+      "state": "FL",
+      "region": "South Florida",
+      "capacity": 19600,
+      "latitude": 25.7814,
+      "longitude": -80.187,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Heat",
+        "FTX Arena",
+        "NBA"
+      ]
+    },
+    {
+      "id": "ball-arena",
+      "name": "Ball Arena",
+      "type": "arena",
+      "city": "Denver",
+      "state": "CO",
+      "region": "Denver",
+      "capacity": 19520,
+      "latitude": 39.7487,
+      "longitude": -105.0077,
+      "nearbyRoads": "",
+      "timeZone": "America/Denver",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Avalanche",
+        "Nuggets",
+        "Pepsi Center",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "rocket-arena",
+      "name": "Rocket Arena",
+      "type": "arena",
+      "city": "Cleveland",
+      "state": "OH",
+      "region": "Cleveland",
+      "capacity": 19432,
+      "latitude": 41.4965,
+      "longitude": -81.6882,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Cavaliers",
+        "Cavs",
+        "Rocket Mortgage FieldHouse",
+        "NBA"
+      ]
+    },
+    {
+      "id": "moda-center",
+      "name": "Moda Center",
+      "type": "arena",
+      "city": "Portland",
+      "state": "OR",
+      "region": "Portland",
+      "capacity": 19393,
+      "latitude": 45.5316,
+      "longitude": -122.6668,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Trail Blazers",
+        "Blazers",
+        "NBA"
+      ]
+    },
+    {
+      "id": "scotiabank-saddledome",
+      "name": "Scotiabank Saddledome",
+      "type": "arena",
+      "city": "Calgary",
+      "state": "AB",
+      "region": "Calgary",
+      "capacity": 19289,
+      "latitude": 51.0374,
+      "longitude": -114.0519,
+      "nearbyRoads": "",
+      "timeZone": "America/Edmonton",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Flames",
+        "Saddledome",
+        "NHL"
+      ]
+    },
+    {
+      "id": "amerant-bank-arena",
+      "name": "Amerant Bank Arena",
+      "type": "arena",
+      "city": "Sunrise",
+      "state": "FL",
+      "region": "South Florida",
+      "capacity": 19250,
+      "latitude": 26.1584,
+      "longitude": -80.3256,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Panthers",
+        "FLA Live Arena",
+        "NHL"
+      ]
+    },
+    {
+      "id": "american-airlines-center",
+      "name": "American Airlines Center",
+      "type": "arena",
+      "city": "Dallas",
+      "state": "TX",
+      "region": "Dallas-Fort Worth",
+      "capacity": 19200,
+      "latitude": 32.7905,
+      "longitude": -96.8103,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Stars",
+        "Mavericks",
+        "AAC",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "td-garden",
+      "name": "TD Garden",
+      "type": "arena",
+      "city": "Boston",
+      "state": "MA",
+      "region": "Boston",
+      "capacity": 19156,
+      "latitude": 42.3662,
+      "longitude": -71.0621,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Bruins",
+        "Celtics",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "benchmark-international-arena",
+      "name": "Benchmark International Arena",
+      "type": "arena",
+      "city": "Tampa",
+      "state": "FL",
+      "region": "Tampa Bay",
+      "capacity": 19092,
+      "latitude": 27.9427,
+      "longitude": -82.4519,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Lightning",
+        "Bolts",
+        "Amalie Arena",
+        "NHL"
+      ]
+    },
+    {
+      "id": "spectrum-center",
+      "name": "Spectrum Center",
+      "type": "arena",
+      "city": "Charlotte",
+      "state": "NC",
+      "region": "Charlotte",
+      "capacity": 19077,
+      "latitude": 35.2251,
+      "longitude": -80.8392,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Hornets",
+        "NBA"
+      ]
+    },
+    {
+      "id": "keybank-center",
+      "name": "KeyBank Center",
+      "type": "arena",
+      "city": "Buffalo",
+      "state": "NY",
+      "region": "Buffalo",
+      "capacity": 19070,
+      "latitude": 42.875,
+      "longitude": -78.8764,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Sabres",
+        "NHL"
+      ]
+    },
+    {
+      "id": "crypto-com-arena",
+      "name": "Crypto.com Arena",
+      "type": "arena",
+      "city": "Los Angeles",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 19060,
+      "latitude": 34.043,
+      "longitude": -118.2673,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Kings",
+        "Lakers",
+        "Staples Center",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "rogers-arena",
+      "name": "Rogers Arena",
+      "type": "arena",
+      "city": "Vancouver",
+      "state": "BC",
+      "region": "Vancouver",
+      "capacity": 18910,
+      "latitude": 49.2778,
+      "longitude": -123.1089,
+      "nearbyRoads": "",
+      "timeZone": "America/Vancouver",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Canucks",
+        "NHL"
+      ]
+    },
+    {
+      "id": "kia-center",
+      "name": "Kia Center",
+      "type": "arena",
+      "city": "Orlando",
+      "state": "FL",
+      "region": "Orlando",
+      "capacity": 18846,
+      "latitude": 28.5392,
+      "longitude": -81.3839,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Magic",
+        "Amway Center",
+        "NBA"
+      ]
+    },
+    {
+      "id": "target-center",
+      "name": "Target Center",
+      "type": "arena",
+      "city": "Minneapolis",
+      "state": "MN",
+      "region": "Twin Cities",
+      "capacity": 18798,
+      "latitude": 44.9795,
+      "longitude": -93.2761,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Timberwolves",
+        "Wolves",
+        "NBA"
+      ]
+    },
+    {
+      "id": "canadian-tire-centre",
+      "name": "Canadian Tire Centre",
+      "type": "arena",
+      "city": "Ottawa",
+      "state": "ON",
+      "region": "Ottawa",
+      "capacity": 18652,
+      "latitude": 45.2969,
+      "longitude": -75.9271,
+      "nearbyRoads": "",
+      "timeZone": "America/Toronto",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Senators",
+        "Sens",
+        "NHL"
+      ]
+    },
+    {
+      "id": "frost-bank-center",
+      "name": "Frost Bank Center",
+      "type": "arena",
+      "city": "San Antonio",
+      "state": "TX",
+      "region": "San Antonio",
+      "capacity": 18418,
+      "latitude": 29.427,
+      "longitude": -98.4375,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Spurs",
+        "AT&T Center",
+        "NBA"
+      ]
+    },
+    {
+      "id": "ppg-paints-arena",
+      "name": "PPG Paints Arena",
+      "type": "arena",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "region": "Pittsburgh",
+      "capacity": 18387,
+      "latitude": 40.4394,
+      "longitude": -79.9892,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Penguins",
+        "Pens",
+        "NHL"
+      ]
+    },
+    {
+      "id": "rogers-place",
+      "name": "Rogers Place",
+      "type": "arena",
+      "city": "Edmonton",
+      "state": "AB",
+      "region": "Edmonton",
+      "capacity": 18347,
+      "latitude": 53.5469,
+      "longitude": -113.4979,
+      "nearbyRoads": "",
+      "timeZone": "America/Edmonton",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Oilers",
+        "NHL"
+      ]
+    },
+    {
+      "id": "delta-center",
+      "name": "Delta Center",
+      "type": "arena",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "region": "Salt Lake City",
+      "capacity": 18306,
+      "latitude": 40.7683,
+      "longitude": -111.9011,
+      "nearbyRoads": "",
+      "timeZone": "America/Denver",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Mammoth",
+        "Jazz",
+        "Vivint Arena",
+        "NHL",
+        "NBA"
+      ]
+    },
+    {
+      "id": "paycom-center",
+      "name": "Paycom Center",
+      "type": "arena",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "region": "Oklahoma City",
+      "capacity": 18203,
+      "latitude": 35.4634,
+      "longitude": -97.5151,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Thunder",
+        "NBA"
+      ]
+    },
+    {
+      "id": "nationwide-arena",
+      "name": "Nationwide Arena",
+      "type": "arena",
+      "city": "Columbus",
+      "state": "OH",
+      "region": "Columbus",
+      "capacity": 18144,
+      "latitude": 39.9693,
+      "longitude": -83.0061,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Blue Jackets",
+        "NHL"
+      ]
+    },
+    {
+      "id": "enterprise-center",
+      "name": "Enterprise Center",
+      "type": "arena",
+      "city": "St. Louis",
+      "state": "MO",
+      "region": "St. Louis",
+      "capacity": 18096,
+      "latitude": 38.6268,
+      "longitude": -90.2027,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Blues",
+        "NHL"
+      ]
+    },
+    {
+      "id": "chase-center",
+      "name": "Chase Center",
+      "type": "arena",
+      "city": "San Francisco",
+      "state": "CA",
+      "region": "Bay Area",
+      "capacity": 18064,
+      "latitude": 37.768,
+      "longitude": -122.3877,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Warriors",
+        "NBA"
+      ]
+    },
+    {
+      "id": "toyota-center",
+      "name": "Toyota Center",
+      "type": "arena",
+      "city": "Houston",
+      "state": "TX",
+      "region": "Houston",
+      "capacity": 18055,
+      "latitude": 29.7508,
+      "longitude": -95.3621,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Rockets",
+        "NBA"
+      ]
+    },
+    {
+      "id": "intuit-dome",
+      "name": "Intuit Dome",
+      "type": "arena",
+      "city": "Inglewood",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 18000,
+      "latitude": 33.945,
+      "longitude": -118.343,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Clippers",
+        "NBA"
+      ]
+    },
+    {
+      "id": "grand-casino-arena",
+      "name": "Grand Casino Arena",
+      "type": "arena",
+      "city": "Saint Paul",
+      "state": "MN",
+      "region": "Twin Cities",
+      "capacity": 17954,
+      "latitude": 44.9448,
+      "longitude": -93.101,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Wild",
+        "Xcel Energy Center",
+        "NHL"
+      ]
+    },
+    {
+      "id": "fedexforum",
+      "name": "FedExForum",
+      "type": "arena",
+      "city": "Memphis",
+      "state": "TN",
+      "region": "Memphis",
+      "capacity": 17794,
+      "latitude": 35.1382,
+      "longitude": -90.0506,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Grizzlies",
+        "NBA"
+      ]
+    },
+    {
+      "id": "barclays-center",
+      "name": "Barclays Center",
+      "type": "arena",
+      "city": "Brooklyn",
+      "state": "NY",
+      "region": "New York City",
+      "capacity": 17732,
+      "latitude": 40.6826,
+      "longitude": -73.9754,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Nets",
+        "NBA"
+      ]
+    },
+    {
+      "id": "golden-1-center",
+      "name": "Golden 1 Center",
+      "type": "arena",
+      "city": "Sacramento",
+      "state": "CA",
+      "region": "Sacramento",
+      "capacity": 17608,
+      "latitude": 38.5802,
+      "longitude": -121.4997,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Kings",
+        "NBA"
+      ]
+    },
+    {
+      "id": "sap-center",
+      "name": "SAP Center",
+      "type": "arena",
+      "city": "San Jose",
+      "state": "CA",
+      "region": "Bay Area",
+      "capacity": 17562,
+      "latitude": 37.3327,
+      "longitude": -121.901,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Sharks",
+        "Shark Tank",
+        "NHL"
+      ]
+    },
+    {
+      "id": "t-mobile-arena",
+      "name": "T-Mobile Arena",
+      "type": "arena",
+      "city": "Las Vegas",
+      "state": "NV",
+      "region": "Las Vegas",
+      "capacity": 17500,
+      "latitude": 36.1029,
+      "longitude": -115.1784,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Golden Knights",
+        "NHL"
+      ]
+    },
+    {
+      "id": "fiserv-forum",
+      "name": "Fiserv Forum",
+      "type": "arena",
+      "city": "Milwaukee",
+      "state": "WI",
+      "region": "Milwaukee",
+      "capacity": 17341,
+      "latitude": 43.0451,
+      "longitude": -87.9172,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Bucks",
+        "NBA"
+      ]
+    },
+    {
+      "id": "gainbridge-fieldhouse",
+      "name": "Gainbridge Fieldhouse",
+      "type": "arena",
+      "city": "Indianapolis",
+      "state": "IN",
+      "region": "Indianapolis",
+      "capacity": 17274,
+      "latitude": 39.764,
+      "longitude": -86.1555,
+      "nearbyRoads": "",
+      "timeZone": "America/Indiana/Indianapolis",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Pacers",
+        "NBA"
+      ]
+    },
+    {
+      "id": "ubs-arena",
+      "name": "UBS Arena",
+      "type": "arena",
+      "city": "Elmont",
+      "state": "NY",
+      "region": "New York City",
+      "capacity": 17255,
+      "latitude": 40.7118,
+      "longitude": -73.7259,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Islanders",
+        "Belmont Park",
+        "NHL"
+      ]
+    },
+    {
+      "id": "honda-center",
+      "name": "Honda Center",
+      "type": "arena",
+      "city": "Anaheim",
+      "state": "CA",
+      "region": "Los Angeles",
+      "capacity": 17174,
+      "latitude": 33.8078,
+      "longitude": -117.8765,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Ducks",
+        "NHL"
+      ]
+    },
+    {
+      "id": "bridgestone-arena",
+      "name": "Bridgestone Arena",
+      "type": "arena",
+      "city": "Nashville",
+      "state": "TN",
+      "region": "Nashville",
+      "capacity": 17159,
+      "latitude": 36.1592,
+      "longitude": -86.7785,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Predators",
+        "Preds",
+        "NHL"
+      ]
+    },
+    {
+      "id": "climate-pledge-arena",
+      "name": "Climate Pledge Arena",
+      "type": "arena",
+      "city": "Seattle",
+      "state": "WA",
+      "region": "Seattle",
+      "capacity": 17151,
+      "latitude": 47.6221,
+      "longitude": -122.354,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Kraken",
+        "NHL"
+      ]
+    },
+    {
+      "id": "mortgage-matchup-center",
+      "name": "Mortgage Matchup Center",
+      "type": "arena",
+      "city": "Phoenix",
+      "state": "AZ",
+      "region": "Phoenix",
+      "capacity": 17071,
+      "latitude": 33.4457,
+      "longitude": -112.0712,
+      "nearbyRoads": "",
+      "timeZone": "America/Phoenix",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Suns",
+        "Footprint Center",
+        "NBA"
+      ]
+    },
+    {
+      "id": "state-farm-arena",
+      "name": "State Farm Arena",
+      "type": "arena",
+      "city": "Atlanta",
+      "state": "GA",
+      "region": "Atlanta",
+      "capacity": 17044,
+      "latitude": 33.7573,
+      "longitude": -84.3963,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Hawks",
+        "NBA"
+      ]
+    },
+    {
+      "id": "smoothie-king-center",
+      "name": "Smoothie King Center",
+      "type": "arena",
+      "city": "New Orleans",
+      "state": "LA",
+      "region": "New Orleans",
+      "capacity": 16867,
+      "latitude": 29.949,
+      "longitude": -90.0821,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Pelicans",
+        "NBA"
+      ]
+    },
+    {
+      "id": "prudential-center",
+      "name": "Prudential Center",
+      "type": "arena",
+      "city": "Newark",
+      "state": "NJ",
+      "region": "New York City",
+      "capacity": 16514,
+      "latitude": 40.7334,
+      "longitude": -74.1712,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Devils",
+        "The Rock",
+        "NHL"
+      ]
+    },
+    {
+      "id": "canada-life-centre",
+      "name": "Canada Life Centre",
+      "type": "arena",
+      "city": "Winnipeg",
+      "state": "MB",
+      "region": "Winnipeg",
+      "capacity": 15225,
+      "latitude": 49.8928,
+      "longitude": -97.1436,
+      "nearbyRoads": "",
+      "timeZone": "America/Winnipeg",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Jets",
+        "NHL"
+      ]
+    },
+    {
+      "id": "sutter-health-park",
+      "name": "Sutter Health Park",
+      "type": "ballpark",
+      "city": "Sacramento",
+      "state": "CA",
+      "region": "Sacramento",
+      "capacity": 13416,
+      "latitude": 38.5799,
+      "longitude": -121.5125,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Athletics",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "2529"
+      }
+    },
+    {
+      "id": "bowman-field",
+      "name": "Journey Bank Ballpark at Historic Bowman Field",
+      "type": "ballpark",
+      "city": "Williamsport",
+      "state": "PA",
+      "region": "Williamsport",
+      "capacity": 2366,
+      "latitude": 41.2425,
+      "longitude": -77.047,
+      "nearbyRoads": "",
+      "timeZone": "America/New_York",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Little League Classic",
+        "Bowman Field",
+        "MLB"
+      ],
+      "shortName": "Bowman Field"
+    }
+  ],
+  "teams": [
+    {
+      "id": "anaheim-ducks",
+      "name": "Anaheim Ducks",
+      "shortName": "Ducks",
+      "abbreviation": "ANA",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Anaheim",
+      "homeState": "CA",
+      "colors": [
+        "#F47A38",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "ANA"
+      },
+      "homeVenueId": "honda-center"
+    },
+    {
+      "id": "boston-bruins",
+      "name": "Boston Bruins",
+      "shortName": "Bruins",
+      "abbreviation": "BOS",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Boston",
+      "homeState": "MA",
+      "colors": [
+        "#FFB81C",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "BOS"
+      },
+      "homeVenueId": "td-garden"
+    },
+    {
+      "id": "buffalo-sabres",
+      "name": "Buffalo Sabres",
+      "shortName": "Sabres",
+      "abbreviation": "BUF",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Buffalo",
+      "homeState": "NY",
+      "colors": [
+        "#003087",
+        "#FFB81C"
+      ],
+      "sourceIds": {
+        "nhl": "BUF"
+      },
+      "homeVenueId": "keybank-center"
+    },
+    {
+      "id": "calgary-flames",
+      "name": "Calgary Flames",
+      "shortName": "Flames",
+      "abbreviation": "CGY",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Calgary",
+      "homeState": "AB",
+      "colors": [
+        "#C8102E",
+        "#F1BE48"
+      ],
+      "sourceIds": {
+        "nhl": "CGY"
+      },
+      "homeVenueId": "scotiabank-saddledome"
+    },
+    {
+      "id": "carolina-hurricanes",
+      "name": "Carolina Hurricanes",
+      "shortName": "Hurricanes",
+      "abbreviation": "CAR",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Raleigh",
+      "homeState": "NC",
+      "colors": [
+        "#CE1126",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "CAR"
+      },
+      "homeVenueId": "lenovo-center",
+      "symbol": "hurricane",
+      "tags": [
+        "Canes"
+      ]
+    },
+    {
+      "id": "chicago-blackhawks",
+      "name": "Chicago Blackhawks",
+      "shortName": "Blackhawks",
+      "abbreviation": "CHI",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Chicago",
+      "homeState": "IL",
+      "colors": [
+        "#CF0A2C",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "CHI"
+      },
+      "homeVenueId": "united-center"
+    },
+    {
+      "id": "colorado-avalanche",
+      "name": "Colorado Avalanche",
+      "shortName": "Avalanche",
+      "abbreviation": "COL",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Denver",
+      "homeState": "CO",
+      "colors": [
+        "#6F263D",
+        "#236192"
+      ],
+      "sourceIds": {
+        "nhl": "COL"
+      },
+      "homeVenueId": "ball-arena"
+    },
+    {
+      "id": "columbus-blue-jackets",
+      "name": "Columbus Blue Jackets",
+      "shortName": "Blue Jackets",
+      "abbreviation": "CBJ",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Columbus",
+      "homeState": "OH",
+      "colors": [
+        "#002654",
+        "#CE1126"
+      ],
+      "sourceIds": {
+        "nhl": "CBJ"
+      },
+      "homeVenueId": "nationwide-arena"
+    },
+    {
+      "id": "dallas-stars",
+      "name": "Dallas Stars",
+      "shortName": "Stars",
+      "abbreviation": "DAL",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Dallas",
+      "homeState": "TX",
+      "colors": [
+        "#006847",
+        "#8F8F8C"
+      ],
+      "sourceIds": {
+        "nhl": "DAL"
+      },
+      "homeVenueId": "american-airlines-center"
+    },
+    {
+      "id": "detroit-red-wings",
+      "name": "Detroit Red Wings",
+      "shortName": "Red Wings",
+      "abbreviation": "DET",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Detroit",
+      "homeState": "MI",
+      "colors": [
+        "#CE1126",
+        "#FFFFFF"
+      ],
+      "sourceIds": {
+        "nhl": "DET"
+      },
+      "homeVenueId": "little-caesars-arena"
+    },
+    {
+      "id": "edmonton-oilers",
+      "name": "Edmonton Oilers",
+      "shortName": "Oilers",
+      "abbreviation": "EDM",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Edmonton",
+      "homeState": "AB",
+      "colors": [
+        "#041E42",
+        "#FF4C00"
+      ],
+      "sourceIds": {
+        "nhl": "EDM"
+      },
+      "homeVenueId": "rogers-place"
+    },
+    {
+      "id": "florida-panthers",
+      "name": "Florida Panthers",
+      "shortName": "Panthers",
+      "abbreviation": "FLA",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Sunrise",
+      "homeState": "FL",
+      "colors": [
+        "#041E42",
+        "#C8102E"
+      ],
+      "sourceIds": {
+        "nhl": "FLA"
+      },
+      "homeVenueId": "amerant-bank-arena"
+    },
+    {
+      "id": "los-angeles-kings",
+      "name": "Los Angeles Kings",
+      "shortName": "Kings",
+      "abbreviation": "LAK",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Los Angeles",
+      "homeState": "CA",
+      "colors": [
+        "#111111",
+        "#A2AAAD"
+      ],
+      "sourceIds": {
+        "nhl": "LAK"
+      },
+      "homeVenueId": "crypto-com-arena"
+    },
+    {
+      "id": "minnesota-wild",
+      "name": "Minnesota Wild",
+      "shortName": "Wild",
+      "abbreviation": "MIN",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Saint Paul",
+      "homeState": "MN",
+      "colors": [
+        "#154734",
+        "#A6192E"
+      ],
+      "sourceIds": {
+        "nhl": "MIN"
+      },
+      "homeVenueId": "grand-casino-arena"
+    },
+    {
+      "id": "montreal-canadiens",
+      "name": "Montreal Canadiens",
+      "shortName": "Canadiens",
+      "abbreviation": "MTL",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Montreal",
+      "homeState": "QC",
+      "colors": [
+        "#AF1E2D",
+        "#192168"
+      ],
+      "sourceIds": {
+        "nhl": "MTL"
+      },
+      "homeVenueId": "bell-centre"
+    },
+    {
+      "id": "nashville-predators",
+      "name": "Nashville Predators",
+      "shortName": "Predators",
+      "abbreviation": "NSH",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Nashville",
+      "homeState": "TN",
+      "colors": [
+        "#FFB81C",
+        "#041E42"
+      ],
+      "sourceIds": {
+        "nhl": "NSH"
+      },
+      "homeVenueId": "bridgestone-arena"
+    },
+    {
+      "id": "new-jersey-devils",
+      "name": "New Jersey Devils",
+      "shortName": "Devils",
+      "abbreviation": "NJD",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Newark",
+      "homeState": "NJ",
+      "colors": [
+        "#CE1126",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "NJD"
+      },
+      "homeVenueId": "prudential-center"
+    },
+    {
+      "id": "new-york-islanders",
+      "name": "New York Islanders",
+      "shortName": "Islanders",
+      "abbreviation": "NYI",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Elmont",
+      "homeState": "NY",
+      "colors": [
+        "#00539B",
+        "#F47D30"
+      ],
+      "sourceIds": {
+        "nhl": "NYI"
+      },
+      "homeVenueId": "ubs-arena"
+    },
+    {
+      "id": "new-york-rangers",
+      "name": "New York Rangers",
+      "shortName": "Rangers",
+      "abbreviation": "NYR",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "New York",
+      "homeState": "NY",
+      "colors": [
+        "#0038A8",
+        "#CE1126"
+      ],
+      "sourceIds": {
+        "nhl": "NYR"
+      },
+      "homeVenueId": "madison-square-garden"
+    },
+    {
+      "id": "ottawa-senators",
+      "name": "Ottawa Senators",
+      "shortName": "Senators",
+      "abbreviation": "OTT",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Ottawa",
+      "homeState": "ON",
+      "colors": [
+        "#DA1A32",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "OTT"
+      },
+      "homeVenueId": "canadian-tire-centre"
+    },
+    {
+      "id": "philadelphia-flyers",
+      "name": "Philadelphia Flyers",
+      "shortName": "Flyers",
+      "abbreviation": "PHI",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Philadelphia",
+      "homeState": "PA",
+      "colors": [
+        "#F74902",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "PHI"
+      },
+      "homeVenueId": "xfinity-mobile-arena"
+    },
+    {
+      "id": "pittsburgh-penguins",
+      "name": "Pittsburgh Penguins",
+      "shortName": "Penguins",
+      "abbreviation": "PIT",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Pittsburgh",
+      "homeState": "PA",
+      "colors": [
+        "#000000",
+        "#FCB514"
+      ],
+      "sourceIds": {
+        "nhl": "PIT"
+      },
+      "homeVenueId": "ppg-paints-arena"
+    },
+    {
+      "id": "san-jose-sharks",
+      "name": "San Jose Sharks",
+      "shortName": "Sharks",
+      "abbreviation": "SJS",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "San Jose",
+      "homeState": "CA",
+      "colors": [
+        "#006D75",
+        "#000000"
+      ],
+      "sourceIds": {
+        "nhl": "SJS"
+      },
+      "homeVenueId": "sap-center"
+    },
+    {
+      "id": "seattle-kraken",
+      "name": "Seattle Kraken",
+      "shortName": "Kraken",
+      "abbreviation": "SEA",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Seattle",
+      "homeState": "WA",
+      "colors": [
+        "#001628",
+        "#99D9D9"
+      ],
+      "sourceIds": {
+        "nhl": "SEA"
+      },
+      "homeVenueId": "climate-pledge-arena"
+    },
+    {
+      "id": "st-louis-blues",
+      "name": "St. Louis Blues",
+      "shortName": "Blues",
+      "abbreviation": "STL",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "St. Louis",
+      "homeState": "MO",
+      "colors": [
+        "#002F87",
+        "#FCB514"
+      ],
+      "sourceIds": {
+        "nhl": "STL"
+      },
+      "homeVenueId": "enterprise-center"
+    },
+    {
+      "id": "tampa-bay-lightning",
+      "name": "Tampa Bay Lightning",
+      "shortName": "Lightning",
+      "abbreviation": "TBL",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Tampa",
+      "homeState": "FL",
+      "colors": [
+        "#002868",
+        "#FFFFFF"
+      ],
+      "sourceIds": {
+        "nhl": "TBL"
+      },
+      "homeVenueId": "benchmark-international-arena"
+    },
+    {
+      "id": "toronto-maple-leafs",
+      "name": "Toronto Maple Leafs",
+      "shortName": "Maple Leafs",
+      "abbreviation": "TOR",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Toronto",
+      "homeState": "ON",
+      "colors": [
+        "#00205B",
+        "#FFFFFF"
+      ],
+      "sourceIds": {
+        "nhl": "TOR"
+      },
+      "homeVenueId": "scotiabank-arena"
+    },
+    {
+      "id": "utah-mammoth",
+      "name": "Utah Mammoth",
+      "shortName": "Mammoth",
+      "abbreviation": "UTA",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Salt Lake City",
+      "homeState": "UT",
+      "colors": [
+        "#6CACE4",
+        "#010101"
+      ],
+      "sourceIds": {
+        "nhl": "UTA"
+      },
+      "homeVenueId": "delta-center"
+    },
+    {
+      "id": "vancouver-canucks",
+      "name": "Vancouver Canucks",
+      "shortName": "Canucks",
+      "abbreviation": "VAN",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Vancouver",
+      "homeState": "BC",
+      "colors": [
+        "#00205B",
+        "#00843D"
+      ],
+      "sourceIds": {
+        "nhl": "VAN"
+      },
+      "homeVenueId": "rogers-arena"
+    },
+    {
+      "id": "vegas-golden-knights",
+      "name": "Vegas Golden Knights",
+      "shortName": "Golden Knights",
+      "abbreviation": "VGK",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Las Vegas",
+      "homeState": "NV",
+      "colors": [
+        "#B4975A",
+        "#333F42"
+      ],
+      "sourceIds": {
+        "nhl": "VGK"
+      },
+      "homeVenueId": "t-mobile-arena"
+    },
+    {
+      "id": "washington-capitals",
+      "name": "Washington Capitals",
+      "shortName": "Capitals",
+      "abbreviation": "WSH",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Washington",
+      "homeState": "DC",
+      "colors": [
+        "#C8102E",
+        "#041E42"
+      ],
+      "sourceIds": {
+        "nhl": "WSH"
+      },
+      "homeVenueId": "capital-one-arena"
+    },
+    {
+      "id": "winnipeg-jets",
+      "name": "Winnipeg Jets",
+      "shortName": "Jets",
+      "abbreviation": "WPG",
+      "league": "NHL",
+      "kind": "hockey",
+      "homeCity": "Winnipeg",
+      "homeState": "MB",
+      "colors": [
+        "#041E42",
+        "#004C97"
+      ],
+      "sourceIds": {
+        "nhl": "WPG"
+      },
+      "homeVenueId": "canada-life-centre"
+    },
+    {
+      "id": "arizona-diamondbacks",
+      "name": "Arizona Diamondbacks",
+      "shortName": "D-backs",
+      "abbreviation": "AZ",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Phoenix",
+      "homeState": "AZ",
+      "colors": [
+        "#A71930",
+        "#E3D4AD"
+      ],
+      "homeVenueId": "chase-field",
+      "sourceIds": {
+        "mlb": "109"
+      }
+    },
+    {
+      "id": "athletics",
+      "name": "Athletics",
+      "shortName": "Athletics",
+      "abbreviation": "ATH",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Sacramento",
+      "homeState": "CA",
+      "colors": [
+        "#003831",
+        "#EFB21E"
+      ],
+      "homeVenueId": "sutter-health-park",
+      "sourceIds": {
+        "mlb": "133"
+      }
+    },
+    {
+      "id": "atlanta-braves",
+      "name": "Atlanta Braves",
+      "shortName": "Braves",
+      "abbreviation": "ATL",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Atlanta",
+      "homeState": "GA",
+      "colors": [
+        "#CE1141",
+        "#13274F"
+      ],
+      "homeVenueId": "truist-park",
+      "sourceIds": {
+        "mlb": "144"
+      }
+    },
+    {
+      "id": "baltimore-orioles",
+      "name": "Baltimore Orioles",
+      "shortName": "Orioles",
+      "abbreviation": "BAL",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Baltimore",
+      "homeState": "MD",
+      "colors": [
+        "#DF4601",
+        "#000000"
+      ],
+      "homeVenueId": "camden-yards",
+      "sourceIds": {
+        "mlb": "110"
+      }
+    },
+    {
+      "id": "boston-red-sox",
+      "name": "Boston Red Sox",
+      "shortName": "Red Sox",
+      "abbreviation": "BOS",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Boston",
+      "homeState": "MA",
+      "colors": [
+        "#BD3039",
+        "#0C2340"
+      ],
+      "homeVenueId": "fenway-park",
+      "sourceIds": {
+        "mlb": "111"
+      }
+    },
+    {
+      "id": "chicago-cubs",
+      "name": "Chicago Cubs",
+      "shortName": "Cubs",
+      "abbreviation": "CHC",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Chicago",
+      "homeState": "IL",
+      "colors": [
+        "#0E3386",
+        "#CC3433"
+      ],
+      "homeVenueId": "wrigley-field",
+      "sourceIds": {
+        "mlb": "112"
+      }
+    },
+    {
+      "id": "chicago-white-sox",
+      "name": "Chicago White Sox",
+      "shortName": "White Sox",
+      "abbreviation": "CWS",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Chicago",
+      "homeState": "IL",
+      "colors": [
+        "#27251F",
+        "#C4CED4"
+      ],
+      "homeVenueId": "rate-field",
+      "sourceIds": {
+        "mlb": "145"
+      }
+    },
+    {
+      "id": "cincinnati-reds",
+      "name": "Cincinnati Reds",
+      "shortName": "Reds",
+      "abbreviation": "CIN",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Cincinnati",
+      "homeState": "OH",
+      "colors": [
+        "#C6011F",
+        "#000000"
+      ],
+      "homeVenueId": "great-american-ball-park",
+      "sourceIds": {
+        "mlb": "113"
+      }
+    },
+    {
+      "id": "cleveland-guardians",
+      "name": "Cleveland Guardians",
+      "shortName": "Guardians",
+      "abbreviation": "CLE",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Cleveland",
+      "homeState": "OH",
+      "colors": [
+        "#00385D",
+        "#E50022"
+      ],
+      "homeVenueId": "progressive-field",
+      "sourceIds": {
+        "mlb": "114"
+      }
+    },
+    {
+      "id": "colorado-rockies",
+      "name": "Colorado Rockies",
+      "shortName": "Rockies",
+      "abbreviation": "COL",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Denver",
+      "homeState": "CO",
+      "colors": [
+        "#33006F",
+        "#C4CED4"
+      ],
+      "homeVenueId": "coors-field",
+      "sourceIds": {
+        "mlb": "115"
+      }
+    },
+    {
+      "id": "detroit-tigers",
+      "name": "Detroit Tigers",
+      "shortName": "Tigers",
+      "abbreviation": "DET",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Detroit",
+      "homeState": "MI",
+      "colors": [
+        "#0C2340",
+        "#FA4616"
+      ],
+      "homeVenueId": "comerica-park",
+      "sourceIds": {
+        "mlb": "116"
+      }
+    },
+    {
+      "id": "houston-astros",
+      "name": "Houston Astros",
+      "shortName": "Astros",
+      "abbreviation": "HOU",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Houston",
+      "homeState": "TX",
+      "colors": [
+        "#002D62",
+        "#EB6E1F"
+      ],
+      "homeVenueId": "daikin-park",
+      "sourceIds": {
+        "mlb": "117"
+      }
+    },
+    {
+      "id": "kansas-city-royals",
+      "name": "Kansas City Royals",
+      "shortName": "Royals",
+      "abbreviation": "KC",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Kansas City",
+      "homeState": "MO",
+      "colors": [
+        "#004687",
+        "#BD9B60"
+      ],
+      "homeVenueId": "kauffman-stadium",
+      "sourceIds": {
+        "mlb": "118"
+      }
+    },
+    {
+      "id": "los-angeles-angels",
+      "name": "Los Angeles Angels",
+      "shortName": "Angels",
+      "abbreviation": "LAA",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Anaheim",
+      "homeState": "CA",
+      "colors": [
+        "#BA0021",
+        "#003263"
+      ],
+      "homeVenueId": "angel-stadium",
+      "sourceIds": {
+        "mlb": "108"
+      }
+    },
+    {
+      "id": "los-angeles-dodgers",
+      "name": "Los Angeles Dodgers",
+      "shortName": "Dodgers",
+      "abbreviation": "LAD",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Los Angeles",
+      "homeState": "CA",
+      "colors": [
+        "#005A9C",
+        "#EF3E42"
+      ],
+      "homeVenueId": "dodger-stadium",
+      "sourceIds": {
+        "mlb": "119"
+      }
+    },
+    {
+      "id": "miami-marlins",
+      "name": "Miami Marlins",
+      "shortName": "Marlins",
+      "abbreviation": "MIA",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Miami",
+      "homeState": "FL",
+      "colors": [
+        "#00A3E0",
+        "#EF3340"
+      ],
+      "homeVenueId": "loandepot-park",
+      "sourceIds": {
+        "mlb": "146"
+      }
+    },
+    {
+      "id": "milwaukee-brewers",
+      "name": "Milwaukee Brewers",
+      "shortName": "Brewers",
+      "abbreviation": "MIL",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Milwaukee",
+      "homeState": "WI",
+      "colors": [
+        "#12284B",
+        "#FFC52F"
+      ],
+      "homeVenueId": "american-family-field",
+      "sourceIds": {
+        "mlb": "158"
+      }
+    },
+    {
+      "id": "minnesota-twins",
+      "name": "Minnesota Twins",
+      "shortName": "Twins",
+      "abbreviation": "MIN",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Minneapolis",
+      "homeState": "MN",
+      "colors": [
+        "#002B5C",
+        "#D31145"
+      ],
+      "homeVenueId": "target-field",
+      "sourceIds": {
+        "mlb": "142"
+      }
+    },
+    {
+      "id": "new-york-mets",
+      "name": "New York Mets",
+      "shortName": "Mets",
+      "abbreviation": "NYM",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Flushing",
+      "homeState": "NY",
+      "colors": [
+        "#002D72",
+        "#FF5910"
+      ],
+      "homeVenueId": "citi-field",
+      "sourceIds": {
+        "mlb": "121"
+      }
+    },
+    {
+      "id": "new-york-yankees",
+      "name": "New York Yankees",
+      "shortName": "Yankees",
+      "abbreviation": "NYY",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Bronx",
+      "homeState": "NY",
+      "colors": [
+        "#0C2340",
+        "#C4CED3"
+      ],
+      "homeVenueId": "yankee-stadium",
+      "sourceIds": {
+        "mlb": "147"
+      }
+    },
+    {
+      "id": "philadelphia-phillies",
+      "name": "Philadelphia Phillies",
+      "shortName": "Phillies",
+      "abbreviation": "PHI",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Philadelphia",
+      "homeState": "PA",
+      "colors": [
+        "#E81828",
+        "#002D72"
+      ],
+      "homeVenueId": "citizens-bank-park",
+      "sourceIds": {
+        "mlb": "143"
+      }
+    },
+    {
+      "id": "pittsburgh-pirates",
+      "name": "Pittsburgh Pirates",
+      "shortName": "Pirates",
+      "abbreviation": "PIT",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Pittsburgh",
+      "homeState": "PA",
+      "colors": [
+        "#27251F",
+        "#FDB827"
+      ],
+      "homeVenueId": "pnc-park",
+      "sourceIds": {
+        "mlb": "134"
+      }
+    },
+    {
+      "id": "san-diego-padres",
+      "name": "San Diego Padres",
+      "shortName": "Padres",
+      "abbreviation": "SD",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "San Diego",
+      "homeState": "CA",
+      "colors": [
+        "#2F241D",
+        "#FFC425"
+      ],
+      "homeVenueId": "petco-park",
+      "sourceIds": {
+        "mlb": "135"
+      }
+    },
+    {
+      "id": "san-francisco-giants",
+      "name": "San Francisco Giants",
+      "shortName": "Giants",
+      "abbreviation": "SF",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "San Francisco",
+      "homeState": "CA",
+      "colors": [
+        "#FD5A1E",
+        "#27251F"
+      ],
+      "homeVenueId": "oracle-park",
+      "sourceIds": {
+        "mlb": "137"
+      }
+    },
+    {
+      "id": "seattle-mariners",
+      "name": "Seattle Mariners",
+      "shortName": "Mariners",
+      "abbreviation": "SEA",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Seattle",
+      "homeState": "WA",
+      "colors": [
+        "#0C2C56",
+        "#005C5C"
+      ],
+      "homeVenueId": "t-mobile-park",
+      "sourceIds": {
+        "mlb": "136"
+      }
+    },
+    {
+      "id": "st-louis-cardinals",
+      "name": "St. Louis Cardinals",
+      "shortName": "Cardinals",
+      "abbreviation": "STL",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "St. Louis",
+      "homeState": "MO",
+      "colors": [
+        "#C41E3A",
+        "#0C2340"
+      ],
+      "homeVenueId": "busch-stadium",
+      "sourceIds": {
+        "mlb": "138"
+      }
+    },
+    {
+      "id": "tampa-bay-rays",
+      "name": "Tampa Bay Rays",
+      "shortName": "Rays",
+      "abbreviation": "TB",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "St. Petersburg",
+      "homeState": "FL",
+      "colors": [
+        "#092C5C",
+        "#8FBCE6"
+      ],
+      "homeVenueId": "tropicana-field",
+      "sourceIds": {
+        "mlb": "139"
+      }
+    },
+    {
+      "id": "texas-rangers",
+      "name": "Texas Rangers",
+      "shortName": "Rangers",
+      "abbreviation": "TEX",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Arlington",
+      "homeState": "TX",
+      "colors": [
+        "#003278",
+        "#C0111F"
+      ],
+      "homeVenueId": "globe-life-field",
+      "sourceIds": {
+        "mlb": "140"
+      }
+    },
+    {
+      "id": "toronto-blue-jays",
+      "name": "Toronto Blue Jays",
+      "shortName": "Blue Jays",
+      "abbreviation": "TOR",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Toronto",
+      "homeState": "ON",
+      "colors": [
+        "#134A8E",
+        "#E8291C"
+      ],
+      "homeVenueId": "rogers-centre",
+      "sourceIds": {
+        "mlb": "141"
+      }
+    },
+    {
+      "id": "washington-nationals",
+      "name": "Washington Nationals",
+      "shortName": "Nationals",
+      "abbreviation": "WSH",
+      "league": "MLB",
+      "kind": "baseball",
+      "homeCity": "Washington",
+      "homeState": "DC",
+      "colors": [
+        "#AB0003",
+        "#14225A"
+      ],
+      "homeVenueId": "nationals-park",
+      "sourceIds": {
+        "mlb": "120"
+      }
+    },
+    {
+      "id": "atlanta-hawks",
+      "name": "Atlanta Hawks",
+      "shortName": "Hawks",
+      "abbreviation": "ATL",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Atlanta",
+      "homeState": "GA",
+      "colors": [
+        "#C8102E",
+        "#FDB927"
+      ],
+      "homeVenueId": "state-farm-arena",
+      "sourceIds": {
+        "espn": "1"
+      }
+    },
+    {
+      "id": "boston-celtics",
+      "name": "Boston Celtics",
+      "shortName": "Celtics",
+      "abbreviation": "BOS",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Boston",
+      "homeState": "MA",
+      "colors": [
+        "#008348",
+        "#000000"
+      ],
+      "homeVenueId": "td-garden",
+      "sourceIds": {
+        "espn": "2"
+      }
+    },
+    {
+      "id": "brooklyn-nets",
+      "name": "Brooklyn Nets",
+      "shortName": "Nets",
+      "abbreviation": "BKN",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Brooklyn",
+      "homeState": "NY",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "homeVenueId": "barclays-center",
+      "sourceIds": {
+        "espn": "17"
+      }
+    },
+    {
+      "id": "charlotte-hornets",
+      "name": "Charlotte Hornets",
+      "shortName": "Hornets",
+      "abbreviation": "CHA",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Charlotte",
+      "homeState": "NC",
+      "colors": [
+        "#008CA8",
+        "#1D1060"
+      ],
+      "homeVenueId": "spectrum-center",
+      "sourceIds": {
+        "espn": "30"
+      }
+    },
+    {
+      "id": "chicago-bulls",
+      "name": "Chicago Bulls",
+      "shortName": "Bulls",
+      "abbreviation": "CHI",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Chicago",
+      "homeState": "IL",
+      "colors": [
+        "#CE1141",
+        "#000000"
+      ],
+      "homeVenueId": "united-center",
+      "sourceIds": {
+        "espn": "4"
+      }
+    },
+    {
+      "id": "cleveland-cavaliers",
+      "name": "Cleveland Cavaliers",
+      "shortName": "Cavaliers",
+      "abbreviation": "CLE",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Cleveland",
+      "homeState": "OH",
+      "colors": [
+        "#860038",
+        "#BC945C"
+      ],
+      "homeVenueId": "rocket-arena",
+      "sourceIds": {
+        "espn": "5"
+      }
+    },
+    {
+      "id": "dallas-mavericks",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "abbreviation": "DAL",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Dallas",
+      "homeState": "TX",
+      "colors": [
+        "#0064B1",
+        "#BBC4CA"
+      ],
+      "homeVenueId": "american-airlines-center",
+      "sourceIds": {
+        "espn": "6"
+      }
+    },
+    {
+      "id": "denver-nuggets",
+      "name": "Denver Nuggets",
+      "shortName": "Nuggets",
+      "abbreviation": "DEN",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Denver",
+      "homeState": "CO",
+      "colors": [
+        "#0E2240",
+        "#FEC524"
+      ],
+      "homeVenueId": "ball-arena",
+      "sourceIds": {
+        "espn": "7"
+      }
+    },
+    {
+      "id": "detroit-pistons",
+      "name": "Detroit Pistons",
+      "shortName": "Pistons",
+      "abbreviation": "DET",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Detroit",
+      "homeState": "MI",
+      "colors": [
+        "#1D428A",
+        "#C8102E"
+      ],
+      "homeVenueId": "little-caesars-arena",
+      "sourceIds": {
+        "espn": "8"
+      }
+    },
+    {
+      "id": "golden-state-warriors",
+      "name": "Golden State Warriors",
+      "shortName": "Warriors",
+      "abbreviation": "GSW",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "San Francisco",
+      "homeState": "CA",
+      "colors": [
+        "#1D428A",
+        "#FFC72C"
+      ],
+      "homeVenueId": "chase-center",
+      "sourceIds": {
+        "espn": "9"
+      }
+    },
+    {
+      "id": "houston-rockets",
+      "name": "Houston Rockets",
+      "shortName": "Rockets",
+      "abbreviation": "HOU",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Houston",
+      "homeState": "TX",
+      "colors": [
+        "#CE1141",
+        "#000000"
+      ],
+      "homeVenueId": "toyota-center",
+      "sourceIds": {
+        "espn": "10"
+      }
+    },
+    {
+      "id": "indiana-pacers",
+      "name": "Indiana Pacers",
+      "shortName": "Pacers",
+      "abbreviation": "IND",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Indianapolis",
+      "homeState": "IN",
+      "colors": [
+        "#002D62",
+        "#FDBB30"
+      ],
+      "homeVenueId": "gainbridge-fieldhouse",
+      "sourceIds": {
+        "espn": "11"
+      }
+    },
+    {
+      "id": "la-clippers",
+      "name": "LA Clippers",
+      "shortName": "Clippers",
+      "abbreviation": "LAC",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Inglewood",
+      "homeState": "CA",
+      "colors": [
+        "#C8102E",
+        "#1D428A"
+      ],
+      "homeVenueId": "intuit-dome",
+      "sourceIds": {
+        "espn": "12"
+      }
+    },
+    {
+      "id": "los-angeles-lakers",
+      "name": "Los Angeles Lakers",
+      "shortName": "Lakers",
+      "abbreviation": "LAL",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Los Angeles",
+      "homeState": "CA",
+      "colors": [
+        "#552583",
+        "#FDB927"
+      ],
+      "homeVenueId": "crypto-com-arena",
+      "sourceIds": {
+        "espn": "13"
+      }
+    },
+    {
+      "id": "memphis-grizzlies",
+      "name": "Memphis Grizzlies",
+      "shortName": "Grizzlies",
+      "abbreviation": "MEM",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Memphis",
+      "homeState": "TN",
+      "colors": [
+        "#5D76A9",
+        "#12173F"
+      ],
+      "homeVenueId": "fedexforum",
+      "sourceIds": {
+        "espn": "29"
+      }
+    },
+    {
+      "id": "miami-heat",
+      "name": "Miami Heat",
+      "shortName": "Heat",
+      "abbreviation": "MIA",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Miami",
+      "homeState": "FL",
+      "colors": [
+        "#98002E",
+        "#F9A01B"
+      ],
+      "homeVenueId": "kaseya-center",
+      "sourceIds": {
+        "espn": "14"
+      }
+    },
+    {
+      "id": "milwaukee-bucks",
+      "name": "Milwaukee Bucks",
+      "shortName": "Bucks",
+      "abbreviation": "MIL",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Milwaukee",
+      "homeState": "WI",
+      "colors": [
+        "#00471B",
+        "#EEE1C6"
+      ],
+      "homeVenueId": "fiserv-forum",
+      "sourceIds": {
+        "espn": "15"
+      }
+    },
+    {
+      "id": "minnesota-timberwolves",
+      "name": "Minnesota Timberwolves",
+      "shortName": "Timberwolves",
+      "abbreviation": "MIN",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Minneapolis",
+      "homeState": "MN",
+      "colors": [
+        "#0C2340",
+        "#236192"
+      ],
+      "homeVenueId": "target-center",
+      "sourceIds": {
+        "espn": "16"
+      }
+    },
+    {
+      "id": "new-orleans-pelicans",
+      "name": "New Orleans Pelicans",
+      "shortName": "Pelicans",
+      "abbreviation": "NOP",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "New Orleans",
+      "homeState": "LA",
+      "colors": [
+        "#0C2340",
+        "#C8102E"
+      ],
+      "homeVenueId": "smoothie-king-center",
+      "sourceIds": {
+        "espn": "3"
+      }
+    },
+    {
+      "id": "new-york-knicks",
+      "name": "New York Knicks",
+      "shortName": "Knicks",
+      "abbreviation": "NYK",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "New York",
+      "homeState": "NY",
+      "colors": [
+        "#006BB6",
+        "#F58426"
+      ],
+      "homeVenueId": "madison-square-garden",
+      "sourceIds": {
+        "espn": "18"
+      }
+    },
+    {
+      "id": "oklahoma-city-thunder",
+      "name": "Oklahoma City Thunder",
+      "shortName": "Thunder",
+      "abbreviation": "OKC",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Oklahoma City",
+      "homeState": "OK",
+      "colors": [
+        "#007AC1",
+        "#EF3B24"
+      ],
+      "homeVenueId": "paycom-center",
+      "sourceIds": {
+        "espn": "25"
+      }
+    },
+    {
+      "id": "orlando-magic",
+      "name": "Orlando Magic",
+      "shortName": "Magic",
+      "abbreviation": "ORL",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Orlando",
+      "homeState": "FL",
+      "colors": [
+        "#0077C0",
+        "#000000"
+      ],
+      "homeVenueId": "kia-center",
+      "sourceIds": {
+        "espn": "19"
+      }
+    },
+    {
+      "id": "philadelphia-76ers",
+      "name": "Philadelphia 76ers",
+      "shortName": "76ers",
+      "abbreviation": "PHI",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Philadelphia",
+      "homeState": "PA",
+      "colors": [
+        "#006BB6",
+        "#ED174C"
+      ],
+      "homeVenueId": "xfinity-mobile-arena",
+      "sourceIds": {
+        "espn": "20"
+      }
+    },
+    {
+      "id": "phoenix-suns",
+      "name": "Phoenix Suns",
+      "shortName": "Suns",
+      "abbreviation": "PHX",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Phoenix",
+      "homeState": "AZ",
+      "colors": [
+        "#1D1160",
+        "#E56020"
+      ],
+      "homeVenueId": "mortgage-matchup-center",
+      "sourceIds": {
+        "espn": "21"
+      }
+    },
+    {
+      "id": "portland-trail-blazers",
+      "name": "Portland Trail Blazers",
+      "shortName": "Trail Blazers",
+      "abbreviation": "POR",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Portland",
+      "homeState": "OR",
+      "colors": [
+        "#E03A3E",
+        "#000000"
+      ],
+      "homeVenueId": "moda-center",
+      "sourceIds": {
+        "espn": "22"
+      }
+    },
+    {
+      "id": "sacramento-kings",
+      "name": "Sacramento Kings",
+      "shortName": "Kings",
+      "abbreviation": "SAC",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Sacramento",
+      "homeState": "CA",
+      "colors": [
+        "#5A2D81",
+        "#63727A"
+      ],
+      "homeVenueId": "golden-1-center",
+      "sourceIds": {
+        "espn": "23"
+      }
+    },
+    {
+      "id": "san-antonio-spurs",
+      "name": "San Antonio Spurs",
+      "shortName": "Spurs",
+      "abbreviation": "SAS",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "San Antonio",
+      "homeState": "TX",
+      "colors": [
+        "#C4CED4",
+        "#000000"
+      ],
+      "homeVenueId": "frost-bank-center",
+      "sourceIds": {
+        "espn": "24"
+      }
+    },
+    {
+      "id": "toronto-raptors",
+      "name": "Toronto Raptors",
+      "shortName": "Raptors",
+      "abbreviation": "TOR",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Toronto",
+      "homeState": "ON",
+      "colors": [
+        "#CE1141",
+        "#000000"
+      ],
+      "homeVenueId": "scotiabank-arena",
+      "sourceIds": {
+        "espn": "28"
+      }
+    },
+    {
+      "id": "utah-jazz",
+      "name": "Utah Jazz",
+      "shortName": "Jazz",
+      "abbreviation": "UTA",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Salt Lake City",
+      "homeState": "UT",
+      "colors": [
+        "#4B2A83",
+        "#000000"
+      ],
+      "homeVenueId": "delta-center",
+      "sourceIds": {
+        "espn": "26"
+      }
+    },
+    {
+      "id": "washington-wizards",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "abbreviation": "WAS",
+      "league": "NBA",
+      "kind": "basketball",
+      "homeCity": "Washington",
+      "homeState": "DC",
+      "colors": [
+        "#002B5C",
+        "#E31837"
+      ],
+      "homeVenueId": "capital-one-arena",
+      "sourceIds": {
+        "espn": "27"
+      }
+    },
+    {
+      "id": "arizona-cardinals",
+      "name": "Arizona Cardinals",
+      "shortName": "Cardinals",
+      "abbreviation": "ARI",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Glendale",
+      "homeState": "AZ",
+      "colors": [
+        "#A40227",
+        "#000000"
+      ],
+      "homeVenueId": "state-farm-stadium",
+      "sourceIds": {
+        "espn": "22"
+      }
+    },
+    {
+      "id": "atlanta-falcons",
+      "name": "Atlanta Falcons",
+      "shortName": "Falcons",
+      "abbreviation": "ATL",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Atlanta",
+      "homeState": "GA",
+      "colors": [
+        "#A71930",
+        "#000000"
+      ],
+      "homeVenueId": "mercedes-benz-stadium",
+      "sourceIds": {
+        "espn": "1"
+      }
+    },
+    {
+      "id": "baltimore-ravens",
+      "name": "Baltimore Ravens",
+      "shortName": "Ravens",
+      "abbreviation": "BAL",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Baltimore",
+      "homeState": "MD",
+      "colors": [
+        "#29126F",
+        "#000000"
+      ],
+      "homeVenueId": "mt-bank-stadium",
+      "sourceIds": {
+        "espn": "33"
+      }
+    },
+    {
+      "id": "buffalo-bills",
+      "name": "Buffalo Bills",
+      "shortName": "Bills",
+      "abbreviation": "BUF",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Orchard Park",
+      "homeState": "NY",
+      "colors": [
+        "#00338D",
+        "#D50A0A"
+      ],
+      "homeVenueId": "highmark-stadium",
+      "sourceIds": {
+        "espn": "2"
+      }
+    },
+    {
+      "id": "carolina-panthers",
+      "name": "Carolina Panthers",
+      "shortName": "Panthers",
+      "abbreviation": "CAR",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Charlotte",
+      "homeState": "NC",
+      "colors": [
+        "#0085CA",
+        "#000000"
+      ],
+      "homeVenueId": "bank-of-america-stadium",
+      "sourceIds": {
+        "espn": "29"
+      }
+    },
+    {
+      "id": "chicago-bears",
+      "name": "Chicago Bears",
+      "shortName": "Bears",
+      "abbreviation": "CHI",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Chicago",
+      "homeState": "IL",
+      "colors": [
+        "#0B1C3A",
+        "#E64100"
+      ],
+      "homeVenueId": "soldier-field",
+      "sourceIds": {
+        "espn": "3"
+      }
+    },
+    {
+      "id": "cincinnati-bengals",
+      "name": "Cincinnati Bengals",
+      "shortName": "Bengals",
+      "abbreviation": "CIN",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Cincinnati",
+      "homeState": "OH",
+      "colors": [
+        "#FB4F14",
+        "#000000"
+      ],
+      "homeVenueId": "paycor-stadium",
+      "sourceIds": {
+        "espn": "4"
+      }
+    },
+    {
+      "id": "cleveland-browns",
+      "name": "Cleveland Browns",
+      "shortName": "Browns",
+      "abbreviation": "CLE",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Cleveland",
+      "homeState": "OH",
+      "colors": [
+        "#472A08",
+        "#FF3C00"
+      ],
+      "homeVenueId": "huntington-bank-field",
+      "sourceIds": {
+        "espn": "5"
+      }
+    },
+    {
+      "id": "dallas-cowboys",
+      "name": "Dallas Cowboys",
+      "shortName": "Cowboys",
+      "abbreviation": "DAL",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Arlington",
+      "homeState": "TX",
+      "colors": [
+        "#002A5C",
+        "#B0B7BC"
+      ],
+      "homeVenueId": "att-stadium",
+      "sourceIds": {
+        "espn": "6"
+      }
+    },
+    {
+      "id": "denver-broncos",
+      "name": "Denver Broncos",
+      "shortName": "Broncos",
+      "abbreviation": "DEN",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Denver",
+      "homeState": "CO",
+      "colors": [
+        "#FB4F14",
+        "#002244"
+      ],
+      "homeVenueId": "empower-field",
+      "sourceIds": {
+        "espn": "7"
+      }
+    },
+    {
+      "id": "detroit-lions",
+      "name": "Detroit Lions",
+      "shortName": "Lions",
+      "abbreviation": "DET",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Detroit",
+      "homeState": "MI",
+      "colors": [
+        "#0076B6",
+        "#B0B7BC"
+      ],
+      "homeVenueId": "ford-field",
+      "sourceIds": {
+        "espn": "8"
+      }
+    },
+    {
+      "id": "green-bay-packers",
+      "name": "Green Bay Packers",
+      "shortName": "Packers",
+      "abbreviation": "GB",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Green Bay",
+      "homeState": "WI",
+      "colors": [
+        "#203731",
+        "#FFB612"
+      ],
+      "homeVenueId": "lambeau-field",
+      "sourceIds": {
+        "espn": "9"
+      }
+    },
+    {
+      "id": "houston-texans",
+      "name": "Houston Texans",
+      "shortName": "Texans",
+      "abbreviation": "HOU",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Houston",
+      "homeState": "TX",
+      "colors": [
+        "#03202F",
+        "#A71930"
+      ],
+      "homeVenueId": "nrg-stadium",
+      "sourceIds": {
+        "espn": "34"
+      }
+    },
+    {
+      "id": "indianapolis-colts",
+      "name": "Indianapolis Colts",
+      "shortName": "Colts",
+      "abbreviation": "IND",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Indianapolis",
+      "homeState": "IN",
+      "colors": [
+        "#002C5F",
+        "#A2AAAD"
+      ],
+      "homeVenueId": "lucas-oil-stadium",
+      "sourceIds": {
+        "espn": "11"
+      }
+    },
+    {
+      "id": "jacksonville-jaguars",
+      "name": "Jacksonville Jaguars",
+      "shortName": "Jaguars",
+      "abbreviation": "JAX",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Jacksonville",
+      "homeState": "FL",
+      "colors": [
+        "#006778",
+        "#D7A22A"
+      ],
+      "homeVenueId": "everbank-stadium",
+      "sourceIds": {
+        "espn": "30"
+      }
+    },
+    {
+      "id": "kansas-city-chiefs",
+      "name": "Kansas City Chiefs",
+      "shortName": "Chiefs",
+      "abbreviation": "KC",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Kansas City",
+      "homeState": "MO",
+      "colors": [
+        "#E31837",
+        "#FFB81C"
+      ],
+      "homeVenueId": "arrowhead-stadium",
+      "sourceIds": {
+        "espn": "12"
+      }
+    },
+    {
+      "id": "las-vegas-raiders",
+      "name": "Las Vegas Raiders",
+      "shortName": "Raiders",
+      "abbreviation": "LV",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Las Vegas",
+      "homeState": "NV",
+      "colors": [
+        "#000000",
+        "#A5ACAF"
+      ],
+      "homeVenueId": "allegiant-stadium",
+      "sourceIds": {
+        "espn": "13"
+      }
+    },
+    {
+      "id": "los-angeles-chargers",
+      "name": "Los Angeles Chargers",
+      "shortName": "Chargers",
+      "abbreviation": "LAC",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Inglewood",
+      "homeState": "CA",
+      "colors": [
+        "#0080C6",
+        "#FFC20E"
+      ],
+      "homeVenueId": "sofi-stadium",
+      "sourceIds": {
+        "espn": "24"
+      }
+    },
+    {
+      "id": "los-angeles-rams",
+      "name": "Los Angeles Rams",
+      "shortName": "Rams",
+      "abbreviation": "LAR",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Inglewood",
+      "homeState": "CA",
+      "colors": [
+        "#003594",
+        "#FFA300"
+      ],
+      "homeVenueId": "sofi-stadium",
+      "sourceIds": {
+        "espn": "14"
+      }
+    },
+    {
+      "id": "miami-dolphins",
+      "name": "Miami Dolphins",
+      "shortName": "Dolphins",
+      "abbreviation": "MIA",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Miami Gardens",
+      "homeState": "FL",
+      "colors": [
+        "#008E97",
+        "#FC4C02"
+      ],
+      "homeVenueId": "hard-rock-stadium",
+      "sourceIds": {
+        "espn": "15"
+      }
+    },
+    {
+      "id": "minnesota-vikings",
+      "name": "Minnesota Vikings",
+      "shortName": "Vikings",
+      "abbreviation": "MIN",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Minneapolis",
+      "homeState": "MN",
+      "colors": [
+        "#4F2683",
+        "#FFC62F"
+      ],
+      "homeVenueId": "us-bank-stadium",
+      "sourceIds": {
+        "espn": "16"
+      }
+    },
+    {
+      "id": "new-england-patriots",
+      "name": "New England Patriots",
+      "shortName": "Patriots",
+      "abbreviation": "NE",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Foxborough",
+      "homeState": "MA",
+      "colors": [
+        "#002244",
+        "#C60C30"
+      ],
+      "homeVenueId": "gillette-stadium",
+      "sourceIds": {
+        "espn": "17"
+      }
+    },
+    {
+      "id": "new-orleans-saints",
+      "name": "New Orleans Saints",
+      "shortName": "Saints",
+      "abbreviation": "NO",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "New Orleans",
+      "homeState": "LA",
+      "colors": [
+        "#D3BC8D",
+        "#101820"
+      ],
+      "homeVenueId": "caesars-superdome",
+      "sourceIds": {
+        "espn": "18"
+      }
+    },
+    {
+      "id": "new-york-giants",
+      "name": "New York Giants",
+      "shortName": "Giants",
+      "abbreviation": "NYG",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "East Rutherford",
+      "homeState": "NJ",
+      "colors": [
+        "#0B2265",
+        "#A71930"
+      ],
+      "homeVenueId": "metlife-stadium",
+      "sourceIds": {
+        "espn": "19"
+      }
+    },
+    {
+      "id": "new-york-jets",
+      "name": "New York Jets",
+      "shortName": "Jets",
+      "abbreviation": "NYJ",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "East Rutherford",
+      "homeState": "NJ",
+      "colors": [
+        "#125740",
+        "#000000"
+      ],
+      "homeVenueId": "metlife-stadium",
+      "sourceIds": {
+        "espn": "20"
+      }
+    },
+    {
+      "id": "philadelphia-eagles",
+      "name": "Philadelphia Eagles",
+      "shortName": "Eagles",
+      "abbreviation": "PHI",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Philadelphia",
+      "homeState": "PA",
+      "colors": [
+        "#004C54",
+        "#A5ACAF"
+      ],
+      "homeVenueId": "lincoln-financial-field",
+      "sourceIds": {
+        "espn": "21"
+      }
+    },
+    {
+      "id": "pittsburgh-steelers",
+      "name": "Pittsburgh Steelers",
+      "shortName": "Steelers",
+      "abbreviation": "PIT",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Pittsburgh",
+      "homeState": "PA",
+      "colors": [
+        "#FFB612",
+        "#101820"
+      ],
+      "homeVenueId": "acrisure-stadium",
+      "sourceIds": {
+        "espn": "23"
+      }
+    },
+    {
+      "id": "san-francisco-49ers",
+      "name": "San Francisco 49ers",
+      "shortName": "49ers",
+      "abbreviation": "SF",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Santa Clara",
+      "homeState": "CA",
+      "colors": [
+        "#AA0000",
+        "#B3995D"
+      ],
+      "homeVenueId": "levis-stadium",
+      "sourceIds": {
+        "espn": "25"
+      }
+    },
+    {
+      "id": "seattle-seahawks",
+      "name": "Seattle Seahawks",
+      "shortName": "Seahawks",
+      "abbreviation": "SEA",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Seattle",
+      "homeState": "WA",
+      "colors": [
+        "#002244",
+        "#69BE28"
+      ],
+      "homeVenueId": "lumen-field",
+      "sourceIds": {
+        "espn": "26"
+      }
+    },
+    {
+      "id": "tampa-bay-buccaneers",
+      "name": "Tampa Bay Buccaneers",
+      "shortName": "Buccaneers",
+      "abbreviation": "TB",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Tampa",
+      "homeState": "FL",
+      "colors": [
+        "#D50A0A",
+        "#34302B"
+      ],
+      "homeVenueId": "raymond-james-stadium",
+      "sourceIds": {
+        "espn": "27"
+      }
+    },
+    {
+      "id": "tennessee-titans",
+      "name": "Tennessee Titans",
+      "shortName": "Titans",
+      "abbreviation": "TEN",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Nashville",
+      "homeState": "TN",
+      "colors": [
+        "#0C2340",
+        "#4B92DB"
+      ],
+      "homeVenueId": "nissan-stadium",
+      "sourceIds": {
+        "espn": "10"
+      }
+    },
+    {
+      "id": "washington-commanders",
+      "name": "Washington Commanders",
+      "shortName": "Commanders",
+      "abbreviation": "WSH",
+      "league": "NFL",
+      "kind": "football",
+      "homeCity": "Landover",
+      "homeState": "MD",
+      "colors": [
+        "#5A1414",
+        "#FFB612"
+      ],
+      "homeVenueId": "northwest-stadium",
+      "sourceIds": {
+        "espn": "28"
+      }
+    },
+    {
+      "id": "nc-state-football",
+      "name": "NC State Wolfpack football",
+      "shortName": "Wolfpack",
+      "abbreviation": "NCST",
+      "league": "NCAA",
+      "homeCity": "Raleigh",
+      "homeState": "NC",
+      "colors": [
+        "#CC0000",
+        "#000000"
+      ],
+      "tags": [
+        "NC State",
+        "Pack"
+      ],
+      "kind": "football",
+      "homeVenueId": "carter-finley"
+    },
+    {
+      "id": "nc-state-mens-basketball",
+      "name": "NC State Wolfpack men's basketball",
+      "shortName": "Wolfpack",
+      "abbreviation": "NCST",
+      "league": "NCAA",
+      "homeCity": "Raleigh",
+      "homeState": "NC",
+      "colors": [
+        "#CC0000",
+        "#000000"
+      ],
+      "tags": [
+        "NC State",
+        "Pack"
+      ],
+      "kind": "basketball",
+      "homeVenueId": "lenovo-center"
+    },
+    {
+      "id": "nc-state-womens-basketball",
+      "name": "NC State Wolfpack women's basketball",
+      "shortName": "Wolfpack",
+      "abbreviation": "NCST",
+      "league": "NCAA",
+      "homeCity": "Raleigh",
+      "homeState": "NC",
+      "colors": [
+        "#CC0000",
+        "#000000"
+      ],
+      "tags": [
+        "NC State",
+        "Pack"
+      ],
+      "kind": "basketball",
+      "homeVenueId": "reynolds-coliseum"
+    }
+  ],
+  "feeds": [
+    {
+      "id": "venue-carter-finley",
+      "name": "Carter-Finley Stadium Feed",
+      "venueIds": [
+        "carter-finley"
+      ],
+      "files": {
+        "carter-finley": {
+          "path": "feeds/venue-carter-finley/carter-finley.json",
+          "hash": "f8d4b4eb679937c1",
+          "upcoming": 1,
+          "next": "2027-06-02T18:00:00-04:00"
+        }
+      }
+    },
+    {
+      "id": "venue-lenovo-center",
+      "name": "Lenovo Center Feed",
+      "venueIds": [
+        "lenovo-center"
+      ],
+      "files": {
+        "lenovo-center": {
+          "path": "feeds/venue-lenovo-center/lenovo-center.json",
+          "hash": "daa368b034449868",
+          "upcoming": 49,
+          "next": "2026-12-10T19:30:00-05:00"
+        }
+      }
+    },
+    {
+      "id": "venue-nc-state-fair",
+      "name": "NC State Fair Feed",
+      "venueIds": [
+        "nc-state-fair"
+      ],
+      "files": {
+        "nc-state-fair": {
+          "path": "feeds/venue-nc-state-fair/nc-state-fair.json",
+          "hash": "3576b5b7a26b8ad9",
+          "upcoming": 11,
+          "next": "2027-10-14T10:00:00-04:00"
+        }
+      }
+    }
+  ]
+}
