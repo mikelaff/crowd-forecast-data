@@ -1,0 +1,18 @@
+{
+  "feedId": "nhl",
+  "venueId": "rice-eccles-stadium",
+  "events": [
+    {
+      "id": "nhl-2026020647",
+      "name": "Colorado Avalanche at Utah Mammoth",
+      "venueId": "rice-eccles-stadium",
+      "kind": "hockey",
+      "start": "2026-12-31T16:00:00-07:00",
+      "isMajor": false,
+      "homeTeamId": "utah-mammoth",
+      "awayTeamId": "colorado-avalanche",
+      "durationHours": 2.5,
+      "feedId": "nhl"
+    }
+  ]
+}

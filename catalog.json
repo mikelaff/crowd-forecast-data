@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T23:37:54+00:00",
+  "generatedAt": "2026-12-10T23:59:26+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -2590,6 +2590,7 @@
       "tags": [
         "Sharks",
         "Shark Tank",
+        "SAP Center at San Jose",
         "NHL"
       ]
     },
@@ -2900,6 +2901,60 @@
       }
     },
     {
+      "id": "las-vegas-ballpark",
+      "name": "Las Vegas Ballpark",
+      "type": "ballpark",
+      "city": "Las Vegas",
+      "state": "NV",
+      "region": "Las Vegas",
+      "capacity": 10000,
+      "latitude": 36.1526,
+      "longitude": -115.3299,
+      "nearbyRoads": "",
+      "timeZone": "America/Los_Angeles",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Athletics",
+        "Aviators",
+        "Summerlin",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "5355"
+      }
+    },
+    {
+      "id": "field-of-dreams",
+      "name": "Field of Dreams",
+      "type": "ballpark",
+      "city": "Dyersville",
+      "state": "IA",
+      "region": "Dyersville",
+      "capacity": 7521,
+      "latitude": 42.4982,
+      "longitude": -91.0565,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 3
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "MLB at Field of Dreams",
+        "MLB"
+      ],
+      "sourceIds": {
+        "mlb": "5445"
+      }
+    },
+    {
       "id": "bowman-field",
       "name": "Journey Bank Ballpark at Historic Bowman Field",
       "type": "ballpark",
@@ -2922,7 +2977,10 @@
         "Bowman Field",
         "MLB"
       ],
-      "shortName": "Bowman Field"
+      "shortName": "Bowman Field",
+      "sourceIds": {
+        "mlb": "2735"
+      }
     }
   ],
   "teams": [
@@ -5245,8 +5303,8 @@
       "files": {
         "lenovo-center": {
           "path": "feeds/venue-lenovo-center/lenovo-center.json",
-          "hash": "daa368b034449868",
-          "upcoming": 49,
+          "hash": "8206128a4357e194",
+          "upcoming": 22,
           "next": "2026-12-10T19:30:00-05:00"
         }
       }
@@ -5263,6 +5321,458 @@
           "hash": "3576b5b7a26b8ad9",
           "upcoming": 11,
           "next": "2027-10-14T10:00:00-04:00"
+        }
+      }
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "kind": "baseball",
+      "venueIds": [
+        "coors-field",
+        "chase-field",
+        "t-mobile-park",
+        "yankee-stadium",
+        "angel-stadium",
+        "busch-stadium",
+        "citizens-bank-park",
+        "camden-yards",
+        "great-american-ball-park",
+        "citi-field",
+        "nationals-park",
+        "oracle-park",
+        "daikin-park",
+        "comerica-park",
+        "truist-park",
+        "globe-life-field",
+        "american-family-field",
+        "petco-park",
+        "rogers-centre",
+        "pnc-park",
+        "target-field",
+        "kauffman-stadium",
+        "loandepot-park",
+        "tropicana-field",
+        "sutter-health-park",
+        "las-vegas-ballpark",
+        "field-of-dreams",
+        "bowman-field"
+      ],
+      "files": {
+        "coors-field": {
+          "path": "feeds/mlb/coors-field.json",
+          "hash": "35b2bbcfc82bbae8",
+          "upcoming": 81,
+          "next": "2027-04-01T14:10:00-06:00"
+        },
+        "chase-field": {
+          "path": "feeds/mlb/chase-field.json",
+          "hash": "1c19a6ef7606b4d1",
+          "upcoming": 83,
+          "next": "2027-03-22T18:40:00-07:00"
+        },
+        "t-mobile-park": {
+          "path": "feeds/mlb/t-mobile-park.json",
+          "hash": "e6c0deebd9bc4755",
+          "upcoming": 81,
+          "next": "2027-03-24T17:10:00-07:00"
+        },
+        "yankee-stadium": {
+          "path": "feeds/mlb/yankee-stadium.json",
+          "hash": "39b6d2d55303de3b",
+          "upcoming": 78,
+          "next": "2027-03-25T13:35:00-04:00"
+        },
+        "angel-stadium": {
+          "path": "feeds/mlb/angel-stadium.json",
+          "hash": "aabdb300500b0768",
+          "upcoming": 83,
+          "next": "2027-03-22T18:38:00-07:00"
+        },
+        "busch-stadium": {
+          "path": "feeds/mlb/busch-stadium.json",
+          "hash": "4af8964bea798bb4",
+          "upcoming": 79,
+          "next": "2027-04-01T15:15:00-05:00"
+        },
+        "citizens-bank-park": {
+          "path": "feeds/mlb/citizens-bank-park.json",
+          "hash": "47e929593535bc9e",
+          "upcoming": 80,
+          "next": "2027-04-01T15:05:00-04:00"
+        },
+        "camden-yards": {
+          "path": "feeds/mlb/camden-yards.json",
+          "hash": "d3f26c24d4ea4706",
+          "upcoming": 81,
+          "next": "2027-03-29T15:05:00-04:00"
+        },
+        "great-american-ball-park": {
+          "path": "feeds/mlb/great-american-ball-park.json",
+          "hash": "190fa319119ef5a6",
+          "upcoming": 81,
+          "next": "2027-03-25T16:10:00-04:00"
+        },
+        "citi-field": {
+          "path": "feeds/mlb/citi-field.json",
+          "hash": "485b42911cdc3be4",
+          "upcoming": 81,
+          "next": "2027-04-02T15:10:00-04:00"
+        },
+        "nationals-park": {
+          "path": "feeds/mlb/nationals-park.json",
+          "hash": "d671b702ff522fe8",
+          "upcoming": 81,
+          "next": "2027-03-25T16:05:00-04:00"
+        },
+        "oracle-park": {
+          "path": "feeds/mlb/oracle-park.json",
+          "hash": "98501139b7b954e8",
+          "upcoming": 70,
+          "next": "2027-03-25T13:05:00-07:00"
+        },
+        "daikin-park": {
+          "path": "feeds/mlb/daikin-park.json",
+          "hash": "5819643589df2169",
+          "upcoming": 83,
+          "next": "2027-03-22T19:10:00-05:00"
+        },
+        "comerica-park": {
+          "path": "feeds/mlb/comerica-park.json",
+          "hash": "fb7d424f0982893c",
+          "upcoming": 59,
+          "next": "2027-03-25T13:10:00-04:00"
+        },
+        "truist-park": {
+          "path": "feeds/mlb/truist-park.json",
+          "hash": "2d4332ce127d428e",
+          "upcoming": 81,
+          "next": "2027-04-02T19:15:00-04:00"
+        },
+        "globe-life-field": {
+          "path": "feeds/mlb/globe-life-field.json",
+          "hash": "6c1110d26816a0a1",
+          "upcoming": 83,
+          "next": "2027-03-22T19:10:00-05:00"
+        },
+        "american-family-field": {
+          "path": "feeds/mlb/american-family-field.json",
+          "hash": "5789188f8de2796e",
+          "upcoming": 81,
+          "next": "2027-03-25T13:10:00-05:00"
+        },
+        "petco-park": {
+          "path": "feeds/mlb/petco-park.json",
+          "hash": "59c19b5891e2b2be",
+          "upcoming": 81,
+          "next": "2027-03-25T13:10:00-07:00"
+        },
+        "rogers-centre": {
+          "path": "feeds/mlb/rogers-centre.json",
+          "hash": "0a2dfec67aa7db9e",
+          "upcoming": 80,
+          "next": "2027-04-02T19:07:00-04:00"
+        },
+        "pnc-park": {
+          "path": "feeds/mlb/pnc-park.json",
+          "hash": "08b7fd20b8e8af4c",
+          "upcoming": 81,
+          "next": "2027-03-25T16:12:00-04:00"
+        },
+        "target-field": {
+          "path": "feeds/mlb/target-field.json",
+          "hash": "5b7d0c32b393833c",
+          "upcoming": 81,
+          "next": "2027-04-02T15:10:00-05:00"
+        },
+        "kauffman-stadium": {
+          "path": "feeds/mlb/kauffman-stadium.json",
+          "hash": "b3e1a164085429eb",
+          "upcoming": 80,
+          "next": "2027-03-25T15:10:00-05:00"
+        },
+        "loandepot-park": {
+          "path": "feeds/mlb/loandepot-park.json",
+          "hash": "d9168a9f84ce7b05",
+          "upcoming": 81,
+          "next": "2027-03-25T16:10:00-04:00"
+        },
+        "tropicana-field": {
+          "path": "feeds/mlb/tropicana-field.json",
+          "hash": "cee913c54e8dcae2",
+          "upcoming": 84,
+          "next": "2027-03-20T13:05:00-04:00"
+        },
+        "sutter-health-park": {
+          "path": "feeds/mlb/sutter-health-park.json",
+          "hash": "7e7d9c08e34a70a0",
+          "upcoming": 75,
+          "next": "2027-04-05T18:40:00-07:00"
+        },
+        "las-vegas-ballpark": {
+          "path": "feeds/mlb/las-vegas-ballpark.json",
+          "hash": "b68a5f19d249872f",
+          "upcoming": 6,
+          "next": "2027-05-31T19:05:00-07:00"
+        },
+        "field-of-dreams": {
+          "path": "feeds/mlb/field-of-dreams.json",
+          "hash": "628537a90e0607a9",
+          "upcoming": 1,
+          "next": "2027-08-12T18:30:00-05:00"
+        },
+        "bowman-field": {
+          "path": "feeds/mlb/bowman-field.json",
+          "hash": "40d55b6ed42a50de",
+          "upcoming": 1,
+          "next": "2027-08-19T19:10:00-04:00"
+        }
+      }
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "kind": "hockey",
+      "venueIds": [
+        "lenovo-center",
+        "att-stadium",
+        "rice-eccles-stadium",
+        "bell-centre",
+        "united-center",
+        "xfinity-mobile-arena",
+        "capital-one-arena",
+        "little-caesars-arena",
+        "madison-square-garden",
+        "scotiabank-arena",
+        "ball-arena",
+        "scotiabank-saddledome",
+        "amerant-bank-arena",
+        "american-airlines-center",
+        "td-garden",
+        "benchmark-international-arena",
+        "keybank-center",
+        "crypto-com-arena",
+        "rogers-arena",
+        "canadian-tire-centre",
+        "ppg-paints-arena",
+        "rogers-place",
+        "delta-center",
+        "nationwide-arena",
+        "enterprise-center",
+        "grand-casino-arena",
+        "sap-center",
+        "t-mobile-arena",
+        "ubs-arena",
+        "honda-center",
+        "bridgestone-arena",
+        "climate-pledge-arena",
+        "prudential-center",
+        "canada-life-centre"
+      ],
+      "files": {
+        "lenovo-center": {
+          "path": "feeds/nhl/lenovo-center.json",
+          "hash": "ead42dcc51995a77",
+          "upcoming": 27,
+          "next": "2026-12-11T19:00:00-05:00"
+        },
+        "att-stadium": {
+          "path": "feeds/nhl/att-stadium.json",
+          "hash": "b4591f63fd2a2791",
+          "upcoming": 1,
+          "next": "2027-02-20T19:00:00-06:00"
+        },
+        "rice-eccles-stadium": {
+          "path": "feeds/nhl/rice-eccles-stadium.json",
+          "hash": "43ec1bfe80078984",
+          "upcoming": 1,
+          "next": "2026-12-31T16:00:00-07:00"
+        },
+        "bell-centre": {
+          "path": "feeds/nhl/bell-centre.json",
+          "hash": "cb43bd0c90e71e3a",
+          "upcoming": 25,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "united-center": {
+          "path": "feeds/nhl/united-center.json",
+          "hash": "9dc156b5233d9c35",
+          "upcoming": 25,
+          "next": "2026-12-12T18:00:00-06:00"
+        },
+        "xfinity-mobile-arena": {
+          "path": "feeds/nhl/xfinity-mobile-arena.json",
+          "hash": "a5ce9fb01e510c6a",
+          "upcoming": 27,
+          "next": "2026-12-11T19:00:00-05:00"
+        },
+        "capital-one-arena": {
+          "path": "feeds/nhl/capital-one-arena.json",
+          "hash": "b36d4b1ebfe9661f",
+          "upcoming": 26,
+          "next": "2026-12-17T19:00:00-05:00"
+        },
+        "little-caesars-arena": {
+          "path": "feeds/nhl/little-caesars-arena.json",
+          "hash": "1a12df756e3ebe0e",
+          "upcoming": 26,
+          "next": "2026-12-11T19:00:00-05:00"
+        },
+        "madison-square-garden": {
+          "path": "feeds/nhl/madison-square-garden.json",
+          "hash": "ce701c39ad8660e9",
+          "upcoming": 25,
+          "next": "2026-12-13T18:00:00-05:00"
+        },
+        "scotiabank-arena": {
+          "path": "feeds/nhl/scotiabank-arena.json",
+          "hash": "f2334dffd333cf0f",
+          "upcoming": 24,
+          "next": "2026-12-12T19:00:00-05:00"
+        },
+        "ball-arena": {
+          "path": "feeds/nhl/ball-arena.json",
+          "hash": "9a5d805a8edb64ad",
+          "upcoming": 29,
+          "next": "2026-12-12T19:00:00-07:00"
+        },
+        "scotiabank-saddledome": {
+          "path": "feeds/nhl/scotiabank-saddledome.json",
+          "hash": "421b6e5318a53064",
+          "upcoming": 26,
+          "next": "2026-12-26T21:00:00-06:00"
+        },
+        "amerant-bank-arena": {
+          "path": "feeds/nhl/amerant-bank-arena.json",
+          "hash": "34df6022a2b2716f",
+          "upcoming": 30,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "american-airlines-center": {
+          "path": "feeds/nhl/american-airlines-center.json",
+          "hash": "77891531da2a15ed",
+          "upcoming": 24,
+          "next": "2026-12-12T19:00:00-06:00"
+        },
+        "td-garden": {
+          "path": "feeds/nhl/td-garden.json",
+          "hash": "1cbabd53fc93c8f8",
+          "upcoming": 24,
+          "next": "2026-12-12T13:00:00-05:00"
+        },
+        "benchmark-international-arena": {
+          "path": "feeds/nhl/benchmark-international-arena.json",
+          "hash": "ed7ada485ef0017e",
+          "upcoming": 27,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "keybank-center": {
+          "path": "feeds/nhl/keybank-center.json",
+          "hash": "29447b00bf68aac4",
+          "upcoming": 30,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "crypto-com-arena": {
+          "path": "feeds/nhl/crypto-com-arena.json",
+          "hash": "a6ab9d4eac9b08c1",
+          "upcoming": 27,
+          "next": "2026-12-12T19:00:00-08:00"
+        },
+        "rogers-arena": {
+          "path": "feeds/nhl/rogers-arena.json",
+          "hash": "cdf65818ee68819f",
+          "upcoming": 27,
+          "next": "2026-12-10T19:00:00-07:00"
+        },
+        "canadian-tire-centre": {
+          "path": "feeds/nhl/canadian-tire-centre.json",
+          "hash": "91b6b98410df3761",
+          "upcoming": 25,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "ppg-paints-arena": {
+          "path": "feeds/nhl/ppg-paints-arena.json",
+          "hash": "2b6dade277cb470b",
+          "upcoming": 26,
+          "next": "2026-12-15T19:00:00-05:00"
+        },
+        "rogers-place": {
+          "path": "feeds/nhl/rogers-place.json",
+          "hash": "3ea380b568b58b0e",
+          "upcoming": 26,
+          "next": "2026-12-17T19:00:00-06:00"
+        },
+        "delta-center": {
+          "path": "feeds/nhl/delta-center.json",
+          "hash": "2fe36834ce78eea2",
+          "upcoming": 28,
+          "next": "2026-12-10T19:00:00-07:00"
+        },
+        "nationwide-arena": {
+          "path": "feeds/nhl/nationwide-arena.json",
+          "hash": "87660309af75aa4b",
+          "upcoming": 28,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "enterprise-center": {
+          "path": "feeds/nhl/enterprise-center.json",
+          "hash": "894e782f0b5fe762",
+          "upcoming": 24,
+          "next": "2026-12-13T19:00:00-06:00"
+        },
+        "grand-casino-arena": {
+          "path": "feeds/nhl/grand-casino-arena.json",
+          "hash": "644fc8028f860f38",
+          "upcoming": 30,
+          "next": "2026-12-12T14:30:00-06:00"
+        },
+        "sap-center": {
+          "path": "feeds/nhl/sap-center.json",
+          "hash": "0126c5c664445ab7",
+          "upcoming": 26,
+          "next": "2026-12-11T19:00:00-08:00"
+        },
+        "t-mobile-arena": {
+          "path": "feeds/nhl/t-mobile-arena.json",
+          "hash": "ff8313a5a60cbf8f",
+          "upcoming": 25,
+          "next": "2026-12-16T19:00:00-08:00"
+        },
+        "ubs-arena": {
+          "path": "feeds/nhl/ubs-arena.json",
+          "hash": "dbad258286e08019",
+          "upcoming": 26,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "honda-center": {
+          "path": "feeds/nhl/honda-center.json",
+          "hash": "54c7bd52c70f6a06",
+          "upcoming": 26,
+          "next": "2026-12-16T18:00:00-08:00"
+        },
+        "bridgestone-arena": {
+          "path": "feeds/nhl/bridgestone-arena.json",
+          "hash": "b8b30beca4926f52",
+          "upcoming": 26,
+          "next": "2026-12-15T19:00:00-06:00"
+        },
+        "climate-pledge-arena": {
+          "path": "feeds/nhl/climate-pledge-arena.json",
+          "hash": "3653abb423946390",
+          "upcoming": 26,
+          "next": "2026-12-10T18:30:00-08:00"
+        },
+        "prudential-center": {
+          "path": "feeds/nhl/prudential-center.json",
+          "hash": "7fe0b9666708b30f",
+          "upcoming": 25,
+          "next": "2026-12-15T19:00:00-05:00"
+        },
+        "canada-life-centre": {
+          "path": "feeds/nhl/canada-life-centre.json",
+          "hash": "54dd3f2696c14b64",
+          "upcoming": 26,
+          "next": "2026-12-10T19:00:00-05:00"
         }
       }
     }

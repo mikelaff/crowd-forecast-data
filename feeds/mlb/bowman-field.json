@@ -1,0 +1,18 @@
+{
+  "feedId": "mlb",
+  "venueId": "bowman-field",
+  "events": [
+    {
+      "id": "mlb-852200",
+      "name": "Chicago Cubs at Toronto Blue Jays",
+      "venueId": "bowman-field",
+      "kind": "baseball",
+      "start": "2027-08-19T19:10:00-04:00",
+      "isMajor": false,
+      "homeTeamId": "toronto-blue-jays",
+      "awayTeamId": "chicago-cubs",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    }
+  ]
+}

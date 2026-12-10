@@ -1,0 +1,18 @@
+{
+  "feedId": "nhl",
+  "venueId": "att-stadium",
+  "events": [
+    {
+      "id": "nhl-2026020974",
+      "name": "Vegas Golden Knights at Dallas Stars",
+      "venueId": "att-stadium",
+      "kind": "hockey",
+      "start": "2027-02-20T19:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "dallas-stars",
+      "awayTeamId": "vegas-golden-knights",
+      "durationHours": 2.5,
+      "feedId": "nhl"
+    }
+  ]
+}
