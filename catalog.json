@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T00:36:12+00:00",
+  "generatedAt": "2026-12-11T01:33:43+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -1138,6 +1138,7 @@
       "id": "citizens-bank-park",
       "name": "Citizens Bank Park",
       "type": "ballpark",
+      "initials": "CBP",
       "city": "Philadelphia",
       "state": "PA",
       "region": "Philadelphia",
@@ -1879,6 +1880,7 @@
       "id": "little-caesars-arena",
       "name": "Little Caesars Arena",
       "type": "arena",
+      "initials": "LCA",
       "city": "Detroit",
       "state": "MI",
       "region": "Detroit",
@@ -1908,6 +1910,7 @@
       "id": "madison-square-garden",
       "name": "Madison Square Garden",
       "type": "arena",
+      "initials": "MSG",
       "city": "New York",
       "state": "NY",
       "region": "New York City",
@@ -2125,6 +2128,7 @@
       "id": "american-airlines-center",
       "name": "American Airlines Center",
       "type": "arena",
+      "initials": "AAC",
       "city": "Dallas",
       "state": "TX",
       "region": "Dallas-Fort Worth",
@@ -3087,6 +3091,35 @@
       ],
       "sourceIds": {
         "mlb": "2529"
+      }
+    },
+    {
+      "id": "moody-center",
+      "name": "Moody Center",
+      "type": "arena",
+      "city": "Austin",
+      "state": "TX",
+      "region": "Austin",
+      "capacity": 10763,
+      "latitude": 30.2817,
+      "longitude": -97.7323,
+      "nearbyRoads": "",
+      "timeZone": "America/Chicago",
+      "trafficLeadHours": {
+        "default": 2
+      },
+      "trafficClearHours": {
+        "default": 1
+      },
+      "tags": [
+        "Spurs",
+        "Texas Longhorns",
+        "Longhorns",
+        "UT Austin",
+        "NBA"
+      ],
+      "sourceIds": {
+        "espn": "7317"
       }
     },
     {
@@ -5752,7 +5785,8 @@
         "gainbridge-fieldhouse",
         "mortgage-matchup-center",
         "state-farm-arena",
-        "smoothie-king-center"
+        "smoothie-king-center",
+        "moody-center"
       ],
       "files": {
         "united-center": {
@@ -5934,6 +5968,12 @@
           "hash": "dd6433e448e2b04a",
           "upcoming": 26,
           "next": "2026-12-16T19:00:00-06:00"
+        },
+        "moody-center": {
+          "path": "feeds/nba/moody-center.json",
+          "hash": "4dc6fd50edc3ab28",
+          "upcoming": 2,
+          "next": "2027-02-26T19:00:00-06:00"
         }
       }
     },

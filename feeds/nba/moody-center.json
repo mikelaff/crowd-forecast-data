@@ -1,0 +1,30 @@
+{
+  "feedId": "nba",
+  "venueId": "moody-center",
+  "events": [
+    {
+      "id": "nba-401910613",
+      "name": "Memphis Grizzlies at San Antonio Spurs",
+      "venueId": "moody-center",
+      "kind": "basketball",
+      "start": "2027-02-26T19:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "san-antonio-spurs",
+      "awayTeamId": "memphis-grizzlies",
+      "durationHours": 2.0,
+      "feedId": "nba"
+    },
+    {
+      "id": "nba-401910623",
+      "name": "Denver Nuggets at San Antonio Spurs",
+      "venueId": "moody-center",
+      "kind": "basketball",
+      "start": "2027-02-28T12:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "san-antonio-spurs",
+      "awayTeamId": "denver-nuggets",
+      "durationHours": 2.0,
+      "feedId": "nba"
+    }
+  ]
+}
