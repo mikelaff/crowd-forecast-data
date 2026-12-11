@@ -3,18 +3,6 @@
   "venueId": "benchmark-international-arena",
   "events": [
     {
-      "id": "nhl-2026020502",
-      "name": "Boston Bruins at Tampa Bay Lightning",
-      "venueId": "benchmark-international-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "tampa-bay-lightning",
-      "awayTeamId": "boston-bruins",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020516",
       "name": "Pittsburgh Penguins at Tampa Bay Lightning",
       "venueId": "benchmark-international-arena",

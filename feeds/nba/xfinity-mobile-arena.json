@@ -3,18 +3,6 @@
   "venueId": "xfinity-mobile-arena",
   "events": [
     {
-      "id": "nba-401938680",
-      "name": "Detroit Pistons at Philadelphia 76ers",
-      "venueId": "xfinity-mobile-arena",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "philadelphia-76ers",
-      "awayTeamId": "detroit-pistons",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910092",
       "name": "Orlando Magic at Philadelphia 76ers",
       "venueId": "xfinity-mobile-arena",

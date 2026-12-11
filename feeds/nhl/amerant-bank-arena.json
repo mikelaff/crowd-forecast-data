@@ -3,18 +3,6 @@
   "venueId": "amerant-bank-arena",
   "events": [
     {
-      "id": "nhl-2026020503",
-      "name": "Pittsburgh Penguins at Florida Panthers",
-      "venueId": "amerant-bank-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "florida-panthers",
-      "awayTeamId": "pittsburgh-penguins",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020568",
       "name": "Calgary Flames at Florida Panthers",
       "venueId": "amerant-bank-arena",

@@ -3,18 +3,6 @@
   "venueId": "canada-life-centre",
   "events": [
     {
-      "id": "nhl-2026020506",
-      "name": "Chicago Blackhawks at Winnipeg Jets",
-      "venueId": "canada-life-centre",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "winnipeg-jets",
-      "awayTeamId": "chicago-blackhawks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020574",
       "name": "Dallas Stars at Winnipeg Jets",
       "venueId": "canada-life-centre",

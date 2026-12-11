@@ -3,18 +3,6 @@
   "venueId": "kaseya-center",
   "events": [
     {
-      "id": "nba-401937111",
-      "name": "Cleveland Cavaliers at Miami Heat",
-      "venueId": "kaseya-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "miami-heat",
-      "awayTeamId": "cleveland-cavaliers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910094",
       "name": "New York Knicks at Miami Heat",
       "venueId": "kaseya-center",

@@ -3,18 +3,6 @@
   "venueId": "barclays-center",
   "events": [
     {
-      "id": "nba-401937110",
-      "name": "New Orleans Pelicans at Brooklyn Nets",
-      "venueId": "barclays-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "brooklyn-nets",
-      "awayTeamId": "new-orleans-pelicans",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910098",
       "name": "Boston Celtics at Brooklyn Nets",
       "venueId": "barclays-center",

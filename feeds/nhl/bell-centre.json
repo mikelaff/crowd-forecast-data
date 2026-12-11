@@ -3,18 +3,6 @@
   "venueId": "bell-centre",
   "events": [
     {
-      "id": "nhl-2026020500",
-      "name": "Anaheim Ducks at Montréal Canadiens",
-      "venueId": "bell-centre",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "montreal-canadiens",
-      "awayTeamId": "anaheim-ducks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020533",
       "name": "Edmonton Oilers at Montréal Canadiens",
       "venueId": "bell-centre",

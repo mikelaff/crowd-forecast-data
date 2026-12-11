@@ -3,18 +3,6 @@
   "venueId": "nationwide-arena",
   "events": [
     {
-      "id": "nhl-2026020505",
-      "name": "Minnesota Wild at Columbus Blue Jackets",
-      "venueId": "nationwide-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "columbus-blue-jackets",
-      "awayTeamId": "minnesota-wild",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020515",
       "name": "Montréal Canadiens at Columbus Blue Jackets",
       "venueId": "nationwide-arena",

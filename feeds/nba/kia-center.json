@@ -3,18 +3,6 @@
   "venueId": "kia-center",
   "events": [
     {
-      "id": "nba-401937108",
-      "name": "Chicago Bulls at Orlando Magic",
-      "venueId": "kia-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "orlando-magic",
-      "awayTeamId": "chicago-bulls",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910106",
       "name": "Philadelphia 76ers at Orlando Magic",
       "venueId": "kia-center",

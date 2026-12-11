@@ -3,18 +3,6 @@
   "venueId": "keybank-center",
   "events": [
     {
-      "id": "nhl-2026020499",
-      "name": "Edmonton Oilers at Buffalo Sabres",
-      "venueId": "keybank-center",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "buffalo-sabres",
-      "awayTeamId": "edmonton-oilers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020518",
       "name": "Anaheim Ducks at Buffalo Sabres",
       "venueId": "keybank-center",

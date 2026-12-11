@@ -3,18 +3,6 @@
   "venueId": "ubs-arena",
   "events": [
     {
-      "id": "nhl-2026020504",
-      "name": "Calgary Flames at New York Islanders",
-      "venueId": "ubs-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-islanders",
-      "awayTeamId": "calgary-flames",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020582",
       "name": "New York Rangers at New York Islanders",
       "venueId": "ubs-arena",

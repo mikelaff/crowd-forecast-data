@@ -3,18 +3,6 @@
   "venueId": "spectrum-center",
   "events": [
     {
-      "id": "nba-401937107",
-      "name": "New York Knicks at Charlotte Hornets",
-      "venueId": "spectrum-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "charlotte-hornets",
-      "awayTeamId": "new-york-knicks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910104",
       "name": "Toronto Raptors at Charlotte Hornets",
       "venueId": "spectrum-center",
