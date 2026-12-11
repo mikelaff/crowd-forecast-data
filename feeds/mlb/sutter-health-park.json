@@ -3,6 +3,18 @@
   "venueId": "sutter-health-park",
   "events": [
     {
+      "id": "mlb-868126",
+      "name": "San Francisco Giants at Sacramento River Cats",
+      "venueId": "sutter-health-park",
+      "kind": "baseball",
+      "start": "2027-03-21T00:00:00-07:00",
+      "isMajor": false,
+      "allDay": true,
+      "awayTeamId": "san-francisco-giants",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-854444",
       "name": "Chicago Cubs at Athletics",
       "venueId": "sutter-health-park",

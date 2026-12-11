@@ -27,6 +27,32 @@
       "feedId": "nfl"
     },
     {
+      "id": "nfl-401873158",
+      "name": "Kansas City Chiefs at Los Angeles Chargers",
+      "venueId": "sofi-stadium",
+      "kind": "football",
+      "start": "2027-01-03T00:00:00-08:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "los-angeles-chargers",
+      "awayTeamId": "kansas-city-chiefs",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873185",
+      "name": "Seattle Seahawks at Los Angeles Rams",
+      "venueId": "sofi-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-08:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "los-angeles-rams",
+      "awayTeamId": "seattle-seahawks",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
       "id": "nfl-401873270",
       "name": "Super Bowl LXI",
       "venueId": "sofi-stadium",

@@ -3,6 +3,19 @@
   "venueId": "camden-yards",
   "events": [
     {
+      "id": "mlb-868685",
+      "name": "Washington Nationals at Baltimore Orioles",
+      "venueId": "camden-yards",
+      "kind": "baseball",
+      "start": "2027-03-21T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "baltimore-orioles",
+      "awayTeamId": "washington-nationals",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-854289",
       "name": "Toronto Blue Jays at Baltimore Orioles",
       "venueId": "camden-yards",

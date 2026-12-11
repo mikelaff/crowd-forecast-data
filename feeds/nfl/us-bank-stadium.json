@@ -13,6 +13,32 @@
       "awayTeamId": "detroit-lions",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873147",
+      "name": "Washington Commanders at Minnesota Vikings",
+      "venueId": "us-bank-stadium",
+      "kind": "football",
+      "start": "2026-12-27T00:00:00-06:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "minnesota-vikings",
+      "awayTeamId": "washington-commanders",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873173",
+      "name": "Chicago Bears at Minnesota Vikings",
+      "venueId": "us-bank-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-06:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "minnesota-vikings",
+      "awayTeamId": "chicago-bears",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

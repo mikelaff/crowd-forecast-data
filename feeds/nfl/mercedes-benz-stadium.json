@@ -3,6 +3,19 @@
   "venueId": "mercedes-benz-stadium",
   "events": [
     {
+      "id": "nfl-401873146",
+      "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+      "venueId": "mercedes-benz-stadium",
+      "kind": "football",
+      "start": "2026-12-27T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "atlanta-falcons",
+      "awayTeamId": "tampa-bay-buccaneers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
       "id": "nfl-401873164",
       "name": "New Orleans Saints at Atlanta Falcons",
       "venueId": "mercedes-benz-stadium",

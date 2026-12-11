@@ -13,6 +13,19 @@
       "awayTeamId": "baltimore-ravens",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873144",
+      "name": "Carolina Panthers at Pittsburgh Steelers",
+      "venueId": "acrisure-stadium",
+      "kind": "football",
+      "start": "2026-12-27T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "pittsburgh-steelers",
+      "awayTeamId": "carolina-panthers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

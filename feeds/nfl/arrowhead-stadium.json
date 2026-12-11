@@ -25,6 +25,19 @@
       "awayTeamId": "san-francisco-49ers",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873178",
+      "name": "Las Vegas Raiders at Kansas City Chiefs",
+      "venueId": "arrowhead-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-06:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "kansas-city-chiefs",
+      "awayTeamId": "las-vegas-raiders",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

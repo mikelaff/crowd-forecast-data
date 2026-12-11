@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T18:09:25+00:00",
+  "generatedAt": "2026-12-11T18:54:15+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5551,6 +5551,7 @@
       "name": "MLB",
       "kind": "baseball",
       "venueIds": [
+        "dodger-stadium",
         "coors-field",
         "chase-field",
         "t-mobile-park",
@@ -5563,17 +5564,21 @@
         "citi-field",
         "nationals-park",
         "oracle-park",
+        "wrigley-field",
         "daikin-park",
         "comerica-park",
         "truist-park",
         "globe-life-field",
+        "rate-field",
         "american-family-field",
         "petco-park",
         "rogers-centre",
         "pnc-park",
         "target-field",
         "kauffman-stadium",
+        "fenway-park",
         "loandepot-park",
+        "progressive-field",
         "tropicana-field",
         "sutter-health-park",
         "las-vegas-ballpark",
@@ -5581,6 +5586,12 @@
         "bowman-field"
       ],
       "files": {
+        "dodger-stadium": {
+          "path": "feeds/mlb/dodger-stadium.json",
+          "hash": "bcff3fab9adf2c83",
+          "upcoming": 82,
+          "next": "2027-03-21T00:00:00-07:00"
+        },
         "coors-field": {
           "path": "feeds/mlb/coors-field.json",
           "hash": "35b2bbcfc82bbae8",
@@ -5601,8 +5612,8 @@
         },
         "yankee-stadium": {
           "path": "feeds/mlb/yankee-stadium.json",
-          "hash": "39b6d2d55303de3b",
-          "upcoming": 78,
+          "hash": "44d01b684d134c53",
+          "upcoming": 81,
           "next": "2027-03-25T13:35:00-04:00"
         },
         "angel-stadium": {
@@ -5613,21 +5624,21 @@
         },
         "busch-stadium": {
           "path": "feeds/mlb/busch-stadium.json",
-          "hash": "4af8964bea798bb4",
-          "upcoming": 79,
+          "hash": "68a3c053f34bfb6c",
+          "upcoming": 81,
           "next": "2027-04-01T15:15:00-05:00"
         },
         "citizens-bank-park": {
           "path": "feeds/mlb/citizens-bank-park.json",
-          "hash": "47e929593535bc9e",
-          "upcoming": 80,
+          "hash": "bdbb5491a7b4a1e5",
+          "upcoming": 81,
           "next": "2027-04-01T15:05:00-04:00"
         },
         "camden-yards": {
           "path": "feeds/mlb/camden-yards.json",
-          "hash": "d3f26c24d4ea4706",
-          "upcoming": 81,
-          "next": "2027-03-29T15:05:00-04:00"
+          "hash": "702fae36eb767e99",
+          "upcoming": 82,
+          "next": "2027-03-21T00:00:00-04:00"
         },
         "great-american-ball-park": {
           "path": "feeds/mlb/great-american-ball-park.json",
@@ -5643,15 +5654,21 @@
         },
         "nationals-park": {
           "path": "feeds/mlb/nationals-park.json",
-          "hash": "d671b702ff522fe8",
-          "upcoming": 81,
-          "next": "2027-03-25T16:05:00-04:00"
+          "hash": "dacf5af86c230fe4",
+          "upcoming": 82,
+          "next": "2027-03-22T00:00:00-04:00"
         },
         "oracle-park": {
           "path": "feeds/mlb/oracle-park.json",
-          "hash": "98501139b7b954e8",
-          "upcoming": 70,
-          "next": "2027-03-25T13:05:00-07:00"
+          "hash": "7bd6818f0d6b0d48",
+          "upcoming": 83,
+          "next": "2027-03-22T00:00:00-07:00"
+        },
+        "wrigley-field": {
+          "path": "feeds/mlb/wrigley-field.json",
+          "hash": "3f56b96138dcd0a5",
+          "upcoming": 81,
+          "next": "2027-03-25T00:00:00-05:00"
         },
         "daikin-park": {
           "path": "feeds/mlb/daikin-park.json",
@@ -5661,8 +5678,8 @@
         },
         "comerica-park": {
           "path": "feeds/mlb/comerica-park.json",
-          "hash": "fb7d424f0982893c",
-          "upcoming": 59,
+          "hash": "784020cf5533b3b4",
+          "upcoming": 81,
           "next": "2027-03-25T13:10:00-04:00"
         },
         "truist-park": {
@@ -5676,6 +5693,12 @@
           "hash": "6c1110d26816a0a1",
           "upcoming": 83,
           "next": "2027-03-22T19:10:00-05:00"
+        },
+        "rate-field": {
+          "path": "feeds/mlb/rate-field.json",
+          "hash": "402c02fd218468a2",
+          "upcoming": 81,
+          "next": "2027-04-01T00:00:00-05:00"
         },
         "american-family-field": {
           "path": "feeds/mlb/american-family-field.json",
@@ -5713,11 +5736,23 @@
           "upcoming": 80,
           "next": "2027-03-25T15:10:00-05:00"
         },
+        "fenway-park": {
+          "path": "feeds/mlb/fenway-park.json",
+          "hash": "7e57cf8330cea811",
+          "upcoming": 81,
+          "next": "2027-04-01T00:00:00-04:00"
+        },
         "loandepot-park": {
           "path": "feeds/mlb/loandepot-park.json",
           "hash": "d9168a9f84ce7b05",
           "upcoming": 81,
           "next": "2027-03-25T16:10:00-04:00"
+        },
+        "progressive-field": {
+          "path": "feeds/mlb/progressive-field.json",
+          "hash": "431eab7c94357f90",
+          "upcoming": 81,
+          "next": "2027-04-01T00:00:00-04:00"
         },
         "tropicana-field": {
           "path": "feeds/mlb/tropicana-field.json",
@@ -5727,9 +5762,9 @@
         },
         "sutter-health-park": {
           "path": "feeds/mlb/sutter-health-park.json",
-          "hash": "7e7d9c08e34a70a0",
-          "upcoming": 75,
-          "next": "2027-04-05T18:40:00-07:00"
+          "hash": "6d20ce8bb0450dc0",
+          "upcoming": 76,
+          "next": "2027-03-21T00:00:00-07:00"
         },
         "las-vegas-ballpark": {
           "path": "feeds/mlb/las-vegas-ballpark.json",
@@ -6001,7 +6036,9 @@
         "acrisure-stadium",
         "everbank-stadium",
         "huntington-bank-field",
+        "lucas-oil-stadium",
         "us-bank-stadium",
+        "gillette-stadium",
         "paycor-stadium",
         "hard-rock-stadium",
         "ford-field",
@@ -6014,14 +6051,14 @@
       "files": {
         "metlife-stadium": {
           "path": "feeds/nfl/metlife-stadium.json",
-          "hash": "fa3888ebce575b5f",
-          "upcoming": 4,
+          "hash": "28952e4635eca076",
+          "upcoming": 5,
           "next": "2026-12-13T13:00:00-05:00"
         },
         "lambeau-field": {
           "path": "feeds/nfl/lambeau-field.json",
-          "hash": "14d48f907e053938",
-          "upcoming": 3,
+          "hash": "82fd064fcb44a8c8",
+          "upcoming": 4,
           "next": "2026-12-13T19:20:00-06:00"
         },
         "att-stadium": {
@@ -6032,50 +6069,50 @@
         },
         "arrowhead-stadium": {
           "path": "feeds/nfl/arrowhead-stadium.json",
-          "hash": "d477c8e18e13acc9",
-          "upcoming": 2,
+          "hash": "cde87a58980abd1a",
+          "upcoming": 3,
           "next": "2026-12-21T19:15:00-06:00"
         },
         "empower-field": {
           "path": "feeds/nfl/empower-field.json",
-          "hash": "0b582c5b519fb722",
-          "upcoming": 1,
+          "hash": "fd1fafa4cb70b623",
+          "upcoming": 2,
           "next": "2026-12-25T14:30:00-07:00"
         },
         "bank-of-america-stadium": {
           "path": "feeds/nfl/bank-of-america-stadium.json",
-          "hash": "fb9cbc11b4353de5",
-          "upcoming": 3,
+          "hash": "398b46c732432ca0",
+          "upcoming": 4,
           "next": "2026-12-13T13:00:00-05:00"
         },
         "caesars-superdome": {
           "path": "feeds/nfl/caesars-superdome.json",
-          "hash": "67267dbdcfadb568",
-          "upcoming": 1,
+          "hash": "4e07bf398defa5ee",
+          "upcoming": 2,
           "next": "2026-12-27T12:00:00-06:00"
         },
         "nrg-stadium": {
           "path": "feeds/nfl/nrg-stadium.json",
-          "hash": "35d7e5d4021d36e2",
-          "upcoming": 1,
+          "hash": "d3964df5f73e55f2",
+          "upcoming": 2,
           "next": "2026-12-20T12:00:00-06:00"
         },
         "mercedes-benz-stadium": {
           "path": "feeds/nfl/mercedes-benz-stadium.json",
-          "hash": "cab963e484c7c0ee",
-          "upcoming": 1,
-          "next": "2027-01-03T13:00:00-05:00"
+          "hash": "06fe55eaff847f8f",
+          "upcoming": 2,
+          "next": "2026-12-27T00:00:00-05:00"
         },
         "mt-bank-stadium": {
           "path": "feeds/nfl/mt-bank-stadium.json",
-          "hash": "3beddf28a1b3e8ae",
-          "upcoming": 2,
+          "hash": "fea5dd7597ad2fe3",
+          "upcoming": 3,
           "next": "2026-12-13T13:00:00-05:00"
         },
         "sofi-stadium": {
           "path": "feeds/nfl/sofi-stadium.json",
-          "hash": "b280ed530c871c07",
-          "upcoming": 3,
+          "hash": "bdd630f1d8bc7ae8",
+          "upcoming": 5,
           "next": "2026-12-17T17:15:00-08:00"
         },
         "lincoln-financial-field": {
@@ -6086,8 +6123,8 @@
         },
         "raymond-james-stadium": {
           "path": "feeds/nfl/raymond-james-stadium.json",
-          "hash": "2b70fad7f008cfe8",
-          "upcoming": 1,
+          "hash": "1d0a7c5381f8ccee",
+          "upcoming": 2,
           "next": "2026-12-20T13:00:00-05:00"
         },
         "nissan-stadium": {
@@ -6110,14 +6147,14 @@
         },
         "acrisure-stadium": {
           "path": "feeds/nfl/acrisure-stadium.json",
-          "hash": "32f3afb1c709c4b2",
-          "upcoming": 1,
+          "hash": "e2609ca315848f77",
+          "upcoming": 2,
           "next": "2026-12-20T13:00:00-05:00"
         },
         "everbank-stadium": {
           "path": "feeds/nfl/everbank-stadium.json",
-          "hash": "a8211c99cda7e90f",
-          "upcoming": 1,
+          "hash": "efdc19d4874c45cd",
+          "upcoming": 2,
           "next": "2026-12-14T20:15:00-05:00"
         },
         "huntington-bank-field": {
@@ -6126,16 +6163,28 @@
           "upcoming": 2,
           "next": "2026-12-13T13:00:00-05:00"
         },
+        "lucas-oil-stadium": {
+          "path": "feeds/nfl/lucas-oil-stadium.json",
+          "hash": "710dfd9ef5d7de2f",
+          "upcoming": 2,
+          "next": "2026-12-27T00:00:00-05:00"
+        },
         "us-bank-stadium": {
           "path": "feeds/nfl/us-bank-stadium.json",
-          "hash": "f3f4f7c4b5ab00dc",
-          "upcoming": 1,
+          "hash": "6c3f21b38e90a1fa",
+          "upcoming": 3,
           "next": "2026-12-20T19:20:00-06:00"
+        },
+        "gillette-stadium": {
+          "path": "feeds/nfl/gillette-stadium.json",
+          "hash": "0e4cd7de269a76f4",
+          "upcoming": 2,
+          "next": "2027-01-03T00:00:00-05:00"
         },
         "paycor-stadium": {
           "path": "feeds/nfl/paycor-stadium.json",
-          "hash": "73dc6b8c2ab748a3",
-          "upcoming": 2,
+          "hash": "37a34608fdf18b28",
+          "upcoming": 3,
           "next": "2026-12-13T13:00:00-05:00"
         },
         "hard-rock-stadium": {
@@ -6158,20 +6207,20 @@
         },
         "state-farm-stadium": {
           "path": "feeds/nfl/state-farm-stadium.json",
-          "hash": "740d43d1f5fbb8ac",
-          "upcoming": 2,
+          "hash": "fbcf67e6ed6c217f",
+          "upcoming": 3,
           "next": "2026-12-20T14:05:00-07:00"
         },
         "highmark-stadium": {
           "path": "feeds/nfl/highmark-stadium.json",
-          "hash": "e91b6aebaa671a9a",
-          "upcoming": 1,
+          "hash": "a3ce50cd01c9882e",
+          "upcoming": 2,
           "next": "2026-12-19T20:20:00-05:00"
         },
         "northwest-stadium": {
           "path": "feeds/nfl/northwest-stadium.json",
-          "hash": "37fe0ae63548f238",
-          "upcoming": 2,
+          "hash": "83a0678d37d56ceb",
+          "upcoming": 3,
           "next": "2026-12-13T13:00:00-05:00"
         },
         "soldier-field": {

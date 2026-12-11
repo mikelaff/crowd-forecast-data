@@ -13,6 +13,19 @@
       "awayTeamId": "jacksonville-jaguars",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873187",
+      "name": "Tennessee Titans at Houston Texans",
+      "venueId": "nrg-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-06:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "houston-texans",
+      "awayTeamId": "tennessee-titans",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

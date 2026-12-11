@@ -25,6 +25,19 @@
       "awayTeamId": "baltimore-ravens",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873174",
+      "name": "Cleveland Browns at Cincinnati Bengals",
+      "venueId": "paycor-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "cincinnati-bengals",
+      "awayTeamId": "cleveland-browns",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

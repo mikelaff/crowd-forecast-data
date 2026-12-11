@@ -25,6 +25,19 @@
       "awayTeamId": "las-vegas-raiders",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873184",
+      "name": "San Francisco 49ers at Arizona Cardinals",
+      "venueId": "state-farm-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-07:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "arizona-cardinals",
+      "awayTeamId": "san-francisco-49ers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

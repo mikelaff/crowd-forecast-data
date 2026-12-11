@@ -279,6 +279,19 @@
       "feedId": "mlb"
     },
     {
+      "id": "mlb-852476",
+      "name": "Detroit Tigers at St. Louis Cardinals",
+      "venueId": "busch-stadium",
+      "kind": "baseball",
+      "start": "2027-05-22T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "st-louis-cardinals",
+      "awayTeamId": "detroit-tigers",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-852470",
       "name": "Detroit Tigers at St. Louis Cardinals",
       "venueId": "busch-stadium",
@@ -297,6 +310,19 @@
       "kind": "baseball",
       "start": "2027-05-28T19:15:00-05:00",
       "isMajor": false,
+      "homeTeamId": "st-louis-cardinals",
+      "awayTeamId": "chicago-cubs",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
+      "id": "mlb-852474",
+      "name": "Chicago Cubs at St. Louis Cardinals",
+      "venueId": "busch-stadium",
+      "kind": "baseball",
+      "start": "2027-05-29T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
       "homeTeamId": "st-louis-cardinals",
       "awayTeamId": "chicago-cubs",
       "durationHours": 3.0,

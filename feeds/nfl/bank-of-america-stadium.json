@@ -37,6 +37,19 @@
       "awayTeamId": "seattle-seahawks",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873172",
+      "name": "Atlanta Falcons at Carolina Panthers",
+      "venueId": "bank-of-america-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "carolina-panthers",
+      "awayTeamId": "atlanta-falcons",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

@@ -13,6 +13,19 @@
       "awayTeamId": "chicago-bears",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873181",
+      "name": "New York Jets at Buffalo Bills",
+      "venueId": "highmark-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "buffalo-bills",
+      "awayTeamId": "new-york-jets",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

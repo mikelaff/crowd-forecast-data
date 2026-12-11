@@ -63,6 +63,19 @@
       "feedId": "mlb"
     },
     {
+      "id": "mlb-852988",
+      "name": "Athletics at New York Yankees",
+      "venueId": "yankee-stadium",
+      "kind": "baseball",
+      "start": "2027-03-31T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "new-york-yankees",
+      "awayTeamId": "athletics",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-852974",
       "name": "Arizona Diamondbacks at New York Yankees",
       "venueId": "yankee-stadium",
@@ -771,6 +784,19 @@
       "feedId": "mlb"
     },
     {
+      "id": "mlb-852919",
+      "name": "Baltimore Orioles at New York Yankees",
+      "venueId": "yankee-stadium",
+      "kind": "baseball",
+      "start": "2027-08-18T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "new-york-yankees",
+      "awayTeamId": "baltimore-orioles",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-852927",
       "name": "Texas Rangers at New York Yankees",
       "venueId": "yankee-stadium",
@@ -825,6 +851,19 @@
       "kind": "baseball",
       "start": "2027-09-01T19:05:00-04:00",
       "isMajor": false,
+      "homeTeamId": "new-york-yankees",
+      "awayTeamId": "san-diego-padres",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
+      "id": "mlb-852928",
+      "name": "San Diego Padres at New York Yankees",
+      "venueId": "yankee-stadium",
+      "kind": "baseball",
+      "start": "2027-09-02T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
       "homeTeamId": "new-york-yankees",
       "awayTeamId": "san-diego-padres",
       "durationHours": 3.0,

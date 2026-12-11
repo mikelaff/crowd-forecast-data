@@ -13,6 +13,19 @@
       "awayTeamId": "buffalo-bills",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873179",
+      "name": "Los Angeles Chargers at Denver Broncos",
+      "venueId": "empower-field",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-07:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "denver-broncos",
+      "awayTeamId": "los-angeles-chargers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

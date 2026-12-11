@@ -13,6 +13,19 @@
       "awayTeamId": "new-orleans-saints",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873159",
+      "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "venueId": "raymond-james-stadium",
+      "kind": "football",
+      "start": "2027-01-03T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "tampa-bay-buccaneers",
+      "awayTeamId": "los-angeles-rams",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

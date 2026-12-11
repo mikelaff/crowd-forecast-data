@@ -1,0 +1,32 @@
+{
+  "feedId": "nfl",
+  "venueId": "gillette-stadium",
+  "events": [
+    {
+      "id": "nfl-401873157",
+      "name": "Denver Broncos at New England Patriots",
+      "venueId": "gillette-stadium",
+      "kind": "football",
+      "start": "2027-01-03T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "new-england-patriots",
+      "awayTeamId": "denver-broncos",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873180",
+      "name": "Miami Dolphins at New England Patriots",
+      "venueId": "gillette-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "new-england-patriots",
+      "awayTeamId": "miami-dolphins",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

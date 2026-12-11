@@ -3,6 +3,19 @@
   "venueId": "nationals-park",
   "events": [
     {
+      "id": "mlb-868684",
+      "name": "Baltimore Orioles at Washington Nationals",
+      "venueId": "nationals-park",
+      "kind": "baseball",
+      "start": "2027-03-22T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "washington-nationals",
+      "awayTeamId": "baltimore-orioles",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-852187",
       "name": "Philadelphia Phillies at Washington Nationals",
       "venueId": "nationals-park",

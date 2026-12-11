@@ -25,6 +25,19 @@
       "awayTeamId": "cleveland-browns",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873183",
+      "name": "Pittsburgh Steelers at Baltimore Ravens",
+      "venueId": "mt-bank-stadium",
+      "kind": "football",
+      "start": "2027-01-10T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "baltimore-ravens",
+      "awayTeamId": "pittsburgh-steelers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

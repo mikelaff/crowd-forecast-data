@@ -13,6 +13,19 @@
       "awayTeamId": "pittsburgh-steelers",
       "durationHours": 3.5,
       "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873160",
+      "name": "Washington Commanders at Jacksonville Jaguars",
+      "venueId": "everbank-stadium",
+      "kind": "football",
+      "start": "2027-01-03T00:00:00-05:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "jacksonville-jaguars",
+      "awayTeamId": "washington-commanders",
+      "durationHours": 3.5,
+      "feedId": "nfl"
     }
   ]
 }

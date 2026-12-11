@@ -855,6 +855,19 @@
       "feedId": "mlb"
     },
     {
+      "id": "mlb-852840",
+      "name": "Miami Marlins at Philadelphia Phillies",
+      "venueId": "citizens-bank-park",
+      "kind": "baseball",
+      "start": "2027-09-06T00:00:00-04:00",
+      "isMajor": false,
+      "allDay": true,
+      "homeTeamId": "philadelphia-phillies",
+      "awayTeamId": "miami-marlins",
+      "durationHours": 3.0,
+      "feedId": "mlb"
+    },
+    {
       "id": "mlb-852842",
       "name": "Miami Marlins at Philadelphia Phillies",
       "venueId": "citizens-bank-park",
