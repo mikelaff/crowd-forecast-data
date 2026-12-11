@@ -3,18 +3,6 @@
   "venueId": "rogers-arena",
   "events": [
     {
-      "id": "nhl-2026020508",
-      "name": "Nashville Predators at Vancouver Canucks",
-      "venueId": "rogers-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "vancouver-canucks",
-      "awayTeamId": "nashville-predators",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020575",
       "name": "San Jose Sharks at Vancouver Canucks",
       "venueId": "rogers-arena",

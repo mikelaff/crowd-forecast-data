@@ -3,18 +3,6 @@
   "venueId": "chase-center",
   "events": [
     {
-      "id": "nba-401937114",
-      "name": "Denver Nuggets at Golden State Warriors",
-      "venueId": "chase-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "golden-state-warriors",
-      "awayTeamId": "denver-nuggets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910171",
       "name": "Dallas Mavericks at Golden State Warriors",
       "venueId": "chase-center",

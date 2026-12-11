@@ -3,18 +3,6 @@
   "venueId": "crypto-com-arena",
   "events": [
     {
-      "id": "nba-401937115",
-      "name": "Utah Jazz at Los Angeles Lakers",
-      "venueId": "crypto-com-arena",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "los-angeles-lakers",
-      "awayTeamId": "utah-jazz",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910114",
       "name": "New Orleans Pelicans at Los Angeles Lakers",
       "venueId": "crypto-com-arena",

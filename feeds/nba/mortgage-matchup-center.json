@@ -3,18 +3,6 @@
   "venueId": "mortgage-matchup-center",
   "events": [
     {
-      "id": "nba-401937113",
-      "name": "Oklahoma City Thunder at Phoenix Suns",
-      "venueId": "mortgage-matchup-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "phoenix-suns",
-      "awayTeamId": "oklahoma-city-thunder",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910095",
       "name": "Minnesota Timberwolves at Phoenix Suns",
       "venueId": "mortgage-matchup-center",

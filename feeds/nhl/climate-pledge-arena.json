@@ -3,18 +3,6 @@
   "venueId": "climate-pledge-arena",
   "events": [
     {
-      "id": "nhl-2026020509",
-      "name": "Washington Capitals at Seattle Kraken",
-      "venueId": "climate-pledge-arena",
-      "kind": "hockey",
-      "start": "2026-12-10T18:30:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "seattle-kraken",
-      "awayTeamId": "washington-capitals",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020526",
       "name": "Nashville Predators at Seattle Kraken",
       "venueId": "climate-pledge-arena",

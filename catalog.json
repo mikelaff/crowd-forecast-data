@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:37:29+00:00",
+  "generatedAt": "2026-12-11T18:09:25+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5525,9 +5525,9 @@
       "files": {
         "lenovo-center": {
           "path": "feeds/venue-lenovo-center/lenovo-center.json",
-          "hash": "8206128a4357e194",
-          "upcoming": 22,
-          "next": "2026-12-10T19:30:00-05:00"
+          "hash": "68df34cf7d37ad42",
+          "upcoming": 21,
+          "next": "2026-12-16T18:30:00-05:00"
         }
       }
     },
@@ -5851,9 +5851,9 @@
         },
         "american-airlines-center": {
           "path": "feeds/nba/american-airlines-center.json",
-          "hash": "435c63260e838402",
-          "upcoming": 30,
-          "next": "2026-12-10T19:00:00-06:00"
+          "hash": "408804d1ea3353b4",
+          "upcoming": 29,
+          "next": "2026-12-14T19:00:00-06:00"
         },
         "td-garden": {
           "path": "feeds/nba/td-garden.json",
@@ -5869,9 +5869,9 @@
         },
         "crypto-com-arena": {
           "path": "feeds/nba/crypto-com-arena.json",
-          "hash": "1318c580b643bae5",
-          "upcoming": 31,
-          "next": "2026-12-10T19:00:00-08:00"
+          "hash": "b83187abc15fd3ba",
+          "upcoming": 30,
+          "next": "2026-12-14T19:00:00-08:00"
         },
         "kia-center": {
           "path": "feeds/nba/kia-center.json",
@@ -5905,9 +5905,9 @@
         },
         "chase-center": {
           "path": "feeds/nba/chase-center.json",
-          "hash": "80223da9bcfcbed9",
-          "upcoming": 30,
-          "next": "2026-12-10T19:00:00-08:00"
+          "hash": "67756dc7b98828c2",
+          "upcoming": 29,
+          "next": "2026-12-22T19:30:00-08:00"
         },
         "toyota-center": {
           "path": "feeds/nba/toyota-center.json",
@@ -5917,9 +5917,9 @@
         },
         "intuit-dome": {
           "path": "feeds/nba/intuit-dome.json",
-          "hash": "9a0d15efd99287ed",
-          "upcoming": 31,
-          "next": "2026-12-10T19:30:00-08:00"
+          "hash": "de78770ac215a2cc",
+          "upcoming": 30,
+          "next": "2026-12-20T19:00:00-08:00"
         },
         "fedexforum": {
           "path": "feeds/nba/fedexforum.json",
@@ -5935,15 +5935,15 @@
         },
         "golden-1-center": {
           "path": "feeds/nba/golden-1-center.json",
-          "hash": "26d35a196a4da64f",
-          "upcoming": 28,
-          "next": "2026-12-10T19:00:00-08:00"
+          "hash": "9c6f1413d9e35e13",
+          "upcoming": 27,
+          "next": "2026-12-13T18:00:00-08:00"
         },
         "fiserv-forum": {
           "path": "feeds/nba/fiserv-forum.json",
-          "hash": "28c3080306184ab0",
-          "upcoming": 28,
-          "next": "2026-12-10T19:00:00-06:00"
+          "hash": "a4b2e12e8f0b4b0d",
+          "upcoming": 27,
+          "next": "2026-12-18T19:00:00-06:00"
         },
         "gainbridge-fieldhouse": {
           "path": "feeds/nba/gainbridge-fieldhouse.json",
@@ -5953,9 +5953,9 @@
         },
         "mortgage-matchup-center": {
           "path": "feeds/nba/mortgage-matchup-center.json",
-          "hash": "debec7f398769b84",
-          "upcoming": 29,
-          "next": "2026-12-10T19:00:00-07:00"
+          "hash": "87ebbf58e4f7f450",
+          "upcoming": 28,
+          "next": "2026-12-12T19:00:00-07:00"
         },
         "state-farm-arena": {
           "path": "feeds/nba/state-farm-arena.json",
@@ -6002,7 +6002,6 @@
         "everbank-stadium",
         "huntington-bank-field",
         "us-bank-stadium",
-        "gillette-stadium",
         "paycor-stadium",
         "hard-rock-stadium",
         "ford-field",
@@ -6132,12 +6131,6 @@
           "hash": "f3f4f7c4b5ab00dc",
           "upcoming": 1,
           "next": "2026-12-20T19:20:00-06:00"
-        },
-        "gillette-stadium": {
-          "path": "feeds/nfl/gillette-stadium.json",
-          "hash": "e00f1084d11a1ee6",
-          "upcoming": 1,
-          "next": "2026-12-10T20:15:00-05:00"
         },
         "paycor-stadium": {
           "path": "feeds/nfl/paycor-stadium.json",
@@ -6340,9 +6333,9 @@
         },
         "rogers-arena": {
           "path": "feeds/nhl/rogers-arena.json",
-          "hash": "cdf65818ee68819f",
-          "upcoming": 27,
-          "next": "2026-12-10T19:00:00-07:00"
+          "hash": "7d4e0e489ee00bfc",
+          "upcoming": 26,
+          "next": "2026-12-19T20:00:00-07:00"
         },
         "canadian-tire-centre": {
           "path": "feeds/nhl/canadian-tire-centre.json",
@@ -6364,9 +6357,9 @@
         },
         "delta-center": {
           "path": "feeds/nhl/delta-center.json",
-          "hash": "2fe36834ce78eea2",
-          "upcoming": 28,
-          "next": "2026-12-10T19:00:00-07:00"
+          "hash": "d3b3028cf3237652",
+          "upcoming": 27,
+          "next": "2026-12-15T19:00:00-07:00"
         },
         "nationwide-arena": {
           "path": "feeds/nhl/nationwide-arena.json",
@@ -6418,9 +6411,9 @@
         },
         "climate-pledge-arena": {
           "path": "feeds/nhl/climate-pledge-arena.json",
-          "hash": "3653abb423946390",
-          "upcoming": 26,
-          "next": "2026-12-10T18:30:00-08:00"
+          "hash": "0f3f20b4f314bff8",
+          "upcoming": 25,
+          "next": "2026-12-12T19:00:00-08:00"
         },
         "prudential-center": {
           "path": "feeds/nhl/prudential-center.json",

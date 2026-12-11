@@ -3,16 +3,6 @@
   "venueId": "lenovo-center",
   "events": [
     {
-      "id": "manual-2026-12-10-1930-trans-siberian-orchestra-the-ghosts-of-c",
-      "name": "Trans-Siberian Orchestra - The Ghosts of Christmas Eve",
-      "venueId": "lenovo-center",
-      "kind": "concert",
-      "start": "2026-12-10T19:30:00-05:00",
-      "isMajor": false,
-      "durationHours": 3.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "manual-2026-12-16-1830-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",

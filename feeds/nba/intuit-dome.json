@@ -3,18 +3,6 @@
   "venueId": "intuit-dome",
   "events": [
     {
-      "id": "nba-401937117",
-      "name": "Houston Rockets at LA Clippers",
-      "venueId": "intuit-dome",
-      "kind": "basketball",
-      "start": "2026-12-10T19:30:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "la-clippers",
-      "awayTeamId": "houston-rockets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910158",
       "name": "Indiana Pacers at LA Clippers",
       "venueId": "intuit-dome",

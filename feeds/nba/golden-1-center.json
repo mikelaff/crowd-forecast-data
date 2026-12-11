@@ -3,18 +3,6 @@
   "venueId": "golden-1-center",
   "events": [
     {
-      "id": "nba-401937116",
-      "name": "Minnesota Timberwolves at Sacramento Kings",
-      "venueId": "golden-1-center",
-      "kind": "basketball",
-      "start": "2026-12-10T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "sacramento-kings",
-      "awayTeamId": "minnesota-timberwolves",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910103",
       "name": "New Orleans Pelicans at Sacramento Kings",
       "venueId": "golden-1-center",
