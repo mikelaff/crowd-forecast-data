@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "us-bank-stadium",
+  "events": [
+    {
+      "id": "nfl-401873138",
+      "name": "Detroit Lions at Minnesota Vikings",
+      "venueId": "us-bank-stadium",
+      "kind": "football",
+      "start": "2026-12-20T19:20:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "minnesota-vikings",
+      "awayTeamId": "detroit-lions",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "feedId": "nfl",
+  "venueId": "lambeau-field",
+  "events": [
+    {
+      "id": "nfl-401873122",
+      "name": "Buffalo Bills at Green Bay Packers",
+      "venueId": "lambeau-field",
+      "kind": "football",
+      "start": "2026-12-13T19:20:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "green-bay-packers",
+      "awayTeamId": "buffalo-bills",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873133",
+      "name": "Miami Dolphins at Green Bay Packers",
+      "venueId": "lambeau-field",
+      "kind": "football",
+      "start": "2026-12-20T12:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "green-bay-packers",
+      "awayTeamId": "miami-dolphins",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873171",
+      "name": "Houston Texans at Green Bay Packers",
+      "venueId": "lambeau-field",
+      "kind": "football",
+      "start": "2027-01-04T19:15:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "green-bay-packers",
+      "awayTeamId": "houston-texans",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

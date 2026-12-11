@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "gillette-stadium",
+  "events": [
+    {
+      "id": "nfl-401873109",
+      "name": "Minnesota Vikings at New England Patriots",
+      "venueId": "gillette-stadium",
+      "kind": "football",
+      "start": "2026-12-10T20:15:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "new-england-patriots",
+      "awayTeamId": "minnesota-vikings",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "everbank-stadium",
+  "events": [
+    {
+      "id": "nfl-401873123",
+      "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+      "venueId": "everbank-stadium",
+      "kind": "football",
+      "start": "2026-12-14T20:15:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "jacksonville-jaguars",
+      "awayTeamId": "pittsburgh-steelers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

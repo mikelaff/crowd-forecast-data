@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "lumen-field",
+  "events": [
+    {
+      "id": "nfl-401873121",
+      "name": "New York Giants at Seattle Seahawks",
+      "venueId": "lumen-field",
+      "kind": "football",
+      "start": "2026-12-13T13:25:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "seattle-seahawks",
+      "awayTeamId": "new-york-giants",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873143",
+      "name": "Los Angeles Rams at Seattle Seahawks",
+      "venueId": "lumen-field",
+      "kind": "football",
+      "start": "2026-12-25T17:15:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "seattle-seahawks",
+      "awayTeamId": "los-angeles-rams",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

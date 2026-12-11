@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "empower-field",
+  "events": [
+    {
+      "id": "nfl-401873142",
+      "name": "Buffalo Bills at Denver Broncos",
+      "venueId": "empower-field",
+      "kind": "football",
+      "start": "2026-12-25T14:30:00-07:00",
+      "isMajor": false,
+      "homeTeamId": "denver-broncos",
+      "awayTeamId": "buffalo-bills",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

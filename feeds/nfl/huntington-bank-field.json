@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "huntington-bank-field",
+  "events": [
+    {
+      "id": "nfl-401873110",
+      "name": "Atlanta Falcons at Cleveland Browns",
+      "venueId": "huntington-bank-field",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "cleveland-browns",
+      "awayTeamId": "atlanta-falcons",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873162",
+      "name": "Indianapolis Colts at Cleveland Browns",
+      "venueId": "huntington-bank-field",
+      "kind": "football",
+      "start": "2027-01-03T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "cleveland-browns",
+      "awayTeamId": "indianapolis-colts",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

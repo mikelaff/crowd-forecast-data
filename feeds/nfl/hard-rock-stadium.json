@@ -1,0 +1,42 @@
+{
+  "feedId": "nfl",
+  "venueId": "hard-rock-stadium",
+  "events": [
+    {
+      "id": "nfl-401873111",
+      "name": "Chicago Bears at Miami Dolphins",
+      "venueId": "hard-rock-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "miami-dolphins",
+      "awayTeamId": "chicago-bears",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873150",
+      "name": "Los Angeles Chargers at Miami Dolphins",
+      "venueId": "hard-rock-stadium",
+      "kind": "football",
+      "start": "2026-12-27T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "miami-dolphins",
+      "awayTeamId": "los-angeles-chargers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873161",
+      "name": "Buffalo Bills at Miami Dolphins",
+      "venueId": "hard-rock-stadium",
+      "kind": "football",
+      "start": "2027-01-03T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "miami-dolphins",
+      "awayTeamId": "buffalo-bills",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

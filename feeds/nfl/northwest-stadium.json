@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "northwest-stadium",
+  "events": [
+    {
+      "id": "nfl-401873113",
+      "name": "Houston Texans at Washington Commanders",
+      "venueId": "northwest-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "washington-commanders",
+      "awayTeamId": "houston-texans",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873127",
+      "name": "Atlanta Falcons at Washington Commanders",
+      "venueId": "northwest-stadium",
+      "kind": "football",
+      "start": "2026-12-20T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "washington-commanders",
+      "awayTeamId": "atlanta-falcons",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

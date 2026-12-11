@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "soldier-field",
+  "events": [
+    {
+      "id": "nfl-401873141",
+      "name": "Green Bay Packers at Chicago Bears",
+      "venueId": "soldier-field",
+      "kind": "football",
+      "start": "2026-12-25T12:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "chicago-bears",
+      "awayTeamId": "green-bay-packers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873169",
+      "name": "Detroit Lions at Chicago Bears",
+      "venueId": "soldier-field",
+      "kind": "football",
+      "start": "2027-01-03T15:25:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "chicago-bears",
+      "awayTeamId": "detroit-lions",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "feedId": "nfl",
+  "venueId": "lincoln-financial-field",
+  "events": [
+    {
+      "id": "nfl-401873114",
+      "name": "Indianapolis Colts at Philadelphia Eagles",
+      "venueId": "lincoln-financial-field",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "philadelphia-eagles",
+      "awayTeamId": "indianapolis-colts",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873125",
+      "name": "Seattle Seahawks at Philadelphia Eagles",
+      "venueId": "lincoln-financial-field",
+      "kind": "football",
+      "start": "2026-12-19T17:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "philadelphia-eagles",
+      "awayTeamId": "seattle-seahawks",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873140",
+      "name": "Houston Texans at Philadelphia Eagles",
+      "venueId": "lincoln-financial-field",
+      "kind": "football",
+      "start": "2026-12-24T20:15:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "philadelphia-eagles",
+      "awayTeamId": "houston-texans",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "acrisure-stadium",
+  "events": [
+    {
+      "id": "nfl-401873128",
+      "name": "Baltimore Ravens at Pittsburgh Steelers",
+      "venueId": "acrisure-stadium",
+      "kind": "football",
+      "start": "2026-12-20T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "pittsburgh-steelers",
+      "awayTeamId": "baltimore-ravens",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

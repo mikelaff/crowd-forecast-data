@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "att-stadium",
+  "events": [
+    {
+      "id": "nfl-401873154",
+      "name": "Jacksonville Jaguars at Dallas Cowboys",
+      "venueId": "att-stadium",
+      "kind": "football",
+      "start": "2026-12-27T19:20:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "dallas-cowboys",
+      "awayTeamId": "jacksonville-jaguars",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873165",
+      "name": "New York Giants at Dallas Cowboys",
+      "venueId": "att-stadium",
+      "kind": "football",
+      "start": "2027-01-03T12:00:00-06:00",
+      "isMajor": false,
+      "homeTeamId": "dallas-cowboys",
+      "awayTeamId": "new-york-giants",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

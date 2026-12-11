@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "mt-bank-stadium",
+  "events": [
+    {
+      "id": "nfl-401873116",
+      "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+      "venueId": "mt-bank-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "baltimore-ravens",
+      "awayTeamId": "tampa-bay-buccaneers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873149",
+      "name": "Cleveland Browns at Baltimore Ravens",
+      "venueId": "mt-bank-stadium",
+      "kind": "football",
+      "start": "2026-12-27T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "baltimore-ravens",
+      "awayTeamId": "cleveland-browns",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

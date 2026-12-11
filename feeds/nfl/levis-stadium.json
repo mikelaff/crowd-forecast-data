@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "levis-stadium",
+  "events": [
+    {
+      "id": "nfl-401873120",
+      "name": "Los Angeles Rams at San Francisco 49ers",
+      "venueId": "levis-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:25:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "san-francisco-49ers",
+      "awayTeamId": "los-angeles-rams",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873170",
+      "name": "Philadelphia Eagles at San Francisco 49ers",
+      "venueId": "levis-stadium",
+      "kind": "football",
+      "start": "2027-01-03T17:20:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "san-francisco-49ers",
+      "awayTeamId": "philadelphia-eagles",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

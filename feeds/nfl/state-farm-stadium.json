@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "state-farm-stadium",
+  "events": [
+    {
+      "id": "nfl-401873135",
+      "name": "New York Jets at Arizona Cardinals",
+      "venueId": "state-farm-stadium",
+      "kind": "football",
+      "start": "2026-12-20T14:05:00-07:00",
+      "isMajor": false,
+      "homeTeamId": "arizona-cardinals",
+      "awayTeamId": "new-york-jets",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873168",
+      "name": "Las Vegas Raiders at Arizona Cardinals",
+      "venueId": "state-farm-stadium",
+      "kind": "football",
+      "start": "2027-01-03T14:05:00-07:00",
+      "isMajor": false,
+      "homeTeamId": "arizona-cardinals",
+      "awayTeamId": "las-vegas-raiders",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

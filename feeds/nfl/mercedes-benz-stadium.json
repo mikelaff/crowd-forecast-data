@@ -1,0 +1,18 @@
+{
+  "feedId": "nfl",
+  "venueId": "mercedes-benz-stadium",
+  "events": [
+    {
+      "id": "nfl-401873164",
+      "name": "New Orleans Saints at Atlanta Falcons",
+      "venueId": "mercedes-benz-stadium",
+      "kind": "football",
+      "start": "2027-01-03T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "atlanta-falcons",
+      "awayTeamId": "new-orleans-saints",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

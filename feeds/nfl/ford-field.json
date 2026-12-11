@@ -1,0 +1,30 @@
+{
+  "feedId": "nfl",
+  "venueId": "ford-field",
+  "events": [
+    {
+      "id": "nfl-401873117",
+      "name": "Tennessee Titans at Detroit Lions",
+      "venueId": "ford-field",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "detroit-lions",
+      "awayTeamId": "tennessee-titans",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873155",
+      "name": "New York Giants at Detroit Lions",
+      "venueId": "ford-field",
+      "kind": "football",
+      "start": "2026-12-28T20:15:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "detroit-lions",
+      "awayTeamId": "new-york-giants",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

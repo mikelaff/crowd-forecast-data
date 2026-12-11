@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T23:59:26+00:00",
+  "generatedAt": "2026-12-11T00:36:12+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -118,7 +118,10 @@
         "Jets",
         "Meadowlands",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3839"
+      }
     },
     {
       "id": "lambeau-field",
@@ -142,7 +145,10 @@
       "tags": [
         "Packers",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3798"
+      }
     },
     {
       "id": "att-stadium",
@@ -166,7 +172,10 @@
       "tags": [
         "Cowboys",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3687"
+      }
     },
     {
       "id": "arrowhead-stadium",
@@ -192,7 +201,10 @@
         "Arrowhead",
         "NFL"
       ],
-      "shortName": "Arrowhead"
+      "shortName": "Arrowhead",
+      "sourceIds": {
+        "espn": "3622"
+      }
     },
     {
       "id": "empower-field",
@@ -217,7 +229,10 @@
         "Broncos",
         "Mile High",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3937"
+      }
     },
     {
       "id": "bank-of-america-stadium",
@@ -242,7 +257,10 @@
         "Panthers",
         "Charlotte FC",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3628"
+      }
     },
     {
       "id": "caesars-superdome",
@@ -267,7 +285,10 @@
         "Saints",
         "Superdome",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3493"
+      }
     },
     {
       "id": "nrg-stadium",
@@ -291,7 +312,10 @@
       "tags": [
         "Texans",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3891"
+      }
     },
     {
       "id": "mercedes-benz-stadium",
@@ -316,7 +340,10 @@
         "Falcons",
         "Atlanta United",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5348"
+      }
     },
     {
       "id": "mt-bank-stadium",
@@ -340,7 +367,10 @@
       "tags": [
         "Ravens",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3814"
+      }
     },
     {
       "id": "sofi-stadium",
@@ -365,7 +395,10 @@
         "Rams",
         "Chargers",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "7065"
+      }
     },
     {
       "id": "lincoln-financial-field",
@@ -391,7 +424,10 @@
         "The Linc",
         "Temple",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3806"
+      }
     },
     {
       "id": "raymond-james-stadium",
@@ -416,7 +452,10 @@
         "Buccaneers",
         "Bucs",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3886"
+      }
     },
     {
       "id": "nissan-stadium",
@@ -440,7 +479,10 @@
       "tags": [
         "Titans",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3810"
+      }
     },
     {
       "id": "lumen-field",
@@ -465,7 +507,10 @@
         "Seahawks",
         "Sounders",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3673"
+      }
     },
     {
       "id": "levis-stadium",
@@ -490,7 +535,10 @@
         "49ers",
         "Niners",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "4738"
+      }
     },
     {
       "id": "acrisure-stadium",
@@ -516,7 +564,10 @@
         "Heinz Field",
         "Pitt",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3752"
+      }
     },
     {
       "id": "everbank-stadium",
@@ -541,7 +592,10 @@
         "Jaguars",
         "Jags",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3712"
+      }
     },
     {
       "id": "huntington-bank-field",
@@ -566,7 +620,10 @@
         "Browns",
         "Cleveland Browns Stadium",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3679"
+      }
     },
     {
       "id": "lucas-oil-stadium",
@@ -590,7 +647,10 @@
       "tags": [
         "Colts",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3812"
+      }
     },
     {
       "id": "us-bank-stadium",
@@ -614,7 +674,10 @@
       "tags": [
         "Vikings",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5239"
+      }
     },
     {
       "id": "gillette-stadium",
@@ -639,7 +702,10 @@
         "Patriots",
         "Revolution",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3738"
+      }
     },
     {
       "id": "paycor-stadium",
@@ -663,7 +729,10 @@
       "tags": [
         "Bengals",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3874"
+      }
     },
     {
       "id": "hard-rock-stadium",
@@ -688,7 +757,10 @@
         "Dolphins",
         "Miami Hurricanes",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3948"
+      }
     },
     {
       "id": "ford-field",
@@ -712,7 +784,10 @@
       "tags": [
         "Lions",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3727"
+      }
     },
     {
       "id": "allegiant-stadium",
@@ -736,7 +811,10 @@
       "tags": [
         "Raiders",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "6501"
+      }
     },
     {
       "id": "state-farm-stadium",
@@ -760,7 +838,10 @@
       "tags": [
         "Cardinals",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3970"
+      }
     },
     {
       "id": "highmark-stadium",
@@ -784,7 +865,10 @@
       "tags": [
         "Bills",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "11938"
+      }
     },
     {
       "id": "northwest-stadium",
@@ -809,7 +893,10 @@
         "Commanders",
         "FedExField",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3719"
+      }
     },
     {
       "id": "soldier-field",
@@ -833,7 +920,10 @@
       "tags": [
         "Bears",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3933"
+      }
     },
     {
       "id": "dodger-stadium",
@@ -1668,7 +1758,10 @@
       "tags": [
         "Hall of Fame Game",
         "NFL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3718"
+      }
     },
     {
       "id": "bell-centre",
@@ -1718,7 +1811,10 @@
         "Bulls",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1847"
+      }
     },
     {
       "id": "xfinity-mobile-arena",
@@ -1745,7 +1841,10 @@
         "Wells Fargo Center",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1845"
+      }
     },
     {
       "id": "capital-one-arena",
@@ -1771,7 +1870,10 @@
         "Wizards",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1823"
+      }
     },
     {
       "id": "little-caesars-arena",
@@ -1797,7 +1899,10 @@
         "LCA",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5404"
+      }
     },
     {
       "id": "madison-square-garden",
@@ -1823,7 +1928,10 @@
         "MSG",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1830"
+      }
     },
     {
       "id": "scotiabank-arena",
@@ -1849,7 +1957,10 @@
         "Air Canada Centre",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1838"
+      }
     },
     {
       "id": "kaseya-center",
@@ -1873,7 +1984,10 @@
         "Heat",
         "FTX Arena",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3438"
+      }
     },
     {
       "id": "ball-arena",
@@ -1899,7 +2013,10 @@
         "Pepsi Center",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "892"
+      }
     },
     {
       "id": "rocket-arena",
@@ -1924,7 +2041,10 @@
         "Cavs",
         "Rocket Mortgage FieldHouse",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3417"
+      }
     },
     {
       "id": "moda-center",
@@ -1948,7 +2068,10 @@
         "Trail Blazers",
         "Blazers",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3423"
+      }
     },
     {
       "id": "scotiabank-saddledome",
@@ -2022,7 +2145,10 @@
         "AAC",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "516"
+      }
     },
     {
       "id": "td-garden",
@@ -2047,7 +2173,10 @@
         "Celtics",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1824"
+      }
     },
     {
       "id": "benchmark-international-arena",
@@ -2095,7 +2224,10 @@
       "tags": [
         "Hornets",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1893"
+      }
     },
     {
       "id": "keybank-center",
@@ -2144,7 +2276,10 @@
         "Staples Center",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1841"
+      }
     },
     {
       "id": "rogers-arena",
@@ -2167,7 +2302,10 @@
       "tags": [
         "Canucks",
         "NHL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1833"
+      }
     },
     {
       "id": "kia-center",
@@ -2191,7 +2329,10 @@
         "Magic",
         "Amway Center",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3432"
+      }
     },
     {
       "id": "target-center",
@@ -2215,7 +2356,10 @@
         "Timberwolves",
         "Wolves",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "2029"
+      }
     },
     {
       "id": "canadian-tire-centre",
@@ -2263,7 +2407,10 @@
         "Spurs",
         "AT&T Center",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "780"
+      }
     },
     {
       "id": "ppg-paints-arena",
@@ -2336,7 +2483,10 @@
         "Vivint Arena",
         "NHL",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3093"
+      }
     },
     {
       "id": "paycom-center",
@@ -2359,7 +2509,10 @@
       "tags": [
         "Thunder",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "2559"
+      }
     },
     {
       "id": "nationwide-arena",
@@ -2428,7 +2581,10 @@
       "tags": [
         "Warriors",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "6270"
+      }
     },
     {
       "id": "toyota-center",
@@ -2451,7 +2607,10 @@
       "tags": [
         "Rockets",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1394"
+      }
     },
     {
       "id": "intuit-dome",
@@ -2474,7 +2633,10 @@
       "tags": [
         "Clippers",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "10642"
+      }
     },
     {
       "id": "grand-casino-arena",
@@ -2521,7 +2683,10 @@
       "tags": [
         "Grizzlies",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1392"
+      }
     },
     {
       "id": "barclays-center",
@@ -2544,7 +2709,10 @@
       "tags": [
         "Nets",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "3559"
+      }
     },
     {
       "id": "golden-1-center",
@@ -2567,7 +2735,10 @@
       "tags": [
         "Kings",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5310"
+      }
     },
     {
       "id": "sap-center",
@@ -2615,7 +2786,10 @@
       "tags": [
         "Golden Knights",
         "NHL"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5060"
+      }
     },
     {
       "id": "fiserv-forum",
@@ -2638,7 +2812,10 @@
       "tags": [
         "Bucks",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "5777"
+      }
     },
     {
       "id": "gainbridge-fieldhouse",
@@ -2661,7 +2838,10 @@
       "tags": [
         "Pacers",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "2183"
+      }
     },
     {
       "id": "ubs-arena",
@@ -2779,7 +2959,10 @@
         "Suns",
         "Footprint Center",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1949"
+      }
     },
     {
       "id": "state-farm-arena",
@@ -2802,7 +2985,10 @@
       "tags": [
         "Hawks",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "1827"
+      }
     },
     {
       "id": "smoothie-king-center",
@@ -2825,7 +3011,10 @@
       "tags": [
         "Pelicans",
         "NBA"
-      ]
+      ],
+      "sourceIds": {
+        "espn": "985"
+      }
     },
     {
       "id": "prudential-center",
@@ -5526,6 +5715,437 @@
           "hash": "40d55b6ed42a50de",
           "upcoming": 1,
           "next": "2027-08-19T19:10:00-04:00"
+        }
+      }
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "kind": "basketball",
+      "venueIds": [
+        "united-center",
+        "xfinity-mobile-arena",
+        "capital-one-arena",
+        "little-caesars-arena",
+        "madison-square-garden",
+        "scotiabank-arena",
+        "kaseya-center",
+        "ball-arena",
+        "rocket-arena",
+        "moda-center",
+        "american-airlines-center",
+        "td-garden",
+        "spectrum-center",
+        "crypto-com-arena",
+        "kia-center",
+        "target-center",
+        "frost-bank-center",
+        "delta-center",
+        "paycom-center",
+        "chase-center",
+        "toyota-center",
+        "intuit-dome",
+        "fedexforum",
+        "barclays-center",
+        "golden-1-center",
+        "fiserv-forum",
+        "gainbridge-fieldhouse",
+        "mortgage-matchup-center",
+        "state-farm-arena",
+        "smoothie-king-center"
+      ],
+      "files": {
+        "united-center": {
+          "path": "feeds/nba/united-center.json",
+          "hash": "deb3ff239363b084",
+          "upcoming": 29,
+          "next": "2026-12-13T17:00:00-06:00"
+        },
+        "xfinity-mobile-arena": {
+          "path": "feeds/nba/xfinity-mobile-arena.json",
+          "hash": "f4ead5215afe965a",
+          "upcoming": 28,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "capital-one-arena": {
+          "path": "feeds/nba/capital-one-arena.json",
+          "hash": "3ab03f9bb8ad68d5",
+          "upcoming": 31,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "little-caesars-arena": {
+          "path": "feeds/nba/little-caesars-arena.json",
+          "hash": "fefa415398f80043",
+          "upcoming": 30,
+          "next": "2026-12-14T19:00:00-05:00"
+        },
+        "madison-square-garden": {
+          "path": "feeds/nba/madison-square-garden.json",
+          "hash": "4ec2ebad3c1c2164",
+          "upcoming": 28,
+          "next": "2026-12-23T19:30:00-05:00"
+        },
+        "scotiabank-arena": {
+          "path": "feeds/nba/scotiabank-arena.json",
+          "hash": "e3a1c33fb6bc45ca",
+          "upcoming": 29,
+          "next": "2026-12-16T19:30:00-05:00"
+        },
+        "kaseya-center": {
+          "path": "feeds/nba/kaseya-center.json",
+          "hash": "f5614e1617115ca2",
+          "upcoming": 30,
+          "next": "2026-12-10T19:30:00-05:00"
+        },
+        "ball-arena": {
+          "path": "feeds/nba/ball-arena.json",
+          "hash": "312821320a45349d",
+          "upcoming": 32,
+          "next": "2026-12-17T19:00:00-07:00"
+        },
+        "rocket-arena": {
+          "path": "feeds/nba/rocket-arena.json",
+          "hash": "804d97b7ebe725a8",
+          "upcoming": 28,
+          "next": "2026-12-12T20:00:00-05:00"
+        },
+        "moda-center": {
+          "path": "feeds/nba/moda-center.json",
+          "hash": "40ac3badc88ce018",
+          "upcoming": 30,
+          "next": "2026-12-12T19:00:00-08:00"
+        },
+        "american-airlines-center": {
+          "path": "feeds/nba/american-airlines-center.json",
+          "hash": "435c63260e838402",
+          "upcoming": 30,
+          "next": "2026-12-10T19:00:00-06:00"
+        },
+        "td-garden": {
+          "path": "feeds/nba/td-garden.json",
+          "hash": "beeda40016cb71c3",
+          "upcoming": 31,
+          "next": "2026-12-14T19:30:00-05:00"
+        },
+        "spectrum-center": {
+          "path": "feeds/nba/spectrum-center.json",
+          "hash": "5c925b89855afb3e",
+          "upcoming": 30,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "crypto-com-arena": {
+          "path": "feeds/nba/crypto-com-arena.json",
+          "hash": "1318c580b643bae5",
+          "upcoming": 31,
+          "next": "2026-12-10T19:00:00-08:00"
+        },
+        "kia-center": {
+          "path": "feeds/nba/kia-center.json",
+          "hash": "d4e144a87ddafcf7",
+          "upcoming": 34,
+          "next": "2026-12-10T19:00:00-05:00"
+        },
+        "target-center": {
+          "path": "feeds/nba/target-center.json",
+          "hash": "4cf7fb178e8ea650",
+          "upcoming": 27,
+          "next": "2026-12-16T20:30:00-06:00"
+        },
+        "frost-bank-center": {
+          "path": "feeds/nba/frost-bank-center.json",
+          "hash": "d48b2485030103ea",
+          "upcoming": 24,
+          "next": "2026-12-13T18:00:00-06:00"
+        },
+        "delta-center": {
+          "path": "feeds/nba/delta-center.json",
+          "hash": "e0904ce1167488a7",
+          "upcoming": 28,
+          "next": "2026-12-12T19:30:00-07:00"
+        },
+        "paycom-center": {
+          "path": "feeds/nba/paycom-center.json",
+          "hash": "bd89089ae71ac04b",
+          "upcoming": 31,
+          "next": "2026-12-13T14:30:00-06:00"
+        },
+        "chase-center": {
+          "path": "feeds/nba/chase-center.json",
+          "hash": "80223da9bcfcbed9",
+          "upcoming": 30,
+          "next": "2026-12-10T19:00:00-08:00"
+        },
+        "toyota-center": {
+          "path": "feeds/nba/toyota-center.json",
+          "hash": "30af0c4e73d19e8d",
+          "upcoming": 27,
+          "next": "2026-12-14T19:30:00-06:00"
+        },
+        "intuit-dome": {
+          "path": "feeds/nba/intuit-dome.json",
+          "hash": "9a0d15efd99287ed",
+          "upcoming": 31,
+          "next": "2026-12-10T19:30:00-08:00"
+        },
+        "fedexforum": {
+          "path": "feeds/nba/fedexforum.json",
+          "hash": "d994847aa71f2522",
+          "upcoming": 30,
+          "next": "2026-12-12T16:00:00-06:00"
+        },
+        "barclays-center": {
+          "path": "feeds/nba/barclays-center.json",
+          "hash": "cbbf5a8dc5520faa",
+          "upcoming": 33,
+          "next": "2026-12-10T19:30:00-05:00"
+        },
+        "golden-1-center": {
+          "path": "feeds/nba/golden-1-center.json",
+          "hash": "26d35a196a4da64f",
+          "upcoming": 28,
+          "next": "2026-12-10T19:00:00-08:00"
+        },
+        "fiserv-forum": {
+          "path": "feeds/nba/fiserv-forum.json",
+          "hash": "28c3080306184ab0",
+          "upcoming": 28,
+          "next": "2026-12-10T19:00:00-06:00"
+        },
+        "gainbridge-fieldhouse": {
+          "path": "feeds/nba/gainbridge-fieldhouse.json",
+          "hash": "a323070ce4526af4",
+          "upcoming": 30,
+          "next": "2026-12-13T17:00:00-05:00"
+        },
+        "mortgage-matchup-center": {
+          "path": "feeds/nba/mortgage-matchup-center.json",
+          "hash": "debec7f398769b84",
+          "upcoming": 29,
+          "next": "2026-12-10T19:00:00-07:00"
+        },
+        "state-farm-arena": {
+          "path": "feeds/nba/state-farm-arena.json",
+          "hash": "cbbc414b11b3a8d0",
+          "upcoming": 31,
+          "next": "2026-12-19T19:00:00-05:00"
+        },
+        "smoothie-king-center": {
+          "path": "feeds/nba/smoothie-king-center.json",
+          "hash": "dd6433e448e2b04a",
+          "upcoming": 26,
+          "next": "2026-12-16T19:00:00-06:00"
+        }
+      }
+    },
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "kind": "football",
+      "venueIds": [
+        "metlife-stadium",
+        "lambeau-field",
+        "att-stadium",
+        "arrowhead-stadium",
+        "empower-field",
+        "bank-of-america-stadium",
+        "caesars-superdome",
+        "nrg-stadium",
+        "mercedes-benz-stadium",
+        "mt-bank-stadium",
+        "sofi-stadium",
+        "lincoln-financial-field",
+        "raymond-james-stadium",
+        "nissan-stadium",
+        "lumen-field",
+        "levis-stadium",
+        "acrisure-stadium",
+        "everbank-stadium",
+        "huntington-bank-field",
+        "us-bank-stadium",
+        "gillette-stadium",
+        "paycor-stadium",
+        "hard-rock-stadium",
+        "ford-field",
+        "allegiant-stadium",
+        "state-farm-stadium",
+        "highmark-stadium",
+        "northwest-stadium",
+        "soldier-field"
+      ],
+      "files": {
+        "metlife-stadium": {
+          "path": "feeds/nfl/metlife-stadium.json",
+          "hash": "fa3888ebce575b5f",
+          "upcoming": 4,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "lambeau-field": {
+          "path": "feeds/nfl/lambeau-field.json",
+          "hash": "14d48f907e053938",
+          "upcoming": 3,
+          "next": "2026-12-13T19:20:00-06:00"
+        },
+        "att-stadium": {
+          "path": "feeds/nfl/att-stadium.json",
+          "hash": "6280b16a19a6330e",
+          "upcoming": 2,
+          "next": "2026-12-27T19:20:00-06:00"
+        },
+        "arrowhead-stadium": {
+          "path": "feeds/nfl/arrowhead-stadium.json",
+          "hash": "d477c8e18e13acc9",
+          "upcoming": 2,
+          "next": "2026-12-21T19:15:00-06:00"
+        },
+        "empower-field": {
+          "path": "feeds/nfl/empower-field.json",
+          "hash": "0b582c5b519fb722",
+          "upcoming": 1,
+          "next": "2026-12-25T14:30:00-07:00"
+        },
+        "bank-of-america-stadium": {
+          "path": "feeds/nfl/bank-of-america-stadium.json",
+          "hash": "fb9cbc11b4353de5",
+          "upcoming": 3,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "caesars-superdome": {
+          "path": "feeds/nfl/caesars-superdome.json",
+          "hash": "67267dbdcfadb568",
+          "upcoming": 1,
+          "next": "2026-12-27T12:00:00-06:00"
+        },
+        "nrg-stadium": {
+          "path": "feeds/nfl/nrg-stadium.json",
+          "hash": "35d7e5d4021d36e2",
+          "upcoming": 1,
+          "next": "2026-12-20T12:00:00-06:00"
+        },
+        "mercedes-benz-stadium": {
+          "path": "feeds/nfl/mercedes-benz-stadium.json",
+          "hash": "cab963e484c7c0ee",
+          "upcoming": 1,
+          "next": "2027-01-03T13:00:00-05:00"
+        },
+        "mt-bank-stadium": {
+          "path": "feeds/nfl/mt-bank-stadium.json",
+          "hash": "3beddf28a1b3e8ae",
+          "upcoming": 2,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "sofi-stadium": {
+          "path": "feeds/nfl/sofi-stadium.json",
+          "hash": "b280ed530c871c07",
+          "upcoming": 3,
+          "next": "2026-12-17T17:15:00-08:00"
+        },
+        "lincoln-financial-field": {
+          "path": "feeds/nfl/lincoln-financial-field.json",
+          "hash": "169f780979849312",
+          "upcoming": 3,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "raymond-james-stadium": {
+          "path": "feeds/nfl/raymond-james-stadium.json",
+          "hash": "2b70fad7f008cfe8",
+          "upcoming": 1,
+          "next": "2026-12-20T13:00:00-05:00"
+        },
+        "nissan-stadium": {
+          "path": "feeds/nfl/nissan-stadium.json",
+          "hash": "02d6a313f6933306",
+          "upcoming": 2,
+          "next": "2026-12-20T12:00:00-06:00"
+        },
+        "lumen-field": {
+          "path": "feeds/nfl/lumen-field.json",
+          "hash": "90c9e6892afdd4f5",
+          "upcoming": 2,
+          "next": "2026-12-13T13:25:00-08:00"
+        },
+        "levis-stadium": {
+          "path": "feeds/nfl/levis-stadium.json",
+          "hash": "56e427cb7732308b",
+          "upcoming": 2,
+          "next": "2026-12-13T13:25:00-08:00"
+        },
+        "acrisure-stadium": {
+          "path": "feeds/nfl/acrisure-stadium.json",
+          "hash": "32f3afb1c709c4b2",
+          "upcoming": 1,
+          "next": "2026-12-20T13:00:00-05:00"
+        },
+        "everbank-stadium": {
+          "path": "feeds/nfl/everbank-stadium.json",
+          "hash": "a8211c99cda7e90f",
+          "upcoming": 1,
+          "next": "2026-12-14T20:15:00-05:00"
+        },
+        "huntington-bank-field": {
+          "path": "feeds/nfl/huntington-bank-field.json",
+          "hash": "c75a1eec8afb3cae",
+          "upcoming": 2,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "us-bank-stadium": {
+          "path": "feeds/nfl/us-bank-stadium.json",
+          "hash": "f3f4f7c4b5ab00dc",
+          "upcoming": 1,
+          "next": "2026-12-20T19:20:00-06:00"
+        },
+        "gillette-stadium": {
+          "path": "feeds/nfl/gillette-stadium.json",
+          "hash": "e00f1084d11a1ee6",
+          "upcoming": 1,
+          "next": "2026-12-10T20:15:00-05:00"
+        },
+        "paycor-stadium": {
+          "path": "feeds/nfl/paycor-stadium.json",
+          "hash": "73dc6b8c2ab748a3",
+          "upcoming": 2,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "hard-rock-stadium": {
+          "path": "feeds/nfl/hard-rock-stadium.json",
+          "hash": "d8601aac46edecf6",
+          "upcoming": 3,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "ford-field": {
+          "path": "feeds/nfl/ford-field.json",
+          "hash": "9afe6e0a799ec7f8",
+          "upcoming": 2,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "allegiant-stadium": {
+          "path": "feeds/nfl/allegiant-stadium.json",
+          "hash": "d77d3445989f4c56",
+          "upcoming": 3,
+          "next": "2026-12-13T13:05:00-08:00"
+        },
+        "state-farm-stadium": {
+          "path": "feeds/nfl/state-farm-stadium.json",
+          "hash": "740d43d1f5fbb8ac",
+          "upcoming": 2,
+          "next": "2026-12-20T14:05:00-07:00"
+        },
+        "highmark-stadium": {
+          "path": "feeds/nfl/highmark-stadium.json",
+          "hash": "e91b6aebaa671a9a",
+          "upcoming": 1,
+          "next": "2026-12-19T20:20:00-05:00"
+        },
+        "northwest-stadium": {
+          "path": "feeds/nfl/northwest-stadium.json",
+          "hash": "37fe0ae63548f238",
+          "upcoming": 2,
+          "next": "2026-12-13T13:00:00-05:00"
+        },
+        "soldier-field": {
+          "path": "feeds/nfl/soldier-field.json",
+          "hash": "1258937ab110119f",
+          "upcoming": 2,
+          "next": "2026-12-25T12:00:00-06:00"
         }
       }
     },

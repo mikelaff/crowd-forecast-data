@@ -1,0 +1,42 @@
+{
+  "feedId": "nfl",
+  "venueId": "bank-of-america-stadium",
+  "events": [
+    {
+      "id": "nfl-401873115",
+      "name": "New Orleans Saints at Carolina Panthers",
+      "venueId": "bank-of-america-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "carolina-panthers",
+      "awayTeamId": "new-orleans-saints",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873129",
+      "name": "Cincinnati Bengals at Carolina Panthers",
+      "venueId": "bank-of-america-stadium",
+      "kind": "football",
+      "start": "2026-12-20T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "carolina-panthers",
+      "awayTeamId": "cincinnati-bengals",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873167",
+      "name": "Seattle Seahawks at Carolina Panthers",
+      "venueId": "bank-of-america-stadium",
+      "kind": "football",
+      "start": "2027-01-03T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "carolina-panthers",
+      "awayTeamId": "seattle-seahawks",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "feedId": "nfl",
+  "venueId": "sofi-stadium",
+  "events": [
+    {
+      "id": "nfl-401873124",
+      "name": "San Francisco 49ers at Los Angeles Chargers",
+      "venueId": "sofi-stadium",
+      "kind": "football",
+      "start": "2026-12-17T17:15:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "los-angeles-chargers",
+      "awayTeamId": "san-francisco-49ers",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873136",
+      "name": "Dallas Cowboys at Los Angeles Rams",
+      "venueId": "sofi-stadium",
+      "kind": "football",
+      "start": "2026-12-20T13:25:00-08:00",
+      "isMajor": false,
+      "homeTeamId": "los-angeles-rams",
+      "awayTeamId": "dallas-cowboys",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873270",
+      "name": "Super Bowl LXI",
+      "venueId": "sofi-stadium",
+      "kind": "football",
+      "start": "2027-02-14T15:30:00-08:00",
+      "isMajor": true,
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}

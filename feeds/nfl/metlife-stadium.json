@@ -1,0 +1,54 @@
+{
+  "feedId": "nfl",
+  "venueId": "metlife-stadium",
+  "events": [
+    {
+      "id": "nfl-401873112",
+      "name": "Denver Broncos at New York Jets",
+      "venueId": "metlife-stadium",
+      "kind": "football",
+      "start": "2026-12-13T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "new-york-jets",
+      "awayTeamId": "denver-broncos",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873130",
+      "name": "Cleveland Browns at New York Giants",
+      "venueId": "metlife-stadium",
+      "kind": "football",
+      "start": "2026-12-20T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "new-york-giants",
+      "awayTeamId": "cleveland-browns",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873151",
+      "name": "New England Patriots at New York Jets",
+      "venueId": "metlife-stadium",
+      "kind": "football",
+      "start": "2026-12-27T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "new-york-jets",
+      "awayTeamId": "new-england-patriots",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    },
+    {
+      "id": "nfl-401873163",
+      "name": "Minnesota Vikings at New York Jets",
+      "venueId": "metlife-stadium",
+      "kind": "football",
+      "start": "2027-01-03T13:00:00-05:00",
+      "isMajor": false,
+      "homeTeamId": "new-york-jets",
+      "awayTeamId": "minnesota-vikings",
+      "durationHours": 3.5,
+      "feedId": "nfl"
+    }
+  ]
+}
