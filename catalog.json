@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T18:54:15+00:00",
+  "generatedAt": "2026-12-12T03:28:57+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5856,13 +5856,13 @@
         },
         "scotiabank-arena": {
           "path": "feeds/nba/scotiabank-arena.json",
-          "hash": "e3a1c33fb6bc45ca",
+          "hash": "999c195b90029f43",
           "upcoming": 29,
           "next": "2026-12-16T19:30:00-05:00"
         },
         "kaseya-center": {
           "path": "feeds/nba/kaseya-center.json",
-          "hash": "bdc720585978f667",
+          "hash": "6165aadffb983edb",
           "upcoming": 29,
           "next": "2026-12-12T20:30:00-05:00"
         },
