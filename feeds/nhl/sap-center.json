@@ -3,18 +3,6 @@
   "venueId": "sap-center",
   "events": [
     {
-      "id": "nhl-2026020513",
-      "name": "Los Angeles Kings at San Jose Sharks",
-      "venueId": "sap-center",
-      "kind": "hockey",
-      "start": "2026-12-11T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "san-jose-sharks",
-      "awayTeamId": "los-angeles-kings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020535",
       "name": "Vancouver Canucks at San Jose Sharks",
       "venueId": "sap-center",

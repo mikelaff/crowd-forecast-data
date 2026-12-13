@@ -3,18 +3,6 @@
   "venueId": "grand-casino-arena",
   "events": [
     {
-      "id": "nhl-2026020517",
-      "name": "Winnipeg Jets at Minnesota Wild",
-      "venueId": "grand-casino-arena",
-      "kind": "hockey",
-      "start": "2026-12-12T14:30:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-wild",
-      "awayTeamId": "winnipeg-jets",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020544",
       "name": "Toronto Maple Leafs at Minnesota Wild",
       "venueId": "grand-casino-arena",

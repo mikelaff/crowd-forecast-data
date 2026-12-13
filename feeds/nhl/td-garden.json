@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nhl-2026020514",
-      "name": "New Jersey Devils at Boston Bruins",
-      "venueId": "td-garden",
-      "kind": "hockey",
-      "start": "2026-12-12T13:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-bruins",
-      "awayTeamId": "new-jersey-devils",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020536",
       "name": "Florida Panthers at Boston Bruins",
       "venueId": "td-garden",

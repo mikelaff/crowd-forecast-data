@@ -3,18 +3,6 @@
   "venueId": "fedexforum",
   "events": [
     {
-      "id": "nba-401910090",
-      "name": "Milwaukee Bucks at Memphis Grizzlies",
-      "venueId": "fedexforum",
-      "kind": "basketball",
-      "start": "2026-12-12T16:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "memphis-grizzlies",
-      "awayTeamId": "milwaukee-bucks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910110",
       "name": "Golden State Warriors at Memphis Grizzlies",
       "venueId": "fedexforum",

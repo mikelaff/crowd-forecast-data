@@ -3,18 +3,6 @@
   "venueId": "benchmark-international-arena",
   "events": [
     {
-      "id": "nhl-2026020516",
-      "name": "Pittsburgh Penguins at Tampa Bay Lightning",
-      "venueId": "benchmark-international-arena",
-      "kind": "hockey",
-      "start": "2026-12-12T15:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "tampa-bay-lightning",
-      "awayTeamId": "pittsburgh-penguins",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020552",
       "name": "Calgary Flames at Tampa Bay Lightning",
       "venueId": "benchmark-international-arena",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T03:28:57+00:00",
+  "generatedAt": "2026-12-13T02:05:14+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5958,9 +5958,9 @@
         },
         "fedexforum": {
           "path": "feeds/nba/fedexforum.json",
-          "hash": "d994847aa71f2522",
-          "upcoming": 30,
-          "next": "2026-12-12T16:00:00-06:00"
+          "hash": "22f21a18b044af96",
+          "upcoming": 29,
+          "next": "2026-12-14T19:00:00-06:00"
         },
         "barclays-center": {
           "path": "feeds/nba/barclays-center.json",
@@ -6274,9 +6274,9 @@
       "files": {
         "lenovo-center": {
           "path": "feeds/nhl/lenovo-center.json",
-          "hash": "ead42dcc51995a77",
-          "upcoming": 27,
-          "next": "2026-12-11T19:00:00-05:00"
+          "hash": "a33ce7ab1e4ff38d",
+          "upcoming": 26,
+          "next": "2026-12-13T13:00:00-05:00"
         },
         "att-stadium": {
           "path": "feeds/nhl/att-stadium.json",
@@ -6304,9 +6304,9 @@
         },
         "xfinity-mobile-arena": {
           "path": "feeds/nhl/xfinity-mobile-arena.json",
-          "hash": "a5ce9fb01e510c6a",
-          "upcoming": 27,
-          "next": "2026-12-11T19:00:00-05:00"
+          "hash": "694708aaaa242d02",
+          "upcoming": 26,
+          "next": "2026-12-14T19:00:00-05:00"
         },
         "capital-one-arena": {
           "path": "feeds/nhl/capital-one-arena.json",
@@ -6316,9 +6316,9 @@
         },
         "little-caesars-arena": {
           "path": "feeds/nhl/little-caesars-arena.json",
-          "hash": "1a12df756e3ebe0e",
-          "upcoming": 26,
-          "next": "2026-12-11T19:00:00-05:00"
+          "hash": "4867737b08c80f75",
+          "upcoming": 25,
+          "next": "2026-12-12T19:00:00-05:00"
         },
         "madison-square-garden": {
           "path": "feeds/nhl/madison-square-garden.json",
@@ -6358,15 +6358,15 @@
         },
         "td-garden": {
           "path": "feeds/nhl/td-garden.json",
-          "hash": "1cbabd53fc93c8f8",
-          "upcoming": 24,
-          "next": "2026-12-12T13:00:00-05:00"
+          "hash": "a695ffede494e682",
+          "upcoming": 23,
+          "next": "2026-12-15T19:00:00-05:00"
         },
         "benchmark-international-arena": {
           "path": "feeds/nhl/benchmark-international-arena.json",
-          "hash": "f9121d917024495d",
-          "upcoming": 26,
-          "next": "2026-12-12T15:30:00-05:00"
+          "hash": "5a33e461cda6b64f",
+          "upcoming": 25,
+          "next": "2026-12-17T19:00:00-05:00"
         },
         "keybank-center": {
           "path": "feeds/nhl/keybank-center.json",
@@ -6412,9 +6412,9 @@
         },
         "nationwide-arena": {
           "path": "feeds/nhl/nationwide-arena.json",
-          "hash": "7ea2bc03a8efad50",
-          "upcoming": 27,
-          "next": "2026-12-12T13:00:00-05:00"
+          "hash": "0481e53270933a9e",
+          "upcoming": 26,
+          "next": "2026-12-15T19:00:00-05:00"
         },
         "enterprise-center": {
           "path": "feeds/nhl/enterprise-center.json",
@@ -6424,15 +6424,15 @@
         },
         "grand-casino-arena": {
           "path": "feeds/nhl/grand-casino-arena.json",
-          "hash": "644fc8028f860f38",
-          "upcoming": 30,
-          "next": "2026-12-12T14:30:00-06:00"
+          "hash": "08ebc1c8d935a562",
+          "upcoming": 29,
+          "next": "2026-12-15T19:00:00-06:00"
         },
         "sap-center": {
           "path": "feeds/nhl/sap-center.json",
-          "hash": "0126c5c664445ab7",
-          "upcoming": 26,
-          "next": "2026-12-11T19:00:00-08:00"
+          "hash": "52f5292202f02f87",
+          "upcoming": 25,
+          "next": "2026-12-14T19:00:00-08:00"
         },
         "t-mobile-arena": {
           "path": "feeds/nhl/t-mobile-arena.json",
