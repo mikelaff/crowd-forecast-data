@@ -3,18 +3,6 @@
   "venueId": "crypto-com-arena",
   "events": [
     {
-      "id": "nhl-2026020525",
-      "name": "Vancouver Canucks at Los Angeles Kings",
-      "venueId": "crypto-com-arena",
-      "kind": "hockey",
-      "start": "2026-12-12T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "los-angeles-kings",
-      "awayTeamId": "vancouver-canucks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020610",
       "name": "Utah Mammoth at Los Angeles Kings",
       "venueId": "crypto-com-arena",

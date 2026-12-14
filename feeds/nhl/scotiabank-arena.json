@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nhl-2026020519",
-      "name": "Vegas Golden Knights at Toronto Maple Leafs",
-      "venueId": "scotiabank-arena",
-      "kind": "hockey",
-      "start": "2026-12-12T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-maple-leafs",
-      "awayTeamId": "vegas-golden-knights",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020529",
       "name": "Anaheim Ducks at Toronto Maple Leafs",
       "venueId": "scotiabank-arena",

@@ -3,18 +3,6 @@
   "venueId": "rocket-arena",
   "events": [
     {
-      "id": "nba-401910093",
-      "name": "Golden State Warriors at Cleveland Cavaliers",
-      "venueId": "rocket-arena",
-      "kind": "basketball",
-      "start": "2026-12-12T20:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "cleveland-cavaliers",
-      "awayTeamId": "golden-state-warriors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910115",
       "name": "San Antonio Spurs at Cleveland Cavaliers",
       "venueId": "rocket-arena",

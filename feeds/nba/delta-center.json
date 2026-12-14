@@ -3,18 +3,6 @@
   "venueId": "delta-center",
   "events": [
     {
-      "id": "nba-401910096",
-      "name": "Denver Nuggets at Utah Jazz",
-      "venueId": "delta-center",
-      "kind": "basketball",
-      "start": "2026-12-12T19:30:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "utah-jazz",
-      "awayTeamId": "denver-nuggets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910113",
       "name": "Minnesota Timberwolves at Utah Jazz",
       "venueId": "delta-center",

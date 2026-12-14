@@ -3,18 +3,6 @@
   "venueId": "mortgage-matchup-center",
   "events": [
     {
-      "id": "nba-401910095",
-      "name": "Minnesota Timberwolves at Phoenix Suns",
-      "venueId": "mortgage-matchup-center",
-      "kind": "basketball",
-      "start": "2026-12-12T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "phoenix-suns",
-      "awayTeamId": "minnesota-timberwolves",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910112",
       "name": "Atlanta Hawks at Phoenix Suns",
       "venueId": "mortgage-matchup-center",

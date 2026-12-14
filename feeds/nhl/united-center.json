@@ -3,18 +3,6 @@
   "venueId": "united-center",
   "events": [
     {
-      "id": "nhl-2026020522",
-      "name": "Utah Mammoth at Chicago Blackhawks",
-      "venueId": "united-center",
-      "kind": "hockey",
-      "start": "2026-12-12T18:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "chicago-blackhawks",
-      "awayTeamId": "utah-mammoth",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020612",
       "name": "Philadelphia Flyers at Chicago Blackhawks",
       "venueId": "united-center",

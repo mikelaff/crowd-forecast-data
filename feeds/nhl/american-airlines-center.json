@@ -3,18 +3,6 @@
   "venueId": "american-airlines-center",
   "events": [
     {
-      "id": "nhl-2026020523",
-      "name": "St. Louis Blues at Dallas Stars",
-      "venueId": "american-airlines-center",
-      "kind": "hockey",
-      "start": "2026-12-12T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "dallas-stars",
-      "awayTeamId": "st-louis-blues",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020546",
       "name": "Washington Capitals at Dallas Stars",
       "venueId": "american-airlines-center",

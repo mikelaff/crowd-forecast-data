@@ -3,18 +3,6 @@
   "venueId": "bank-of-america-stadium",
   "events": [
     {
-      "id": "nfl-401873115",
-      "name": "New Orleans Saints at Carolina Panthers",
-      "venueId": "bank-of-america-stadium",
-      "kind": "football",
-      "start": "2026-12-13T13:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "carolina-panthers",
-      "awayTeamId": "new-orleans-saints",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873129",
       "name": "Cincinnati Bengals at Carolina Panthers",
       "venueId": "bank-of-america-stadium",

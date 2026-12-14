@@ -3,18 +3,6 @@
   "venueId": "united-center",
   "events": [
     {
-      "id": "nba-401910101",
-      "name": "Houston Rockets at Chicago Bulls",
-      "venueId": "united-center",
-      "kind": "basketball",
-      "start": "2026-12-13T17:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "chicago-bulls",
-      "awayTeamId": "houston-rockets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910108",
       "name": "Miami Heat at Chicago Bulls",
       "venueId": "united-center",

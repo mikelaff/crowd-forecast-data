@@ -3,18 +3,6 @@
   "venueId": "paycom-center",
   "events": [
     {
-      "id": "nba-401910099",
-      "name": "Toronto Raptors at Oklahoma City Thunder",
-      "venueId": "paycom-center",
-      "kind": "basketball",
-      "start": "2026-12-13T14:30:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "oklahoma-city-thunder",
-      "awayTeamId": "toronto-raptors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910127",
       "name": "Sacramento Kings at Oklahoma City Thunder",
       "venueId": "paycom-center",

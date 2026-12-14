@@ -3,18 +3,6 @@
   "venueId": "xfinity-mobile-arena",
   "events": [
     {
-      "id": "nba-401910092",
-      "name": "Orlando Magic at Philadelphia 76ers",
-      "venueId": "xfinity-mobile-arena",
-      "kind": "basketball",
-      "start": "2026-12-12T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "philadelphia-76ers",
-      "awayTeamId": "orlando-magic",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910131",
       "name": "Dallas Mavericks at Philadelphia 76ers",
       "venueId": "xfinity-mobile-arena",

@@ -3,18 +3,6 @@
   "venueId": "canadian-tire-centre",
   "events": [
     {
-      "id": "nhl-2026020520",
-      "name": "Edmonton Oilers at Ottawa Senators",
-      "venueId": "canadian-tire-centre",
-      "kind": "hockey",
-      "start": "2026-12-12T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "ottawa-senators",
-      "awayTeamId": "edmonton-oilers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020531",
       "name": "Buffalo Sabres at Ottawa Senators",
       "venueId": "canadian-tire-centre",

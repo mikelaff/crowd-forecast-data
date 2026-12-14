@@ -3,18 +3,6 @@
   "venueId": "capital-one-arena",
   "events": [
     {
-      "id": "nba-401910091",
-      "name": "Charlotte Hornets at Washington Wizards",
-      "venueId": "capital-one-arena",
-      "kind": "basketball",
-      "start": "2026-12-12T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "washington-wizards",
-      "awayTeamId": "charlotte-hornets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910135",
       "name": "New York Knicks at Washington Wizards",
       "venueId": "capital-one-arena",

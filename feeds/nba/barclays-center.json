@@ -3,18 +3,6 @@
   "venueId": "barclays-center",
   "events": [
     {
-      "id": "nba-401910098",
-      "name": "Boston Celtics at Brooklyn Nets",
-      "venueId": "barclays-center",
-      "kind": "basketball",
-      "start": "2026-12-13T15:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "brooklyn-nets",
-      "awayTeamId": "boston-celtics",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910122",
       "name": "Dallas Mavericks at Brooklyn Nets",
       "venueId": "barclays-center",
