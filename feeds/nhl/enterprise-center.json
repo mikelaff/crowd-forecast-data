@@ -3,18 +3,6 @@
   "venueId": "enterprise-center",
   "events": [
     {
-      "id": "nhl-2026020530",
-      "name": "Tampa Bay Lightning at St. Louis Blues",
-      "venueId": "enterprise-center",
-      "kind": "hockey",
-      "start": "2026-12-13T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "st-louis-blues",
-      "awayTeamId": "tampa-bay-lightning",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020542",
       "name": "Winnipeg Jets at St. Louis Blues",
       "venueId": "enterprise-center",

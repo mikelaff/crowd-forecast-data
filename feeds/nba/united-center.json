@@ -3,18 +3,6 @@
   "venueId": "united-center",
   "events": [
     {
-      "id": "nba-401910108",
-      "name": "Miami Heat at Chicago Bulls",
-      "venueId": "united-center",
-      "kind": "basketball",
-      "start": "2026-12-14T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "chicago-bulls",
-      "awayTeamId": "miami-heat",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910124",
       "name": "Utah Jazz at Chicago Bulls",
       "venueId": "united-center",

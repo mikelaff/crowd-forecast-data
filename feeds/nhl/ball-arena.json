@@ -3,18 +3,6 @@
   "venueId": "ball-arena",
   "events": [
     {
-      "id": "nhl-2026020534",
-      "name": "Utah Mammoth at Colorado Avalanche",
-      "venueId": "ball-arena",
-      "kind": "hockey",
-      "start": "2026-12-14T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "colorado-avalanche",
-      "awayTeamId": "utah-mammoth",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020548",
       "name": "New York Islanders at Colorado Avalanche",
       "venueId": "ball-arena",

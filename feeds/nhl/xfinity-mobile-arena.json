@@ -3,18 +3,6 @@
   "venueId": "xfinity-mobile-arena",
   "events": [
     {
-      "id": "nhl-2026020532",
-      "name": "Florida Panthers at Philadelphia Flyers",
-      "venueId": "xfinity-mobile-arena",
-      "kind": "hockey",
-      "start": "2026-12-14T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "philadelphia-flyers",
-      "awayTeamId": "florida-panthers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020547",
       "name": "New York Rangers at Philadelphia Flyers",
       "venueId": "xfinity-mobile-arena",

@@ -3,18 +3,6 @@
   "venueId": "canadian-tire-centre",
   "events": [
     {
-      "id": "nhl-2026020531",
-      "name": "Buffalo Sabres at Ottawa Senators",
-      "venueId": "canadian-tire-centre",
-      "kind": "hockey",
-      "start": "2026-12-14T14:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "ottawa-senators",
-      "awayTeamId": "buffalo-sabres",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020627",
       "name": "Dallas Stars at Ottawa Senators",
       "venueId": "canadian-tire-centre",

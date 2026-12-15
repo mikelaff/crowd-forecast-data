@@ -3,18 +3,6 @@
   "venueId": "toyota-center",
   "events": [
     {
-      "id": "nba-401910111",
-      "name": "New York Knicks at Houston Rockets",
-      "venueId": "toyota-center",
-      "kind": "basketball",
-      "start": "2026-12-14T19:30:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "houston-rockets",
-      "awayTeamId": "new-york-knicks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910128",
       "name": "Milwaukee Bucks at Houston Rockets",
       "venueId": "toyota-center",

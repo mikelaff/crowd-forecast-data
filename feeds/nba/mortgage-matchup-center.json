@@ -3,18 +3,6 @@
   "venueId": "mortgage-matchup-center",
   "events": [
     {
-      "id": "nba-401910112",
-      "name": "Atlanta Hawks at Phoenix Suns",
-      "venueId": "mortgage-matchup-center",
-      "kind": "basketball",
-      "start": "2026-12-14T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "phoenix-suns",
-      "awayTeamId": "atlanta-hawks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910183",
       "name": "Indiana Pacers at Phoenix Suns",
       "venueId": "mortgage-matchup-center",

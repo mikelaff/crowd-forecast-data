@@ -3,18 +3,6 @@
   "venueId": "frost-bank-center",
   "events": [
     {
-      "id": "nba-401910102",
-      "name": "LA Clippers at San Antonio Spurs",
-      "venueId": "frost-bank-center",
-      "kind": "basketball",
-      "start": "2026-12-13T18:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "san-antonio-spurs",
-      "awayTeamId": "la-clippers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910144",
       "name": "Chicago Bulls at San Antonio Spurs",
       "venueId": "frost-bank-center",

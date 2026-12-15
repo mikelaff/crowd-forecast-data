@@ -3,18 +3,6 @@
   "venueId": "golden-1-center",
   "events": [
     {
-      "id": "nba-401910103",
-      "name": "New Orleans Pelicans at Sacramento Kings",
-      "venueId": "golden-1-center",
-      "kind": "basketball",
-      "start": "2026-12-13T18:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "sacramento-kings",
-      "awayTeamId": "new-orleans-pelicans",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910185",
       "name": "Dallas Mavericks at Sacramento Kings",
       "venueId": "golden-1-center",
