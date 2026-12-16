@@ -3,18 +3,6 @@
   "venueId": "little-caesars-arena",
   "events": [
     {
-      "id": "nhl-2026020538",
-      "name": "Los Angeles Kings at Detroit Red Wings",
-      "venueId": "little-caesars-arena",
-      "kind": "hockey",
-      "start": "2026-12-15T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "detroit-red-wings",
-      "awayTeamId": "los-angeles-kings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020578",
       "name": "Tampa Bay Lightning at Detroit Red Wings",
       "venueId": "little-caesars-arena",

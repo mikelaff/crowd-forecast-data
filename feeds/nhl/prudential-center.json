@@ -3,18 +3,6 @@
   "venueId": "prudential-center",
   "events": [
     {
-      "id": "nhl-2026020539",
-      "name": "New York Rangers at New Jersey Devils",
-      "venueId": "prudential-center",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-jersey-devils",
-      "awayTeamId": "new-york-rangers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020553",
       "name": "Toronto Maple Leafs at New Jersey Devils",
       "venueId": "prudential-center",

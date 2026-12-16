@@ -3,18 +3,6 @@
   "venueId": "keybank-center",
   "events": [
     {
-      "id": "nhl-2026020537",
-      "name": "Calgary Flames at Buffalo Sabres",
-      "venueId": "keybank-center",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "buffalo-sabres",
-      "awayTeamId": "calgary-flames",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020559",
       "name": "Montréal Canadiens at Buffalo Sabres",
       "venueId": "keybank-center",

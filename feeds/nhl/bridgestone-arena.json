@@ -3,18 +3,6 @@
   "venueId": "bridgestone-arena",
   "events": [
     {
-      "id": "nhl-2026020543",
-      "name": "Seattle Kraken at Nashville Predators",
-      "venueId": "bridgestone-arena",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "nashville-predators",
-      "awayTeamId": "seattle-kraken",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020596",
       "name": "Winnipeg Jets at Nashville Predators",
       "venueId": "bridgestone-arena",

@@ -3,18 +3,6 @@
   "venueId": "nationwide-arena",
   "events": [
     {
-      "id": "nhl-2026020541",
-      "name": "Carolina Hurricanes at Columbus Blue Jackets",
-      "venueId": "nationwide-arena",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "columbus-blue-jackets",
-      "awayTeamId": "carolina-hurricanes",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020556",
       "name": "Seattle Kraken at Columbus Blue Jackets",
       "venueId": "nationwide-arena",

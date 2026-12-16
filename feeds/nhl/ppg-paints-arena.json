@@ -3,18 +3,6 @@
   "venueId": "ppg-paints-arena",
   "events": [
     {
-      "id": "nhl-2026020540",
-      "name": "Tampa Bay Lightning at Pittsburgh Penguins",
-      "venueId": "ppg-paints-arena",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "pittsburgh-penguins",
-      "awayTeamId": "tampa-bay-lightning",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020554",
       "name": "Los Angeles Kings at Pittsburgh Penguins",
       "venueId": "ppg-paints-arena",

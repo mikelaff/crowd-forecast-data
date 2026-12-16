@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nhl-2026020536",
-      "name": "Florida Panthers at Boston Bruins",
-      "venueId": "td-garden",
-      "kind": "hockey",
-      "start": "2026-12-15T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-bruins",
-      "awayTeamId": "florida-panthers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020551",
       "name": "St. Louis Blues at Boston Bruins",
       "venueId": "td-garden",
