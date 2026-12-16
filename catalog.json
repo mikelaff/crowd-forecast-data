@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T04:47:19+00:00",
+  "generatedAt": "2026-12-16T19:57:43+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5880,9 +5880,9 @@
         },
         "moda-center": {
           "path": "feeds/nba/moda-center.json",
-          "hash": "5562dcddf6bbb192",
-          "upcoming": 29,
-          "next": "2026-12-15T20:00:00-08:00"
+          "hash": "1ba61e94ecdffa8f",
+          "upcoming": 28,
+          "next": "2026-12-29T19:00:00-08:00"
         },
         "american-airlines-center": {
           "path": "feeds/nba/american-airlines-center.json",
@@ -6352,9 +6352,9 @@
         },
         "american-airlines-center": {
           "path": "feeds/nhl/american-airlines-center.json",
-          "hash": "55bb53d3d3784db1",
-          "upcoming": 23,
-          "next": "2026-12-15T20:30:00-06:00"
+          "hash": "31aa041e80602d9b",
+          "upcoming": 22,
+          "next": "2026-12-22T19:00:00-06:00"
         },
         "td-garden": {
           "path": "feeds/nhl/td-garden.json",
@@ -6406,9 +6406,9 @@
         },
         "delta-center": {
           "path": "feeds/nhl/delta-center.json",
-          "hash": "d3b3028cf3237652",
-          "upcoming": 27,
-          "next": "2026-12-15T19:00:00-07:00"
+          "hash": "19ba491b4eb4f06f",
+          "upcoming": 26,
+          "next": "2026-12-17T19:00:00-07:00"
         },
         "nationwide-arena": {
           "path": "feeds/nhl/nationwide-arena.json",
