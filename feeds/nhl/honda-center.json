@@ -3,18 +3,6 @@
   "venueId": "honda-center",
   "events": [
     {
-      "id": "nhl-2026020549",
-      "name": "Vancouver Canucks at Anaheim Ducks",
-      "venueId": "honda-center",
-      "kind": "hockey",
-      "start": "2026-12-16T18:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "anaheim-ducks",
-      "awayTeamId": "vancouver-canucks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020600",
       "name": "Vegas Golden Knights at Anaheim Ducks",
       "venueId": "honda-center",

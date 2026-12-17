@@ -3,18 +3,6 @@
   "venueId": "gainbridge-fieldhouse",
   "events": [
     {
-      "id": "nba-401910120",
-      "name": "Golden State Warriors at Indiana Pacers",
-      "venueId": "gainbridge-fieldhouse",
-      "kind": "basketball",
-      "start": "2026-12-16T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "indiana-pacers",
-      "awayTeamId": "golden-state-warriors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910130",
       "name": "Portland Trail Blazers at Indiana Pacers",
       "venueId": "gainbridge-fieldhouse",

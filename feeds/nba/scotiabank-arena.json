@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nba-401910123",
-      "name": "San Antonio Spurs at Toronto Raptors",
-      "venueId": "scotiabank-arena",
-      "kind": "basketball",
-      "start": "2026-12-16T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-raptors",
-      "awayTeamId": "san-antonio-spurs",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910139",
       "name": "Golden State Warriors at Toronto Raptors",
       "venueId": "scotiabank-arena",

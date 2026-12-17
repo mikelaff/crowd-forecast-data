@@ -3,18 +3,6 @@
   "venueId": "little-caesars-arena",
   "events": [
     {
-      "id": "nba-401910119",
-      "name": "Phoenix Suns at Detroit Pistons",
-      "venueId": "little-caesars-arena",
-      "kind": "basketball",
-      "start": "2026-12-16T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "detroit-pistons",
-      "awayTeamId": "phoenix-suns",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910138",
       "name": "Cleveland Cavaliers at Detroit Pistons",
       "venueId": "little-caesars-arena",

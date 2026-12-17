@@ -3,18 +3,6 @@
   "venueId": "kia-center",
   "events": [
     {
-      "id": "nba-401910121",
-      "name": "Cleveland Cavaliers at Orlando Magic",
-      "venueId": "kia-center",
-      "kind": "basketball",
-      "start": "2026-12-16T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "orlando-magic",
-      "awayTeamId": "cleveland-cavaliers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910161",
       "name": "Sacramento Kings at Orlando Magic",
       "venueId": "kia-center",

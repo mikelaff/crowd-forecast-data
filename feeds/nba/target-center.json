@@ -3,18 +3,6 @@
   "venueId": "target-center",
   "events": [
     {
-      "id": "nba-401910129",
-      "name": "Los Angeles Lakers at Minnesota Timberwolves",
-      "venueId": "target-center",
-      "kind": "basketball",
-      "start": "2026-12-16T20:30:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-timberwolves",
-      "awayTeamId": "los-angeles-lakers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910142",
       "name": "Los Angeles Lakers at Minnesota Timberwolves",
       "venueId": "target-center",

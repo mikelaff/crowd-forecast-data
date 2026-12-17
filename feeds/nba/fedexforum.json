@@ -3,18 +3,6 @@
   "venueId": "fedexforum",
   "events": [
     {
-      "id": "nba-401910125",
-      "name": "Miami Heat at Memphis Grizzlies",
-      "venueId": "fedexforum",
-      "kind": "basketball",
-      "start": "2026-12-16T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "memphis-grizzlies",
-      "awayTeamId": "miami-heat",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910140",
       "name": "Houston Rockets at Memphis Grizzlies",
       "venueId": "fedexforum",

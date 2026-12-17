@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nba-401910117",
-      "name": "Washington Wizards at Boston Celtics",
-      "venueId": "td-garden",
-      "kind": "basketball",
-      "start": "2026-12-16T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-celtics",
-      "awayTeamId": "washington-wizards",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910136",
       "name": "Utah Jazz at Boston Celtics",
       "venueId": "td-garden",
