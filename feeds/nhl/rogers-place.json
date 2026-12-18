@@ -3,18 +3,6 @@
   "venueId": "rogers-place",
   "events": [
     {
-      "id": "nhl-2026020557",
-      "name": "Dallas Stars at Edmonton Oilers",
-      "venueId": "rogers-place",
-      "kind": "hockey",
-      "start": "2026-12-17T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "edmonton-oilers",
-      "awayTeamId": "dallas-stars",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020569",
       "name": "Utah Mammoth at Edmonton Oilers",
       "venueId": "rogers-place",

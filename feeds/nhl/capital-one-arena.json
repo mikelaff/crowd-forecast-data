@@ -3,18 +3,6 @@
   "venueId": "capital-one-arena",
   "events": [
     {
-      "id": "nhl-2026020555",
-      "name": "Detroit Red Wings at Washington Capitals",
-      "venueId": "capital-one-arena",
-      "kind": "hockey",
-      "start": "2026-12-17T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "washington-capitals",
-      "awayTeamId": "detroit-red-wings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020571",
       "name": "St. Louis Blues at Washington Capitals",
       "venueId": "capital-one-arena",

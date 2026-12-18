@@ -3,18 +3,6 @@
   "venueId": "delta-center",
   "events": [
     {
-      "id": "nhl-2026020558",
-      "name": "Carolina Hurricanes at Utah Mammoth",
-      "venueId": "delta-center",
-      "kind": "hockey",
-      "start": "2026-12-17T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "utah-mammoth",
-      "awayTeamId": "carolina-hurricanes",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020634",
       "name": "New Jersey Devils at Utah Mammoth",
       "venueId": "delta-center",
