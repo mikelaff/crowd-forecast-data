@@ -3,18 +3,6 @@
   "venueId": "smoothie-king-center",
   "events": [
     {
-      "id": "nba-401910143",
-      "name": "Sacramento Kings at New Orleans Pelicans",
-      "venueId": "smoothie-king-center",
-      "kind": "basketball",
-      "start": "2026-12-18T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "new-orleans-pelicans",
-      "awayTeamId": "sacramento-kings",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910155",
       "name": "San Antonio Spurs at New Orleans Pelicans",
       "venueId": "smoothie-king-center",

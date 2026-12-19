@@ -3,18 +3,6 @@
   "venueId": "grand-casino-arena",
   "events": [
     {
-      "id": "nhl-2026020564",
-      "name": "Anaheim Ducks at Minnesota Wild",
-      "venueId": "grand-casino-arena",
-      "kind": "hockey",
-      "start": "2026-12-18T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-wild",
-      "awayTeamId": "anaheim-ducks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020573",
       "name": "Montréal Canadiens at Minnesota Wild",
       "venueId": "grand-casino-arena",

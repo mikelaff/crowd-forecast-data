@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nba-401910139",
-      "name": "Golden State Warriors at Toronto Raptors",
-      "venueId": "scotiabank-arena",
-      "kind": "basketball",
-      "start": "2026-12-18T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-raptors",
-      "awayTeamId": "golden-state-warriors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910150",
       "name": "Houston Rockets at Toronto Raptors",
       "venueId": "scotiabank-arena",

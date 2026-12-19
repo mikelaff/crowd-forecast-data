@@ -3,18 +3,6 @@
   "venueId": "fiserv-forum",
   "events": [
     {
-      "id": "nba-401910141",
-      "name": "Phoenix Suns at Milwaukee Bucks",
-      "venueId": "fiserv-forum",
-      "kind": "basketball",
-      "start": "2026-12-18T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "milwaukee-bucks",
-      "awayTeamId": "phoenix-suns",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910157",
       "name": "Golden State Warriors at Milwaukee Bucks",
       "venueId": "fiserv-forum",

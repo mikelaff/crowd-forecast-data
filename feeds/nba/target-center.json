@@ -3,18 +3,6 @@
   "venueId": "target-center",
   "events": [
     {
-      "id": "nba-401910142",
-      "name": "Los Angeles Lakers at Minnesota Timberwolves",
-      "venueId": "target-center",
-      "kind": "basketball",
-      "start": "2026-12-18T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-timberwolves",
-      "awayTeamId": "los-angeles-lakers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910164",
       "name": "Phoenix Suns at Minnesota Timberwolves",
       "venueId": "target-center",
@@ -67,7 +55,7 @@
       "name": "Cleveland Cavaliers at Minnesota Timberwolves",
       "venueId": "target-center",
       "kind": "basketball",
-      "start": "2027-01-11T19:00:00-06:00",
+      "start": "2027-01-11T20:30:00-06:00",
       "isMajor": false,
       "homeTeamId": "minnesota-timberwolves",
       "awayTeamId": "cleveland-cavaliers",

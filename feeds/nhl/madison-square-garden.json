@@ -3,18 +3,6 @@
   "venueId": "madison-square-garden",
   "events": [
     {
-      "id": "nhl-2026020561",
-      "name": "Nashville Predators at New York Rangers",
-      "venueId": "madison-square-garden",
-      "kind": "hockey",
-      "start": "2026-12-18T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-rangers",
-      "awayTeamId": "nashville-predators",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020592",
       "name": "New Jersey Devils at New York Rangers",
       "venueId": "madison-square-garden",

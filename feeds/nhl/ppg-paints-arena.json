@@ -3,18 +3,6 @@
   "venueId": "ppg-paints-arena",
   "events": [
     {
-      "id": "nhl-2026020563",
-      "name": "Seattle Kraken at Pittsburgh Penguins",
-      "venueId": "ppg-paints-arena",
-      "kind": "hockey",
-      "start": "2026-12-18T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "pittsburgh-penguins",
-      "awayTeamId": "seattle-kraken",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020593",
       "name": "Buffalo Sabres at Pittsburgh Penguins",
       "venueId": "ppg-paints-arena",
