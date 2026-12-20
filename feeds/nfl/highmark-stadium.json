@@ -3,18 +3,6 @@
   "venueId": "highmark-stadium",
   "events": [
     {
-      "id": "nfl-401873126",
-      "name": "Chicago Bears at Buffalo Bills",
-      "venueId": "highmark-stadium",
-      "kind": "football",
-      "start": "2026-12-19T20:20:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "buffalo-bills",
-      "awayTeamId": "chicago-bears",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873181",
       "name": "New York Jets at Buffalo Bills",
       "venueId": "highmark-stadium",

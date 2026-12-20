@@ -3,36 +3,6 @@
   "venueId": "lenovo-center",
   "events": [
     {
-      "id": "manual-2026-12-19-1030-disney-on-ice-presents-spotlight-magic",
-      "name": "Disney On Ice presents Spotlight Magic!",
-      "venueId": "lenovo-center",
-      "kind": "ice-show",
-      "start": "2026-12-19T10:30:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
-      "id": "manual-2026-12-19-1430-disney-on-ice-presents-spotlight-magic",
-      "name": "Disney On Ice presents Spotlight Magic!",
-      "venueId": "lenovo-center",
-      "kind": "ice-show",
-      "start": "2026-12-19T14:30:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
-      "id": "manual-2026-12-19-1830-disney-on-ice-presents-spotlight-magic",
-      "name": "Disney On Ice presents Spotlight Magic!",
-      "venueId": "lenovo-center",
-      "kind": "ice-show",
-      "start": "2026-12-19T18:30:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "manual-2026-12-20-1030-disney-on-ice-presents-spotlight-magic",
       "name": "Disney On Ice presents Spotlight Magic!",
       "venueId": "lenovo-center",

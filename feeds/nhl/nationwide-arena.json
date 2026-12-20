@@ -3,18 +3,6 @@
   "venueId": "nationwide-arena",
   "events": [
     {
-      "id": "nhl-2026020572",
-      "name": "Los Angeles Kings at Columbus Blue Jackets",
-      "venueId": "nationwide-arena",
-      "kind": "hockey",
-      "start": "2026-12-19T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "columbus-blue-jackets",
-      "awayTeamId": "los-angeles-kings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020594",
       "name": "Montréal Canadiens at Columbus Blue Jackets",
       "venueId": "nationwide-arena",

@@ -3,18 +3,6 @@
   "venueId": "ball-arena",
   "events": [
     {
-      "id": "nba-401910148",
-      "name": "Los Angeles Lakers at Denver Nuggets",
-      "venueId": "ball-arena",
-      "kind": "basketball",
-      "start": "2026-12-19T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "denver-nuggets",
-      "awayTeamId": "los-angeles-lakers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910203",
       "name": "Indiana Pacers at Denver Nuggets",
       "venueId": "ball-arena",

@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nhl-2026020570",
-      "name": "Tampa Bay Lightning at Toronto Maple Leafs",
-      "venueId": "scotiabank-arena",
-      "kind": "hockey",
-      "start": "2026-12-19T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-maple-leafs",
-      "awayTeamId": "tampa-bay-lightning",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020585",
       "name": "Washington Capitals at Toronto Maple Leafs",
       "venueId": "scotiabank-arena",
