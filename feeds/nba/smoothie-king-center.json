@@ -3,18 +3,6 @@
   "venueId": "smoothie-king-center",
   "events": [
     {
-      "id": "nba-401910155",
-      "name": "San Antonio Spurs at New Orleans Pelicans",
-      "venueId": "smoothie-king-center",
-      "kind": "basketball",
-      "start": "2026-12-20T18:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "new-orleans-pelicans",
-      "awayTeamId": "san-antonio-spurs",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910165",
       "name": "Memphis Grizzlies at New Orleans Pelicans",
       "venueId": "smoothie-king-center",

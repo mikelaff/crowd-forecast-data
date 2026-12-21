@@ -3,18 +3,6 @@
   "venueId": "barclays-center",
   "events": [
     {
-      "id": "nba-401910149",
-      "name": "Washington Wizards at Brooklyn Nets",
-      "venueId": "barclays-center",
-      "kind": "basketball",
-      "start": "2026-12-20T15:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "brooklyn-nets",
-      "awayTeamId": "washington-wizards",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910162",
       "name": "Portland Trail Blazers at Brooklyn Nets",
       "venueId": "barclays-center",

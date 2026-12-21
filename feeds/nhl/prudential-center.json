@@ -3,18 +3,6 @@
   "venueId": "prudential-center",
   "events": [
     {
-      "id": "nhl-2026020581",
-      "name": "Nashville Predators at New Jersey Devils",
-      "venueId": "prudential-center",
-      "kind": "hockey",
-      "start": "2026-12-20T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-jersey-devils",
-      "awayTeamId": "nashville-predators",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020616",
       "name": "Boston Bruins at New Jersey Devils",
       "venueId": "prudential-center",

@@ -3,18 +3,6 @@
   "venueId": "little-caesars-arena",
   "events": [
     {
-      "id": "nhl-2026020578",
-      "name": "Tampa Bay Lightning at Detroit Red Wings",
-      "venueId": "little-caesars-arena",
-      "kind": "hockey",
-      "start": "2026-12-20T17:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "detroit-red-wings",
-      "awayTeamId": "tampa-bay-lightning",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020595",
       "name": "Toronto Maple Leafs at Detroit Red Wings",
       "venueId": "little-caesars-arena",

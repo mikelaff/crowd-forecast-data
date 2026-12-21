@@ -3,18 +3,6 @@
   "venueId": "canada-life-centre",
   "events": [
     {
-      "id": "nhl-2026020580",
-      "name": "Dallas Stars at Winnipeg Jets",
-      "venueId": "canada-life-centre",
-      "kind": "hockey",
-      "start": "2026-12-20T17:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "winnipeg-jets",
-      "awayTeamId": "dallas-stars",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020624",
       "name": "San Jose Sharks at Winnipeg Jets",
       "venueId": "canada-life-centre",

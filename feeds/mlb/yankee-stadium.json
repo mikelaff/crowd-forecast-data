@@ -476,7 +476,7 @@
       "name": "Boston Red Sox at New York Yankees",
       "venueId": "yankee-stadium",
       "kind": "baseball",
-      "start": "2027-06-13T13:35:00-04:00",
+      "start": "2027-06-13T19:20:00-04:00",
       "isMajor": false,
       "homeTeamId": "new-york-yankees",
       "awayTeamId": "boston-red-sox",

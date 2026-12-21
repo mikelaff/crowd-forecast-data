@@ -3,18 +3,6 @@
   "venueId": "allegiant-stadium",
   "events": [
     {
-      "id": "nfl-401873137",
-      "name": "Denver Broncos at Las Vegas Raiders",
-      "venueId": "allegiant-stadium",
-      "kind": "football",
-      "start": "2026-12-20T13:25:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "las-vegas-raiders",
-      "awayTeamId": "denver-broncos",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873152",
       "name": "Tennessee Titans at Las Vegas Raiders",
       "venueId": "allegiant-stadium",

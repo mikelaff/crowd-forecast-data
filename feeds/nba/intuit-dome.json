@@ -3,18 +3,6 @@
   "venueId": "intuit-dome",
   "events": [
     {
-      "id": "nba-401910158",
-      "name": "Indiana Pacers at LA Clippers",
-      "venueId": "intuit-dome",
-      "kind": "basketball",
-      "start": "2026-12-20T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "la-clippers",
-      "awayTeamId": "indiana-pacers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910168",
       "name": "Denver Nuggets at LA Clippers",
       "venueId": "intuit-dome",

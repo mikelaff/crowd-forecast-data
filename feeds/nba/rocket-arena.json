@@ -3,18 +3,6 @@
   "venueId": "rocket-arena",
   "events": [
     {
-      "id": "nba-401910152",
-      "name": "Utah Jazz at Cleveland Cavaliers",
-      "venueId": "rocket-arena",
-      "kind": "basketball",
-      "start": "2026-12-20T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "cleveland-cavaliers",
-      "awayTeamId": "utah-jazz",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910160",
       "name": "New York Knicks at Cleveland Cavaliers",
       "venueId": "rocket-arena",

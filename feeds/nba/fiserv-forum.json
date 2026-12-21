@@ -3,18 +3,6 @@
   "venueId": "fiserv-forum",
   "events": [
     {
-      "id": "nba-401910157",
-      "name": "Golden State Warriors at Milwaukee Bucks",
-      "venueId": "fiserv-forum",
-      "kind": "basketball",
-      "start": "2026-12-20T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "milwaukee-bucks",
-      "awayTeamId": "golden-state-warriors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910181",
       "name": "Minnesota Timberwolves at Milwaukee Bucks",
       "venueId": "fiserv-forum",

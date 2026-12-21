@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nba-401910150",
-      "name": "Houston Rockets at Toronto Raptors",
-      "venueId": "scotiabank-arena",
-      "kind": "basketball",
-      "start": "2026-12-20T15:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-raptors",
-      "awayTeamId": "houston-rockets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910207",
       "name": "New Orleans Pelicans at Toronto Raptors",
       "venueId": "scotiabank-arena",

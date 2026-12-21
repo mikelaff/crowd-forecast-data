@@ -3,18 +3,6 @@
   "venueId": "raymond-james-stadium",
   "events": [
     {
-      "id": "nfl-401873134",
-      "name": "New Orleans Saints at Tampa Bay Buccaneers",
-      "venueId": "raymond-james-stadium",
-      "kind": "football",
-      "start": "2026-12-20T13:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "tampa-bay-buccaneers",
-      "awayTeamId": "new-orleans-saints",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873159",
       "name": "Los Angeles Rams at Tampa Bay Buccaneers",
       "venueId": "raymond-james-stadium",

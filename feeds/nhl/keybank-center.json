@@ -3,18 +3,6 @@
   "venueId": "keybank-center",
   "events": [
     {
-      "id": "nhl-2026020579",
-      "name": "Los Angeles Kings at Buffalo Sabres",
-      "venueId": "keybank-center",
-      "kind": "hockey",
-      "start": "2026-12-20T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "buffalo-sabres",
-      "awayTeamId": "los-angeles-kings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020603",
       "name": "New Jersey Devils at Buffalo Sabres",
       "venueId": "keybank-center",

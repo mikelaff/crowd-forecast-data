@@ -3,18 +3,6 @@
   "venueId": "rogers-place",
   "events": [
     {
-      "id": "nhl-2026020583",
-      "name": "Anaheim Ducks at Edmonton Oilers",
-      "venueId": "rogers-place",
-      "kind": "hockey",
-      "start": "2026-12-20T18:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "edmonton-oilers",
-      "awayTeamId": "anaheim-ducks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020701",
       "name": "Florida Panthers at Edmonton Oilers",
       "venueId": "rogers-place",

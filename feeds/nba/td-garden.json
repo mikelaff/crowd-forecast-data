@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nba-401910156",
-      "name": "Detroit Pistons at Boston Celtics",
-      "venueId": "td-garden",
-      "kind": "basketball",
-      "start": "2026-12-20T20:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-celtics",
-      "awayTeamId": "detroit-pistons",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910175",
       "name": "Portland Trail Blazers at Boston Celtics",
       "venueId": "td-garden",

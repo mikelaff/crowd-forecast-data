@@ -3,18 +3,6 @@
   "venueId": "kaseya-center",
   "events": [
     {
-      "id": "nba-401910153",
-      "name": "Sacramento Kings at Miami Heat",
-      "venueId": "kaseya-center",
-      "kind": "basketball",
-      "start": "2026-12-20T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "miami-heat",
-      "awayTeamId": "sacramento-kings",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910163",
       "name": "Chicago Bulls at Miami Heat",
       "venueId": "kaseya-center",
