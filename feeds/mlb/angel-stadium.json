@@ -667,7 +667,7 @@
       "name": "Athletics at Los Angeles Angels",
       "venueId": "angel-stadium",
       "kind": "baseball",
-      "start": "2027-07-25T19:07:00-07:00",
+      "start": "2027-07-25T13:07:00-07:00",
       "isMajor": false,
       "homeTeamId": "los-angeles-angels",
       "awayTeamId": "athletics",

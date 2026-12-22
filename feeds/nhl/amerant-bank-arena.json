@@ -3,18 +3,6 @@
   "venueId": "amerant-bank-arena",
   "events": [
     {
-      "id": "nhl-2026020586",
-      "name": "St. Louis Blues at Florida Panthers",
-      "venueId": "amerant-bank-arena",
-      "kind": "hockey",
-      "start": "2026-12-21T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "florida-panthers",
-      "awayTeamId": "st-louis-blues",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020601",
       "name": "Tampa Bay Lightning at Florida Panthers",
       "venueId": "amerant-bank-arena",

@@ -3,18 +3,6 @@
   "venueId": "target-center",
   "events": [
     {
-      "id": "nba-401910164",
-      "name": "Phoenix Suns at Minnesota Timberwolves",
-      "venueId": "target-center",
-      "kind": "basketball",
-      "start": "2026-12-21T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-timberwolves",
-      "awayTeamId": "phoenix-suns",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401909100",
       "name": "Oklahoma City Thunder at Minnesota Timberwolves",
       "venueId": "target-center",
