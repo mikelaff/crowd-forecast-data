@@ -3,16 +3,6 @@
   "venueId": "lenovo-center",
   "events": [
     {
-      "id": "manual-2026-12-22-1300-nc-state-wolfpack-vs-alabama-a-m-bulldog",
-      "name": "NC State Wolfpack vs Alabama A&M Bulldogs",
-      "venueId": "lenovo-center",
-      "kind": "basketball",
-      "start": "2026-12-22T13:00:00-05:00",
-      "isMajor": false,
-      "durationHours": 2.0,
-      "feedId": "venue-lenovo-center"
-    },
-    {
       "id": "manual-2027-01-02-1300-nc-state-wolfpack-vs-clemson-tigers",
       "name": "NC State Wolfpack vs Clemson Tigers",
       "venueId": "lenovo-center",
