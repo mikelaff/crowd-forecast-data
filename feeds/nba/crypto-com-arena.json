@@ -3,18 +3,6 @@
   "venueId": "crypto-com-arena",
   "events": [
     {
-      "id": "nba-401910184",
-      "name": "Denver Nuggets at Los Angeles Lakers",
-      "venueId": "crypto-com-arena",
-      "kind": "basketball",
-      "start": "2026-12-23T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "los-angeles-lakers",
-      "awayTeamId": "denver-nuggets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401909099",
       "name": "Philadelphia 76ers at Los Angeles Lakers",
       "venueId": "crypto-com-arena",

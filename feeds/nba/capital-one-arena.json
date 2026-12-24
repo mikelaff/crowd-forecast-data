@@ -3,18 +3,6 @@
   "venueId": "capital-one-arena",
   "events": [
     {
-      "id": "nba-401910174",
-      "name": "Cleveland Cavaliers at Washington Wizards",
-      "venueId": "capital-one-arena",
-      "kind": "basketball",
-      "start": "2026-12-23T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "washington-wizards",
-      "awayTeamId": "cleveland-cavaliers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910187",
       "name": "Portland Trail Blazers at Washington Wizards",
       "venueId": "capital-one-arena",

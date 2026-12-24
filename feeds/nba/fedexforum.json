@@ -3,18 +3,6 @@
   "venueId": "fedexforum",
   "events": [
     {
-      "id": "nba-401910180",
-      "name": "Toronto Raptors at Memphis Grizzlies",
-      "venueId": "fedexforum",
-      "kind": "basketball",
-      "start": "2026-12-23T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "memphis-grizzlies",
-      "awayTeamId": "toronto-raptors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910215",
       "name": "San Antonio Spurs at Memphis Grizzlies",
       "venueId": "fedexforum",

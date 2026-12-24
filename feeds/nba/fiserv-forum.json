@@ -3,18 +3,6 @@
   "venueId": "fiserv-forum",
   "events": [
     {
-      "id": "nba-401910181",
-      "name": "Minnesota Timberwolves at Milwaukee Bucks",
-      "venueId": "fiserv-forum",
-      "kind": "basketball",
-      "start": "2026-12-23T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "milwaukee-bucks",
-      "awayTeamId": "minnesota-timberwolves",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910238",
       "name": "Philadelphia 76ers at Milwaukee Bucks",
       "venueId": "fiserv-forum",

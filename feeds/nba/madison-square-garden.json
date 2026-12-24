@@ -3,18 +3,6 @@
   "venueId": "madison-square-garden",
   "events": [
     {
-      "id": "nba-401910178",
-      "name": "Utah Jazz at New York Knicks",
-      "venueId": "madison-square-garden",
-      "kind": "basketball",
-      "start": "2026-12-23T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-knicks",
-      "awayTeamId": "utah-jazz",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401909097",
       "name": "San Antonio Spurs at New York Knicks",
       "venueId": "madison-square-garden",

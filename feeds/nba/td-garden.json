@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nba-401910175",
-      "name": "Portland Trail Blazers at Boston Celtics",
-      "venueId": "td-garden",
-      "kind": "basketball",
-      "start": "2026-12-23T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-celtics",
-      "awayTeamId": "portland-trail-blazers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401909098",
       "name": "Miami Heat at Boston Celtics",
       "venueId": "td-garden",
