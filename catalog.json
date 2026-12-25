@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T17:20:31+00:00",
+  "generatedAt": "2026-12-25T17:16:13+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -6028,7 +6028,6 @@
         "mercedes-benz-stadium",
         "mt-bank-stadium",
         "sofi-stadium",
-        "lincoln-financial-field",
         "raymond-james-stadium",
         "nissan-stadium",
         "lumen-field",
@@ -6114,12 +6113,6 @@
           "hash": "0471c71451d14f2c",
           "upcoming": 3,
           "next": "2027-01-02T17:00:00-08:00"
-        },
-        "lincoln-financial-field": {
-          "path": "feeds/nfl/lincoln-financial-field.json",
-          "hash": "e4bd811770d9907f",
-          "upcoming": 1,
-          "next": "2026-12-24T20:15:00-05:00"
         },
         "raymond-james-stadium": {
           "path": "feeds/nfl/raymond-james-stadium.json",
