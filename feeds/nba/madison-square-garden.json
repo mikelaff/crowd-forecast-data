@@ -3,18 +3,6 @@
   "venueId": "madison-square-garden",
   "events": [
     {
-      "id": "nba-401909097",
-      "name": "San Antonio Spurs at New York Knicks",
-      "venueId": "madison-square-garden",
-      "kind": "basketball",
-      "start": "2026-12-25T12:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-knicks",
-      "awayTeamId": "san-antonio-spurs",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910198",
       "name": "Brooklyn Nets at New York Knicks",
       "venueId": "madison-square-garden",
