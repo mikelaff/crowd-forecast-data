@@ -3,18 +3,6 @@
   "venueId": "american-airlines-center",
   "events": [
     {
-      "id": "nba-401910193",
-      "name": "Phoenix Suns at Dallas Mavericks",
-      "venueId": "american-airlines-center",
-      "kind": "basketball",
-      "start": "2026-12-26T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "dallas-mavericks",
-      "awayTeamId": "phoenix-suns",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910214",
       "name": "Miami Heat at Dallas Mavericks",
       "venueId": "american-airlines-center",

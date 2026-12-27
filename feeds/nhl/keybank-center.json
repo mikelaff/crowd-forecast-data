@@ -3,18 +3,6 @@
   "venueId": "keybank-center",
   "events": [
     {
-      "id": "nhl-2026020603",
-      "name": "New Jersey Devils at Buffalo Sabres",
-      "venueId": "keybank-center",
-      "kind": "hockey",
-      "start": "2026-12-26T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "buffalo-sabres",
-      "awayTeamId": "new-jersey-devils",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020620",
       "name": "Detroit Red Wings at Buffalo Sabres",
       "venueId": "keybank-center",

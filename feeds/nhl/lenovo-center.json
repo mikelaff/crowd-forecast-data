@@ -3,18 +3,6 @@
   "venueId": "lenovo-center",
   "events": [
     {
-      "id": "nhl-2026020606",
-      "name": "Pittsburgh Penguins at Carolina Hurricanes",
-      "venueId": "lenovo-center",
-      "kind": "hockey",
-      "start": "2026-12-26T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "carolina-hurricanes",
-      "awayTeamId": "pittsburgh-penguins",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020623",
       "name": "Tampa Bay Lightning at Carolina Hurricanes",
       "venueId": "lenovo-center",

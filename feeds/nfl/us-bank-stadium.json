@@ -3,18 +3,6 @@
   "venueId": "us-bank-stadium",
   "events": [
     {
-      "id": "nfl-401873147",
-      "name": "Washington Commanders at Minnesota Vikings",
-      "venueId": "us-bank-stadium",
-      "kind": "football",
-      "start": "2026-12-26T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-vikings",
-      "awayTeamId": "washington-commanders",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873173",
       "name": "Chicago Bears at Minnesota Vikings",
       "venueId": "us-bank-stadium",

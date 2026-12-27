@@ -3,18 +3,6 @@
   "venueId": "bridgestone-arena",
   "events": [
     {
-      "id": "nhl-2026020607",
-      "name": "Detroit Red Wings at Nashville Predators",
-      "venueId": "bridgestone-arena",
-      "kind": "hockey",
-      "start": "2026-12-26T18:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "nashville-predators",
-      "awayTeamId": "detroit-red-wings",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020650",
       "name": "Florida Panthers at Nashville Predators",
       "venueId": "bridgestone-arena",

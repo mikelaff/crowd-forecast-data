@@ -3,18 +3,6 @@
   "venueId": "intuit-dome",
   "events": [
     {
-      "id": "nba-401910194",
-      "name": "Memphis Grizzlies at LA Clippers",
-      "venueId": "intuit-dome",
-      "kind": "basketball",
-      "start": "2026-12-26T19:30:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "la-clippers",
-      "awayTeamId": "memphis-grizzlies",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910205",
       "name": "Philadelphia 76ers at LA Clippers",
       "venueId": "intuit-dome",

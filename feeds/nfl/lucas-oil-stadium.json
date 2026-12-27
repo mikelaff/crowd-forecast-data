@@ -3,18 +3,6 @@
   "venueId": "lucas-oil-stadium",
   "events": [
     {
-      "id": "nfl-401873145",
-      "name": "Cincinnati Bengals at Indianapolis Colts",
-      "venueId": "lucas-oil-stadium",
-      "kind": "football",
-      "start": "2026-12-26T16:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "indianapolis-colts",
-      "awayTeamId": "cincinnati-bengals",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873177",
       "name": "Jacksonville Jaguars at Indianapolis Colts",
       "venueId": "lucas-oil-stadium",

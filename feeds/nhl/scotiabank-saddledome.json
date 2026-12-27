@@ -3,18 +3,6 @@
   "venueId": "scotiabank-saddledome",
   "events": [
     {
-      "id": "nhl-2026020609",
-      "name": "Vancouver Canucks at Calgary Flames",
-      "venueId": "scotiabank-saddledome",
-      "kind": "hockey",
-      "start": "2026-12-26T21:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "calgary-flames",
-      "awayTeamId": "vancouver-canucks",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020632",
       "name": "San Jose Sharks at Calgary Flames",
       "venueId": "scotiabank-saddledome",

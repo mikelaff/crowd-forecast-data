@@ -3,18 +3,6 @@
   "venueId": "amerant-bank-arena",
   "events": [
     {
-      "id": "nhl-2026020601",
-      "name": "Tampa Bay Lightning at Florida Panthers",
-      "venueId": "amerant-bank-arena",
-      "kind": "hockey",
-      "start": "2026-12-26T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "florida-panthers",
-      "awayTeamId": "tampa-bay-lightning",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020621",
       "name": "Nashville Predators at Florida Panthers",
       "venueId": "amerant-bank-arena",
