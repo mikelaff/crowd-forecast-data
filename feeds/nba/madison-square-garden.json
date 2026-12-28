@@ -3,18 +3,6 @@
   "venueId": "madison-square-garden",
   "events": [
     {
-      "id": "nba-401910198",
-      "name": "Brooklyn Nets at New York Knicks",
-      "venueId": "madison-square-garden",
-      "kind": "basketball",
-      "start": "2026-12-27T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-knicks",
-      "awayTeamId": "brooklyn-nets",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910316",
       "name": "Denver Nuggets at New York Knicks",
       "venueId": "madison-square-garden",

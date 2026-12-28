@@ -3,18 +3,6 @@
   "venueId": "nationwide-arena",
   "events": [
     {
-      "id": "nhl-2026020613",
-      "name": "Edmonton Oilers at Columbus Blue Jackets",
-      "venueId": "nationwide-arena",
-      "kind": "hockey",
-      "start": "2026-12-27T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "columbus-blue-jackets",
-      "awayTeamId": "edmonton-oilers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020645",
       "name": "Washington Capitals at Columbus Blue Jackets",
       "venueId": "nationwide-arena",

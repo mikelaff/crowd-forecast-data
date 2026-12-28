@@ -3,18 +3,6 @@
   "venueId": "rocket-arena",
   "events": [
     {
-      "id": "nba-401910196",
-      "name": "Washington Wizards at Cleveland Cavaliers",
-      "venueId": "rocket-arena",
-      "kind": "basketball",
-      "start": "2026-12-27T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "cleveland-cavaliers",
-      "awayTeamId": "washington-wizards",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910228",
       "name": "LA Clippers at Cleveland Cavaliers",
       "venueId": "rocket-arena",

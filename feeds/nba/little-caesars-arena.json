@@ -3,18 +3,6 @@
   "venueId": "little-caesars-arena",
   "events": [
     {
-      "id": "nba-401910201",
-      "name": "Portland Trail Blazers at Detroit Pistons",
-      "venueId": "little-caesars-arena",
-      "kind": "basketball",
-      "start": "2026-12-27T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "detroit-pistons",
-      "awayTeamId": "portland-trail-blazers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910220",
       "name": "New Orleans Pelicans at Detroit Pistons",
       "venueId": "little-caesars-arena",

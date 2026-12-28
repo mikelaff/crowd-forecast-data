@@ -3,18 +3,6 @@
   "venueId": "crypto-com-arena",
   "events": [
     {
-      "id": "nba-401910206",
-      "name": "Memphis Grizzlies at Los Angeles Lakers",
-      "venueId": "crypto-com-arena",
-      "kind": "basketball",
-      "start": "2026-12-27T18:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "los-angeles-lakers",
-      "awayTeamId": "memphis-grizzlies",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910219",
       "name": "Houston Rockets at Los Angeles Lakers",
       "venueId": "crypto-com-arena",

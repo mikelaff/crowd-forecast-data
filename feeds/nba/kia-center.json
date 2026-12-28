@@ -3,18 +3,6 @@
   "venueId": "kia-center",
   "events": [
     {
-      "id": "nba-401910199",
-      "name": "Milwaukee Bucks at Orlando Magic",
-      "venueId": "kia-center",
-      "kind": "basketball",
-      "start": "2026-12-27T18:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "orlando-magic",
-      "awayTeamId": "milwaukee-bucks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910253",
       "name": "Memphis Grizzlies at Orlando Magic",
       "venueId": "kia-center",
