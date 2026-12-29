@@ -3,18 +3,6 @@
   "venueId": "grand-casino-arena",
   "events": [
     {
-      "id": "nhl-2026020619",
-      "name": "Vegas Golden Knights at Minnesota Wild",
-      "venueId": "grand-casino-arena",
-      "kind": "hockey",
-      "start": "2026-12-28T13:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "minnesota-wild",
-      "awayTeamId": "vegas-golden-knights",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020661",
       "name": "St. Louis Blues at Minnesota Wild",
       "venueId": "grand-casino-arena",

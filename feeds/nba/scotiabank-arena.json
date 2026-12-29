@@ -3,18 +3,6 @@
   "venueId": "scotiabank-arena",
   "events": [
     {
-      "id": "nba-401910207",
-      "name": "New Orleans Pelicans at Toronto Raptors",
-      "venueId": "scotiabank-arena",
-      "kind": "basketball",
-      "start": "2026-12-28T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "toronto-raptors",
-      "awayTeamId": "new-orleans-pelicans",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910221",
       "name": "Washington Wizards at Toronto Raptors",
       "venueId": "scotiabank-arena",

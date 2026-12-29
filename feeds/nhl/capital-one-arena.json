@@ -3,18 +3,6 @@
   "venueId": "capital-one-arena",
   "events": [
     {
-      "id": "nhl-2026020622",
-      "name": "Edmonton Oilers at Washington Capitals",
-      "venueId": "capital-one-arena",
-      "kind": "hockey",
-      "start": "2026-12-28T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "washington-capitals",
-      "awayTeamId": "edmonton-oilers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020658",
       "name": "Ottawa Senators at Washington Capitals",
       "venueId": "capital-one-arena",

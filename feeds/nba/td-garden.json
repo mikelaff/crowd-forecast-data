@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nba-401910208",
-      "name": "Cleveland Cavaliers at Boston Celtics",
-      "venueId": "td-garden",
-      "kind": "basketball",
-      "start": "2026-12-28T20:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-celtics",
-      "awayTeamId": "cleveland-cavaliers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910315",
       "name": "Houston Rockets at Boston Celtics",
       "venueId": "td-garden",

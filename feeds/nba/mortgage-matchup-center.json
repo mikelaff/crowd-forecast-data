@@ -3,18 +3,6 @@
   "venueId": "mortgage-matchup-center",
   "events": [
     {
-      "id": "nba-401910209",
-      "name": "Golden State Warriors at Phoenix Suns",
-      "venueId": "mortgage-matchup-center",
-      "kind": "basketball",
-      "start": "2026-12-28T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "phoenix-suns",
-      "awayTeamId": "golden-state-warriors",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910223",
       "name": "Philadelphia 76ers at Phoenix Suns",
       "venueId": "mortgage-matchup-center",
