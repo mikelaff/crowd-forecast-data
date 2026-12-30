@@ -3,18 +3,6 @@
   "venueId": "golden-1-center",
   "events": [
     {
-      "id": "nba-401910218",
-      "name": "Philadelphia 76ers at Sacramento Kings",
-      "venueId": "golden-1-center",
-      "kind": "basketball",
-      "start": "2026-12-29T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "sacramento-kings",
-      "awayTeamId": "philadelphia-76ers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910231",
       "name": "Brooklyn Nets at Sacramento Kings",
       "venueId": "golden-1-center",

@@ -3,18 +3,6 @@
   "venueId": "canadian-tire-centre",
   "events": [
     {
-      "id": "nhl-2026020627",
-      "name": "Dallas Stars at Ottawa Senators",
-      "venueId": "canadian-tire-centre",
-      "kind": "hockey",
-      "start": "2026-12-29T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "ottawa-senators",
-      "awayTeamId": "dallas-stars",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020642",
       "name": "Pittsburgh Penguins at Ottawa Senators",
       "venueId": "canadian-tire-centre",

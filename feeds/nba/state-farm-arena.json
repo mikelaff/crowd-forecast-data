@@ -3,18 +3,6 @@
   "venueId": "state-farm-arena",
   "events": [
     {
-      "id": "nba-401910211",
-      "name": "Chicago Bulls at Atlanta Hawks",
-      "venueId": "state-farm-arena",
-      "kind": "basketball",
-      "start": "2026-12-29T19:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "atlanta-hawks",
-      "awayTeamId": "chicago-bulls",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910227",
       "name": "Milwaukee Bucks at Atlanta Hawks",
       "venueId": "state-farm-arena",
