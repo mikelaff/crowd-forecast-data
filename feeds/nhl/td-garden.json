@@ -3,18 +3,6 @@
   "venueId": "td-garden",
   "events": [
     {
-      "id": "nhl-2026020639",
-      "name": "Edmonton Oilers at Boston Bruins",
-      "venueId": "td-garden",
-      "kind": "hockey",
-      "start": "2026-12-30T19:30:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "boston-bruins",
-      "awayTeamId": "edmonton-oilers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020683",
       "name": "Buffalo Sabres at Boston Bruins",
       "venueId": "td-garden",

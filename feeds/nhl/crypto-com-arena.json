@@ -3,18 +3,6 @@
   "venueId": "crypto-com-arena",
   "events": [
     {
-      "id": "nhl-2026020641",
-      "name": "Toronto Maple Leafs at Los Angeles Kings",
-      "venueId": "crypto-com-arena",
-      "kind": "hockey",
-      "start": "2026-12-30T19:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "los-angeles-kings",
-      "awayTeamId": "toronto-maple-leafs",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020665",
       "name": "New Jersey Devils at Los Angeles Kings",
       "venueId": "crypto-com-arena",

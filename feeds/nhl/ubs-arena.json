@@ -3,18 +3,6 @@
   "venueId": "ubs-arena",
   "events": [
     {
-      "id": "nhl-2026020637",
-      "name": "Washington Capitals at New York Islanders",
-      "venueId": "ubs-arena",
-      "kind": "hockey",
-      "start": "2026-12-30T16:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "new-york-islanders",
-      "awayTeamId": "washington-capitals",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020739",
       "name": "Pittsburgh Penguins at New York Islanders",
       "venueId": "ubs-arena",
