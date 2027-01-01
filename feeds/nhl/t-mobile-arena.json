@@ -3,18 +3,6 @@
   "venueId": "t-mobile-arena",
   "events": [
     {
-      "id": "nhl-2026020646",
-      "name": "St. Louis Blues at Vegas Golden Knights",
-      "venueId": "t-mobile-arena",
-      "kind": "hockey",
-      "start": "2026-12-31T12:00:00-08:00",
-      "isMajor": false,
-      "homeTeamId": "vegas-golden-knights",
-      "awayTeamId": "st-louis-blues",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020667",
       "name": "Colorado Avalanche at Vegas Golden Knights",
       "venueId": "t-mobile-arena",

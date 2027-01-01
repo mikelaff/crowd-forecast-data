@@ -3,18 +3,6 @@
   "venueId": "gainbridge-fieldhouse",
   "events": [
     {
-      "id": "nba-401910229",
-      "name": "Orlando Magic at Indiana Pacers",
-      "venueId": "gainbridge-fieldhouse",
-      "kind": "basketball",
-      "start": "2026-12-31T15:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "indiana-pacers",
-      "awayTeamId": "orlando-magic",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910243",
       "name": "Minnesota Timberwolves at Indiana Pacers",
       "venueId": "gainbridge-fieldhouse",

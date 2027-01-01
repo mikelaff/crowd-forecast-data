@@ -3,18 +3,6 @@
   "venueId": "paycom-center",
   "events": [
     {
-      "id": "nba-401910233",
-      "name": "Miami Heat at Oklahoma City Thunder",
-      "venueId": "paycom-center",
-      "kind": "basketball",
-      "start": "2026-12-31T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "oklahoma-city-thunder",
-      "awayTeamId": "miami-heat",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910247",
       "name": "Utah Jazz at Oklahoma City Thunder",
       "venueId": "paycom-center",

@@ -3,18 +3,6 @@
   "venueId": "spectrum-center",
   "events": [
     {
-      "id": "nba-401910226",
-      "name": "San Antonio Spurs at Charlotte Hornets",
-      "venueId": "spectrum-center",
-      "kind": "basketball",
-      "start": "2026-12-31T13:00:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "charlotte-hornets",
-      "awayTeamId": "san-antonio-spurs",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910241",
       "name": "Cleveland Cavaliers at Charlotte Hornets",
       "venueId": "spectrum-center",

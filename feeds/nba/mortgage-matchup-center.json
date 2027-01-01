@@ -3,18 +3,6 @@
   "venueId": "mortgage-matchup-center",
   "events": [
     {
-      "id": "nba-401910234",
-      "name": "New York Knicks at Phoenix Suns",
-      "venueId": "mortgage-matchup-center",
-      "kind": "basketball",
-      "start": "2026-12-31T19:00:00-07:00",
-      "isMajor": false,
-      "homeTeamId": "phoenix-suns",
-      "awayTeamId": "new-york-knicks",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910249",
       "name": "Sacramento Kings at Phoenix Suns",
       "venueId": "mortgage-matchup-center",

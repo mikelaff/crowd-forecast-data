@@ -3,18 +3,6 @@
   "venueId": "paycor-stadium",
   "events": [
     {
-      "id": "nfl-401873156",
-      "name": "Baltimore Ravens at Cincinnati Bengals",
-      "venueId": "paycor-stadium",
-      "kind": "football",
-      "start": "2026-12-31T20:15:00-05:00",
-      "isMajor": false,
-      "homeTeamId": "cincinnati-bengals",
-      "awayTeamId": "baltimore-ravens",
-      "durationHours": 3.5,
-      "feedId": "nfl"
-    },
-    {
       "id": "nfl-401873174",
       "name": "Cleveland Browns at Cincinnati Bengals",
       "venueId": "paycor-stadium",

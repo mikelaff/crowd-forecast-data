@@ -3,18 +3,6 @@
   "venueId": "american-airlines-center",
   "events": [
     {
-      "id": "nhl-2026020649",
-      "name": "New York Rangers at Dallas Stars",
-      "venueId": "american-airlines-center",
-      "kind": "hockey",
-      "start": "2026-12-31T20:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "dallas-stars",
-      "awayTeamId": "new-york-rangers",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020664",
       "name": "Chicago Blackhawks at Dallas Stars",
       "venueId": "american-airlines-center",

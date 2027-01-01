@@ -3,18 +3,6 @@
   "venueId": "scotiabank-saddledome",
   "events": [
     {
-      "id": "nhl-2026020648",
-      "name": "Winnipeg Jets at Calgary Flames",
-      "venueId": "scotiabank-saddledome",
-      "kind": "hockey",
-      "start": "2026-12-31T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "calgary-flames",
-      "awayTeamId": "winnipeg-jets",
-      "durationHours": 2.5,
-      "feedId": "nhl"
-    },
-    {
       "id": "nhl-2026020685",
       "name": "Florida Panthers at Calgary Flames",
       "venueId": "scotiabank-saddledome",

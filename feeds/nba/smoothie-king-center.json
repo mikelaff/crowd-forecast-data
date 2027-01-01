@@ -3,18 +3,6 @@
   "venueId": "smoothie-king-center",
   "events": [
     {
-      "id": "nba-401910232",
-      "name": "Los Angeles Lakers at New Orleans Pelicans",
-      "venueId": "smoothie-king-center",
-      "kind": "basketball",
-      "start": "2026-12-31T19:00:00-06:00",
-      "isMajor": false,
-      "homeTeamId": "new-orleans-pelicans",
-      "awayTeamId": "los-angeles-lakers",
-      "durationHours": 2.0,
-      "feedId": "nba"
-    },
-    {
       "id": "nba-401910244",
       "name": "Miami Heat at New Orleans Pelicans",
       "venueId": "smoothie-king-center",

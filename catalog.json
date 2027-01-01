@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T17:57:49+00:00",
+  "generatedAt": "2027-01-01T18:18:34+00:00",
   "venues": [
     {
       "id": "carter-finley",
@@ -5874,9 +5874,9 @@
         },
         "rocket-arena": {
           "path": "feeds/nba/rocket-arena.json",
-          "hash": "2fba594431722c3f",
-          "upcoming": 23,
-          "next": "2026-12-31T15:00:00-05:00"
+          "hash": "d97aed87d8957aaa",
+          "upcoming": 22,
+          "next": "2027-01-05T19:00:00-05:00"
         },
         "moda-center": {
           "path": "feeds/nba/moda-center.json",
@@ -5898,9 +5898,9 @@
         },
         "spectrum-center": {
           "path": "feeds/nba/spectrum-center.json",
-          "hash": "24a089c575d9417b",
-          "upcoming": 23,
-          "next": "2026-12-31T13:00:00-05:00"
+          "hash": "f7f93862996066d3",
+          "upcoming": 22,
+          "next": "2027-01-02T13:00:00-05:00"
         },
         "crypto-com-arena": {
           "path": "feeds/nba/crypto-com-arena.json",
@@ -5916,9 +5916,9 @@
         },
         "target-center": {
           "path": "feeds/nba/target-center.json",
-          "hash": "221a698250508f20",
-          "upcoming": 23,
-          "next": "2026-12-31T15:00:00-06:00"
+          "hash": "550758e71a30b263",
+          "upcoming": 22,
+          "next": "2027-01-03T18:00:00-06:00"
         },
         "frost-bank-center": {
           "path": "feeds/nba/frost-bank-center.json",
@@ -5934,9 +5934,9 @@
         },
         "paycom-center": {
           "path": "feeds/nba/paycom-center.json",
-          "hash": "0c9de6d63adcbd36",
-          "upcoming": 27,
-          "next": "2026-12-31T19:00:00-06:00"
+          "hash": "420ddf464ee60537",
+          "upcoming": 26,
+          "next": "2027-01-02T19:00:00-06:00"
         },
         "chase-center": {
           "path": "feeds/nba/chase-center.json",
@@ -5970,9 +5970,9 @@
         },
         "golden-1-center": {
           "path": "feeds/nba/golden-1-center.json",
-          "hash": "fd523663ab1fee72",
-          "upcoming": 23,
-          "next": "2026-12-31T15:00:00-08:00"
+          "hash": "27090f51ac5ce4c7",
+          "upcoming": 22,
+          "next": "2027-01-05T19:00:00-08:00"
         },
         "fiserv-forum": {
           "path": "feeds/nba/fiserv-forum.json",
@@ -5982,27 +5982,27 @@
         },
         "gainbridge-fieldhouse": {
           "path": "feeds/nba/gainbridge-fieldhouse.json",
-          "hash": "e3f71f0b5ca4e4e2",
-          "upcoming": 26,
-          "next": "2026-12-31T15:00:00-05:00"
+          "hash": "c8c433251fda1a35",
+          "upcoming": 25,
+          "next": "2027-01-02T19:00:00-05:00"
         },
         "mortgage-matchup-center": {
           "path": "feeds/nba/mortgage-matchup-center.json",
-          "hash": "ab6aee7f2ae7b204",
-          "upcoming": 23,
-          "next": "2026-12-31T19:00:00-07:00"
+          "hash": "3aafd78c5d8e8f15",
+          "upcoming": 22,
+          "next": "2027-01-02T19:00:00-07:00"
         },
         "state-farm-arena": {
           "path": "feeds/nba/state-farm-arena.json",
-          "hash": "9dc44e21a2f47603",
-          "upcoming": 26,
-          "next": "2026-12-31T15:00:00-05:00"
+          "hash": "1e80fc3c8013a39c",
+          "upcoming": 25,
+          "next": "2027-01-02T19:30:00-05:00"
         },
         "smoothie-king-center": {
           "path": "feeds/nba/smoothie-king-center.json",
-          "hash": "e65bbde07f872637",
-          "upcoming": 21,
-          "next": "2026-12-31T19:00:00-06:00"
+          "hash": "68adaeffffd042f0",
+          "upcoming": 20,
+          "next": "2027-01-02T18:00:00-06:00"
         },
         "moody-center": {
           "path": "feeds/nba/moody-center.json",
@@ -6160,9 +6160,9 @@
         },
         "paycor-stadium": {
           "path": "feeds/nfl/paycor-stadium.json",
-          "hash": "789fe6420ae9f990",
-          "upcoming": 2,
-          "next": "2026-12-31T20:15:00-05:00"
+          "hash": "b03849847e384719",
+          "upcoming": 1,
+          "next": "2027-01-10T00:00:00-05:00"
         },
         "hard-rock-stadium": {
           "path": "feeds/nfl/hard-rock-stadium.json",
@@ -6203,7 +6203,6 @@
       "venueIds": [
         "lenovo-center",
         "att-stadium",
-        "rice-eccles-stadium",
         "bell-centre",
         "united-center",
         "xfinity-mobile-arena",
@@ -6249,12 +6248,6 @@
           "upcoming": 1,
           "next": "2027-02-20T19:00:00-06:00"
         },
-        "rice-eccles-stadium": {
-          "path": "feeds/nhl/rice-eccles-stadium.json",
-          "hash": "43ec1bfe80078984",
-          "upcoming": 1,
-          "next": "2026-12-31T16:00:00-07:00"
-        },
         "bell-centre": {
           "path": "feeds/nhl/bell-centre.json",
           "hash": "13a652ee2268d6e4",
@@ -6281,9 +6274,9 @@
         },
         "little-caesars-arena": {
           "path": "feeds/nhl/little-caesars-arena.json",
-          "hash": "5d605b63d4c5eca2",
-          "upcoming": 21,
-          "next": "2026-12-31T14:00:00-05:00"
+          "hash": "b4a213e55627dcf0",
+          "upcoming": 20,
+          "next": "2027-01-02T15:30:00-05:00"
         },
         "madison-square-garden": {
           "path": "feeds/nhl/madison-square-garden.json",
@@ -6305,9 +6298,9 @@
         },
         "scotiabank-saddledome": {
           "path": "feeds/nhl/scotiabank-saddledome.json",
-          "hash": "a0d523826601703e",
-          "upcoming": 24,
-          "next": "2026-12-31T19:00:00-06:00"
+          "hash": "9de323f766a2646e",
+          "upcoming": 23,
+          "next": "2027-01-05T19:00:00-06:00"
         },
         "amerant-bank-arena": {
           "path": "feeds/nhl/amerant-bank-arena.json",
@@ -6317,9 +6310,9 @@
         },
         "american-airlines-center": {
           "path": "feeds/nhl/american-airlines-center.json",
-          "hash": "679c8f2b42bf0e82",
-          "upcoming": 21,
-          "next": "2026-12-31T20:00:00-06:00"
+          "hash": "f9a05d36c9e934f5",
+          "upcoming": 20,
+          "next": "2027-01-02T19:00:00-06:00"
         },
         "td-garden": {
           "path": "feeds/nhl/td-garden.json",
@@ -6329,9 +6322,9 @@
         },
         "benchmark-international-arena": {
           "path": "feeds/nhl/benchmark-international-arena.json",
-          "hash": "e7d84b0f1ebfdce9",
-          "upcoming": 22,
-          "next": "2026-12-31T14:00:00-05:00"
+          "hash": "b2261a6461ddb013",
+          "upcoming": 21,
+          "next": "2027-01-02T19:00:00-05:00"
         },
         "keybank-center": {
           "path": "feeds/nhl/keybank-center.json",
@@ -6353,9 +6346,9 @@
         },
         "canadian-tire-centre": {
           "path": "feeds/nhl/canadian-tire-centre.json",
-          "hash": "a8c88782b99f6ea1",
-          "upcoming": 21,
-          "next": "2026-12-31T14:00:00-05:00"
+          "hash": "dc520c670e2b0f1b",
+          "upcoming": 20,
+          "next": "2027-01-14T19:00:00-05:00"
         },
         "ppg-paints-arena": {
           "path": "feeds/nhl/ppg-paints-arena.json",
@@ -6377,9 +6370,9 @@
         },
         "nationwide-arena": {
           "path": "feeds/nhl/nationwide-arena.json",
-          "hash": "7865f626b5732ac9",
-          "upcoming": 21,
-          "next": "2026-12-31T14:00:00-05:00"
+          "hash": "616b662ae665cf12",
+          "upcoming": 20,
+          "next": "2027-01-02T19:00:00-05:00"
         },
         "enterprise-center": {
           "path": "feeds/nhl/enterprise-center.json",
@@ -6401,9 +6394,9 @@
         },
         "t-mobile-arena": {
           "path": "feeds/nhl/t-mobile-arena.json",
-          "hash": "0b4474ac0c0c5cda",
-          "upcoming": 22,
-          "next": "2026-12-31T12:00:00-08:00"
+          "hash": "edb73df086b256ef",
+          "upcoming": 21,
+          "next": "2027-01-02T19:00:00-08:00"
         },
         "ubs-arena": {
           "path": "feeds/nhl/ubs-arena.json",
